@@ -1,0 +1,68 @@
+{
+  "eyebrow": "Our story",
+  "hero": "We were lost, too.",
+  "opening": "Before CareerX was a platform, it was a question we kept asking ourselves:",
+  "openingQuestion": "Where do we even start?",
+  "openingClose": "Built by students, inspired by real struggles, and designed for everyone trying to find their way in tech.",
+  "university": "It all started at university",
+  "universityStart": "When we first started university, we were excited about technology and everything we could become.",
+  "universityShift": "But excitement quickly turned into confusion.",
+  "universityTracks": "Frontend? Backend? Cybersecurity? Data Analysis?",
+  "universityAdvice": "Everyone had a different opinion. There were thousands of courses, countless videos, and endless roadmaps. Yet we still didn't know where to start, what to learn, or whether we were even on the right path.",
+  "universitySearch": "We spent hours searching, jumping between courses, and trying to figure things out on our own.",
+  "thoughts": {
+    "item1": "Which track is right for me?",
+    "item2": "Should I learn Python or JavaScript?",
+    "item3": "Where should I start?",
+    "item4": "Am I learning the right things?",
+    "item5": "Am I ready for an internship?"
+  },
+  "familiar": "Sound familiar?",
+  "beenThere": "We've been there.",
+  "turnLead": "Then we asked ourselves a simple question:",
+  "turnQuestion": "What if finding your career path didn't have to be this complicated?",
+  "turnStart": "That question became the beginning of CareerX.",
+  "turnBody": "We wanted to build the platform we wished we had when we first started. A place where anyone could discover their interests, choose a direction, follow a clear roadmap, and see themselves making real progress.",
+  "turnCourses": "Not just another collection of courses.",
+  "turnFuture": "But a starting point for someone's future.",
+  "journey": {
+    "item1": "Discover",
+    "item2": "Choose",
+    "item3": "Learn",
+    "item4": "Practice",
+    "item5": "Grow"
+  },
+  "numbers": "One question. Something bigger.",
+  "numbersIntro": "What started as a simple idea grew into something we wish every student had.",
+  "stats": {
+    "tracks": "Main career tracks",
+    "specializations": "Specialized roadmaps",
+    "videos": "Unique required learning videos",
+    "projects": "Practical projects",
+    "questions": "Quiz questions",
+    "durationSeconds": "Required learning hours"
+  },
+  "duration": "{{hours}} {{minutes}}",
+  "numbersClose": "And we're just getting started.",
+  "team": "Five students. One shared problem. One idea.",
+  "teamIntro": "We're not people who had it all figured out. We're five students who faced the same confusion and decided to do something about it.",
+  "teamClose": "CareerX is our way of making the journey a little easier for the people who come after us.",
+  "teamRoles": {
+    "leader": "Team Leader",
+    "member": "Team Member"
+  },
+  "member": "Team Member {{number}}",
+  "details": "View details for {{name}}",
+  "contributions": "Project contributions",
+  "close": "Close",
+  "contact": {
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "email": "Email"
+  },
+  "cta": "You don't have to figure it all out alone.",
+  "ctaBody": "We built CareerX because we know what it feels like to be at the beginning.",
+  "ctaNext": "Now, it's your turn to find your path.",
+  "start": "Find Your Path",
+  "signature": "Built by students. For future professionals."
+}

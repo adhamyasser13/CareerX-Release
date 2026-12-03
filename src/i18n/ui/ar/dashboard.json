@@ -1,0 +1,21 @@
+{
+  "title": "لوحة التحكم",
+  "summary": "التقدّم عبر جميع المسارات في هذا المتصفح. بدأت {{started}} من {{total}}.",
+  "unavailable": "لوحة التحكم غير متاحة",
+  "loadError": "تعذّر تحميل بيانات لوحة التحكم.",
+  "loading": "جارٍ تحميل لوحة التحكم…",
+  "openRoadmaps": "فتح خرائط الطريق",
+  "openRoadmap": "فتح خارطة الطريق",
+  "continue": "متابعة التعلّم",
+  "legacy": "{{title}} (المسار السابق)",
+  "stageRatio_zero": "اكتمل {{completed}} من {{total}} مرحلة",
+  "stageRatio_one": "اكتمل {{completed}} من مرحلة واحدة",
+  "stageRatio_two": "اكتمل {{completed}} من مرحلتين",
+  "stageRatio_few": "اكتمل {{completed}} من {{total}} مراحل",
+  "stageRatio_many": "اكتمل {{completed}} من {{total}} مرحلة",
+  "stageRatio_other": "اكتمل {{completed}} من {{total}} مرحلة",
+  "current": "المرحلة الحالية: {{title}}",
+  "notStarted": "لم تبدأ بعد",
+  "quizPassed": "{{title}}: {{score}} · مجتاز",
+  "quizScore": "{{title}}: {{score}}"
+}

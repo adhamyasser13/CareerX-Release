@@ -1,0 +1,6 @@
+.card {
+  background: var(--surface-card);
+  border: 2px solid var(--border-strong);
+  box-shadow: 4px 4px 0 var(--hard-shadow);
+  padding: calc(var(--space) * 2.5);
+}

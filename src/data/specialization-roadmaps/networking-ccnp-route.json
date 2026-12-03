@@ -1,0 +1,572 @@
+{
+  "id": "networking-ccnp-route",
+  "title": "CCNP ROUTE",
+  "level": "advanced",
+  "description": "CCNP ROUTE",
+  "prerequisites": "CCNA-level routing and IOS recommended. ENCOR routing is useful preparation for advanced routing.",
+  "coverageNotes": "The supplied source progresses from WAN link types to legacy Frame Relay and MPLS. It has no title-supported BGP, redistribution, EIGRP or OSPF coverage. Cisco lists 300-101 ROUTE as retired with a last test date of February 23, 2020. It is a historical CCNP Routing and Switching exam.",
+  "stages": [
+    {
+      "id": "wan-ppp",
+      "order": 1,
+      "title": "WAN links, PPP and PPPoE",
+      "goal": "Compare WAN link types and verify PPP/PPPoE state in a closed lab",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 5.5,
+      "prerequisites": "CCNA-level routing and IOS; ENCOR routing useful",
+      "coverageNotes": "Syllabus focus is WAN; BGP, OSPF and EIGRP are not evidenced by these titles",
+      "videos": [
+        {
+          "id": "lesson-JB_yZvSIDxA",
+          "title": "3- WAN Technology",
+          "youtubeId": "JB_yZvSIDxA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=JB_yZvSIDxA",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3469,
+          "durationMin": 58,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-aYA32KLbIss",
+          "title": "4- PPP Concepts",
+          "youtubeId": "aYA32KLbIss",
+          "youtubeUrl": "https://www.youtube.com/watch?v=aYA32KLbIss",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1810,
+          "durationMin": 30,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-VW_Vxx_o46M",
+          "title": "5- PPP Configuration",
+          "youtubeId": "VW_Vxx_o46M",
+          "youtubeUrl": "https://www.youtube.com/watch?v=VW_Vxx_o46M",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2401,
+          "durationMin": 40,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-owspMBinGRg",
+          "title": "6- PPPoE Concepts",
+          "youtubeId": "owspMBinGRg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=owspMBinGRg",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 462,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-9kONvheMsxA",
+          "title": "7- PPPoE Configuration",
+          "youtubeId": "9kONvheMsxA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9kONvheMsxA",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1241,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 7
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-route.wan-ppp.q01",
+            "text": "How is a private point-to-point WAN typically distinguished from a shared service?",
+            "options": [
+              "It has no provider involvement under any design",
+              "It always uses broadcast framing",
+              "It provides a logical connection between two endpoints",
+              "It cannot carry routed packets"
+            ],
+            "videoRef": "JB_yZvSIDxA"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q02",
+            "text": "Which property is most relevant when choosing a WAN path for a delay-sensitive site?",
+            "options": [
+              "The router hostname length",
+              "The number of LAN access ports unused",
+              "Measured link and path latency",
+              "The IPv4 dotted mask format"
+            ],
+            "videoRef": "JB_yZvSIDxA"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q03",
+            "text": "Which PPP component establishes and tests the data-link connection?",
+            "options": [
+              "IPCP",
+              "ARP",
+              "LCP",
+              "DNS"
+            ],
+            "videoRef": "aYA32KLbIss"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q04",
+            "text": "Which PPP component negotiates IPv4 network-layer parameters after link establishment?",
+            "options": [
+              "IPCP",
+              "LCP",
+              "CDP",
+              "STP"
+            ],
+            "videoRef": "aYA32KLbIss"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q05",
+            "text": "How does CHAP differ from PAP as a historical PPP authentication mechanism?",
+            "options": [
+              "CHAP always sends a reusable plaintext password",
+              "CHAP sets the IP subnet mask",
+              "CHAP replaces the encapsulation at both ends",
+              "CHAP uses a challenge-response exchange"
+            ],
+            "videoRef": "aYA32KLbIss"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q06",
+            "text": "The two sides of a serial lab link use PPP and Cisco HDLC respectively. What should change to establish PPP?",
+            "options": [
+              "Change only route administrative distance",
+              "Adjust only the DNS servers",
+              "Change both terminal line types",
+              "Configure PPP encapsulation at both endpoints"
+            ],
+            "videoRef": "VW_Vxx_o46M"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q07",
+            "text": "Which IOS interface command selects PPP on a supported serial port?",
+            "options": [
+              "encapsulation ppp",
+              "ip route ppp",
+              "pppoe enable group global",
+              "switchport mode ppp"
+            ],
+            "videoRef": "VW_Vxx_o46M"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q08",
+            "text": "A PPP link has physical carrier but fails during authentication. What information should be checked first?",
+            "options": [
+              "Configured peer identity and compatible authorization settings",
+              "DNS search suffixes on unrelated clients",
+              "Spanning-tree root priority",
+              "The application's TLS ciphers"
+            ],
+            "videoRef": "VW_Vxx_o46M"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q09",
+            "text": "What does PPPoE discovery identify before establishing its session?",
+            "options": [
+              "A Frame Relay DLCI from a serial switch",
+              "An OSPF backbone area",
+              "An IPv6 DNS search suffix",
+              "An access concentrator and session information"
+            ],
+            "videoRef": "owspMBinGRg"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q10",
+            "text": "Why is IP MTU often 1492 on PPPoE over standard 1500-byte Ethernet?",
+            "options": [
+              "Every PPPoE frame loses a 32-byte IPv4 header",
+              "The technique uses two 1500-byte Ethernet frames per packet",
+              "PPP requires a fixed 1492-byte physical Ethernet frame",
+              "PPPoE and PPP headers consume eight bytes"
+            ],
+            "videoRef": "owspMBinGRg"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q11",
+            "text": "An IOS PPPoE client is configured but has no session ID. Which output most directly confirms this fault?",
+            "options": [
+              "Layer 2 MAC aging interval",
+              "DNS record list",
+              "STP port roles",
+              "PPPoE session status"
+            ],
+            "videoRef": "9kONvheMsxA"
+          },
+          {
+            "id": "networking-ccnp-route.wan-ppp.q12",
+            "text": "In a lab with successful discovery but no negotiated IP address, which stage should be inspected next?",
+            "options": [
+              "PPP authentication and network-control negotiation",
+              "Fiber cable manufacturing date",
+              "Frame Relay inverse ARP on another port",
+              "Switch native VLAN on an unrelated link"
+            ],
+            "videoRef": "9kONvheMsxA"
+          }
+        ]
+      },
+      "project": {
+        "title": "WAN links, PPP and PPPoE lab",
+        "description": "Validate point-to-point and PPPoE connectivity on supported lab images. Objective. Compare WAN link types and verify PPP/PPPoE state in a closed lab. Expected deliverables. Topology, link state and expected route path. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. CCNA-level routing and IOS; ENCOR routing useful. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "legacy-frame-relay",
+      "order": 2,
+      "title": "Legacy Frame Relay and forwarding",
+      "goal": "Interpret legacy virtual circuits and router forwarding behavior",
+      "prerequisiteStageIds": [
+        "wan-ppp"
+      ],
+      "estimatedHours": 5.75,
+      "prerequisites": "PPP/WAN basics and router CLI",
+      "coverageNotes": "Image support may be limited; no modern WAN equivalence implied",
+      "videos": [
+        {
+          "id": "lesson-N4bkoEiLKr0",
+          "title": "8- Frame Relay Concepts",
+          "youtubeId": "N4bkoEiLKr0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=N4bkoEiLKr0",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2979,
+          "durationMin": 50,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-5ixS27rRwro",
+          "title": "9- Frame Relay Configuration",
+          "youtubeId": "5ixS27rRwro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5ixS27rRwro",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2188,
+          "durationMin": 36,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-DqjHV31G2nA",
+          "title": "10- Frame Relay Subinterfaces",
+          "youtubeId": "DqjHV31G2nA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=DqjHV31G2nA",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1889,
+          "durationMin": 31,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-aRFgH6hKFxk",
+          "title": "12- Router Switching Modes",
+          "youtubeId": "aRFgH6hKFxk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=aRFgH6hKFxk",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2916,
+          "durationMin": 49,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 12
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q01",
+            "text": "What does a DLCI identify in classic Frame Relay?",
+            "options": [
+              "A globally unique IP prefix",
+              "A local virtual circuit identifier",
+              "A TCP destination port",
+              "An OSPF router ID"
+            ],
+            "videoRef": "N4bkoEiLKr0"
+          },
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q02",
+            "text": "What is a Frame Relay PVC?",
+            "options": [
+              "A PPP authentication protocol",
+              "A provisioned logical virtual circuit",
+              "A switched Ethernet VLAN tag",
+              "An IPv6 multicast group"
+            ],
+            "videoRef": "N4bkoEiLKr0"
+          },
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q03",
+            "text": "What function does LMI support between a Frame Relay router and switch?",
+            "options": [
+              "Virtual-circuit status reporting",
+              "IP routing between BGP peers",
+              "Link-layer encryption",
+              "DNS host resolution"
+            ],
+            "videoRef": "N4bkoEiLKr0"
+          },
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q04",
+            "text": "In an IOS static Frame Relay mapping, what two kinds of values are associated?",
+            "options": [
+              "Remote protocol address and local DLCI",
+              "Local DNS record and remote MAC",
+              "Local TCP port and CHAP secret",
+              "Remote bridge ID and VLAN tag"
+            ],
+            "videoRef": "5ixS27rRwro"
+          },
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q05",
+            "text": "A legacy lab PVC is marked inactive. What check fits before redesigning IP routing?",
+            "options": [
+              "Change host DNS cache timeout",
+              "Verify virtual-circuit provisioning and status end to end",
+              "Enable an unrelated EtherChannel",
+              "Convert every VLAN to access mode"
+            ],
+            "videoRef": "5ixS27rRwro"
+          },
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q06",
+            "text": "Why can the DLCI for the same provider circuit differ at its two ends?",
+            "options": [
+              "Each end must use a different IP version",
+              "One identifier is actually a TCP port",
+              "The identifier is locally significant",
+              "Frame Relay rewrites the configured LAN network"
+            ],
+            "videoRef": "5ixS27rRwro"
+          },
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q07",
+            "text": "What does a point-to-point Frame Relay subinterface normally represent?",
+            "options": [
+              "An arbitrary group of unrelated LAN trunks",
+              "A broadcast domain with every circuit by default",
+              "A replacement for serial signaling",
+              "One virtual-circuit attachment"
+            ],
+            "videoRef": "DqjHV31G2nA"
+          },
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q08",
+            "text": "Why separate legacy circuits with subinterfaces?",
+            "options": [
+              "Remove the need for a serial provider",
+              "Reduce IPv4 to one octet",
+              "Give each physical pin its own routing table",
+              "Manage independent Layer 3 adjacencies over one physical interface"
+            ],
+            "videoRef": "DqjHV31G2nA"
+          },
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q09",
+            "text": "What is the key cost of traditional IOS process switching for forwarded packets?",
+            "options": [
+              "Frames are stored only in DNS",
+              "Packets require CPU-driven forwarding processing",
+              "Packets always skip route lookup",
+              "Every flow uses an optical transceiver"
+            ],
+            "videoRef": "aRFgH6hKFxk"
+          },
+          {
+            "id": "networking-ccnp-route.legacy-frame-relay.q10",
+            "text": "Which state does IOS CEF use to forward a resolved IP packet efficiently?",
+            "options": [
+              "A DHCP pool and route reflector",
+              "A root bridge and portfast timer",
+              "An SNMP trap and DNS response",
+              "A prefix FIB and next-hop adjacency"
+            ],
+            "videoRef": "aRFgH6hKFxk"
+          }
+        ]
+      },
+      "project": {
+        "title": "Legacy Frame Relay and forwarding lab",
+        "description": "Analyze an isolated legacy virtual-circuit topology or instructor-authored state worksheet. Objective. Interpret legacy virtual circuits and router forwarding behavior. Expected deliverables. Circuit map, subinterface mapping and forwarding explanation. Tools. Authorized legacy Cisco lab images in GNS3 if compatible and available, plus local virtualization capacity. The documented state worksheet is the fallback for unavailable legacy images. Prerequisites. PPP/WAN basics and router CLI. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "mpls-routing",
+      "order": 3,
+      "title": "MPLS concepts and forwarding lab",
+      "goal": "Explain label switching and validate a small MPLS path",
+      "prerequisiteStageIds": [
+        "legacy-frame-relay"
+      ],
+      "estimatedHours": 4.25,
+      "prerequisites": "Routing tables and WAN forwarding",
+      "coverageNotes": "L3VPN design, route policy, redistribution and modern enterprise routing depth unverified",
+      "videos": [
+        {
+          "id": "lesson-xHqfyX7yM7c",
+          "title": "13- MPLS Concepts",
+          "youtubeId": "xHqfyX7yM7c",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xHqfyX7yM7c",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3076,
+          "durationMin": 51,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-Xlu2ZYuqR3U",
+          "title": "14- MPLS lab",
+          "youtubeId": "Xlu2ZYuqR3U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Xlu2ZYuqR3U",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2772,
+          "durationMin": 46,
+          "sourcePlaylistId": "PLped9VG7STA8IzgcICfXFt8rCiz9wkZIk",
+          "sourcePlaylistPosition": 14
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-route.mpls-routing.q01",
+            "text": "What is a forwarding equivalence class in MPLS?",
+            "options": [
+              "All routes with one IP subnet mask by definition",
+              "Packets receiving the same forwarding treatment",
+              "Only packets from one TCP connection",
+              "All clients on a switch regardless of policy"
+            ],
+            "videoRef": "xHqfyX7yM7c"
+          },
+          {
+            "id": "networking-ccnp-route.mpls-routing.q02",
+            "text": "What does an ingress label-edge router do when sending matching traffic into an MPLS domain?",
+            "options": [
+              "Push the appropriate label",
+              "Always remove an outer label",
+              "Change the user TCP port",
+              "Convert every frame into a broadcast"
+            ],
+            "videoRef": "xHqfyX7yM7c"
+          },
+          {
+            "id": "networking-ccnp-route.mpls-routing.q03",
+            "text": "What does swapping an MPLS label mean?",
+            "options": [
+              "Change the DNS server address",
+              "Copy the entire TCP payload twice",
+              "Replace the incoming top label with the selected outgoing label",
+              "Remove every label from every packet"
+            ],
+            "videoRef": "xHqfyX7yM7c"
+          },
+          {
+            "id": "networking-ccnp-route.mpls-routing.q04",
+            "text": "What operation removes the top label from an MPLS stack?",
+            "options": [
+              "Push",
+              "Swap only",
+              "Flood",
+              "Pop"
+            ],
+            "videoRef": "xHqfyX7yM7c"
+          },
+          {
+            "id": "networking-ccnp-route.mpls-routing.q05",
+            "text": "What does the bottom-of-stack bit tell an MPLS router?",
+            "options": [
+              "The label is a TCP destination port",
+              "The label is the last entry in the stack",
+              "The packet has no IP payload",
+              "The link must be Frame Relay"
+            ],
+            "videoRef": "xHqfyX7yM7c"
+          },
+          {
+            "id": "networking-ccnp-route.mpls-routing.q06",
+            "text": "Which Cisco IOS output is useful for checking incoming labels and outbound label actions?",
+            "options": [
+              "show ip dhcp binding",
+              "show spanning-tree vlan 1",
+              "show mpls forwarding-table",
+              "show vlan brief"
+            ],
+            "videoRef": "Xlu2ZYuqR3U"
+          },
+          {
+            "id": "networking-ccnp-route.mpls-routing.q07",
+            "text": "A core router lists local label 21 and outgoing label 36 for a path. What should the observed label operation be?",
+            "options": [
+              "Keep label 21 for every next hop",
+              "Swap 36 for 21 on ingress from the upstream peer",
+              "Remove the IPv4 destination field",
+              "Swap 21 for 36"
+            ],
+            "videoRef": "Xlu2ZYuqR3U"
+          },
+          {
+            "id": "networking-ccnp-route.mpls-routing.q08",
+            "text": "Why can successive links show different label values for one packet path?",
+            "options": [
+              "IPv4 addresses must always be rewritten",
+              "Labels have local significance along the path",
+              "Every router assigns TCP ports to MPLS",
+              "The FEC changes whenever a MAC is learned"
+            ],
+            "videoRef": "Xlu2ZYuqR3U"
+          },
+          {
+            "id": "networking-ccnp-route.mpls-routing.q09",
+            "text": "The penultimate router displays Pop Label for a lab destination. What should occur on that hop?",
+            "options": [
+              "Remove the incoming top label before sending toward egress",
+              "Append a second label unconditionally",
+              "Rewrite the source host's IP address",
+              "Convert the label to an OSPF area number"
+            ],
+            "videoRef": "Xlu2ZYuqR3U"
+          },
+          {
+            "id": "networking-ccnp-route.mpls-routing.q10",
+            "text": "IP routing works across a lab core but no expected label entry is installed. Which additional state should be examined?",
+            "options": [
+              "Label-binding and forwarding state",
+              "Only the client's DNS cache",
+              "The STP root on an unrelated access switch",
+              "The console screen dimensions"
+            ],
+            "videoRef": "Xlu2ZYuqR3U"
+          }
+        ]
+      },
+      "project": {
+        "title": "MPLS concepts and forwarding lab lab",
+        "description": "Observe the label and IP forwarding tables on an isolated three-node topology. Objective. Explain label switching and validate a small MPLS path. Expected deliverables. Label path diagram and state outputs. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. Routing tables and WAN forwarding. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    }
+  ]
+}

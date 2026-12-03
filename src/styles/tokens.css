@@ -1,0 +1,179 @@
+:root {
+  --surface-page: #e8eef4;
+  --surface-card: #f7f9fc;
+  --surface-raised: #f7f9fc;
+  --surface-nav: transparent;
+  --surface-sidebar: var(--surface-card);
+  --surface-footer: var(--surface-card);
+  --text-primary: #152238;
+  --text-secondary: #4a5870;
+  --border-strong: #152238;
+  --border-divider: #b7c4d4;
+  --border-control: #b7c4d4;
+  --brand-mark: #e23d2b;
+  --language-icon: #c2410c;
+  --text-accent: #9b2418;
+  --focus-ring: #e23d2b;
+  --primary-bg: #db3928;
+  --primary-text: #ffffff;
+  --primary-hover: var(--primary-bg);
+  --primary-pressed: var(--primary-bg);
+  --secondary-hover: var(--surface-card);
+  --input-bg: #f7f9fc;
+  --input-text: var(--text-primary);
+  --input-placeholder: var(--text-secondary);
+  --input-border: #4a5870;
+  --input-accent: auto;
+  --surface-selected: #fde8e5;
+  --text-selected: var(--text-primary);
+  --border-selected: var(--border-strong);
+  --success-text: #1f7a4d;
+  --success-surface: #d7efe4;
+  --warning-text: #805000;
+  --warning-surface: #fff1d4;
+  --error-text: #9b2418;
+  --error-surface: #fde8e5;
+  --in-progress-text: #9b2418;
+  --in-progress-surface: #fde8e5;
+  --info-text: #244b75;
+  --info-surface: #e3edf8;
+  --locked-text: #606e84;
+  --locked-marker: #8a97ab;
+  --locked-surface: #eef1f5;
+  --progress-track: var(--surface-page);
+  --progress-fill: #e23d2b;
+  --surface-overlay: var(--surface-raised);
+  --tooltip-bg: #152238;
+  --tooltip-text: #f7f9fc;
+  --overlay-backdrop: rgb(21 34 56 / 0.55);
+  --hard-shadow: #152238;
+  --page-grid: rgb(21 34 56 / 0.05);
+  --media-backdrop: #0b1220;
+  --skip-bg: #152238;
+  --skip-text: #f7f9fc;
+  --locked-treatment-opacity: 0.72;
+  --lock-hint: #8a97ab;
+  --font-ui: 'Sora', system-ui, sans-serif;
+  --font-body: 'Source Serif 4', Georgia, serif;
+  --space: 8px;
+  --max: 1120px;
+  --shadow: 8px 8px 0 var(--hard-shadow);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-page: #0a111f;
+  --surface-card: #0c1524;
+  --surface-raised: #152135;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border-strong: #778ba7;
+  --border-divider: #202d40;
+  --border-control: #778ba7;
+  --brand-mark: #fa5340;
+  --language-icon: #f97316;
+  --text-accent: #ff8b79;
+  --focus-ring: #ffb19f;
+  --primary-bg: #ff6654;
+  --primary-text: #180e14;
+  --primary-hover: #ff8070;
+  --primary-pressed: #ef5c4b;
+  --secondary-hover: var(--surface-raised);
+  --input-bg: #070c16;
+  --input-border: #778ba7;
+  --input-accent: #ff6654;
+  --surface-selected: #352127;
+  --border-selected: #ff8b79;
+  --success-text: #79dfaa;
+  --success-surface: #16372f;
+  --warning-text: #ffd080;
+  --warning-surface: #3b2d1b;
+  --error-text: #ff9d97;
+  --error-surface: #42252d;
+  --in-progress-text: #ffb19f;
+  --in-progress-surface: #352127;
+  --info-text: #a8cfff;
+  --info-surface: #1c3452;
+  --locked-text: #a3b1c4;
+  --locked-marker: #a3b1c4;
+  --locked-surface: #121d2b;
+  --progress-fill: #ff6654;
+  --tooltip-bg: #24334a;
+  --tooltip-text: #f1f5f9;
+  --overlay-backdrop: rgb(3 8 16 / 0.72);
+  --hard-shadow: #03060c;
+  --page-grid: rgb(148 163 184 / 0.035);
+  --skip-bg: #f1f5f9;
+  --skip-text: #070c16;
+  --locked-treatment-opacity: 1;
+  --lock-hint: var(--locked-text);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--surface-page);
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--surface-page);
+  background-image:
+    linear-gradient(to right, var(--page-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--page-grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+img,
+svg,
+video,
+iframe {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+input[type="radio"] {
+  accent-color: var(--input-accent);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

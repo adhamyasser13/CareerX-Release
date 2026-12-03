@@ -1,0 +1,3976 @@
+{
+  "id": "mobile-flutter",
+  "title": "Mobile Development (Flutter)",
+  "description": "Build cross-platform mobile UIs with Flutter widgets, navigation, and state.",
+  "level": "beginner",
+  "stages": [
+    {
+      "id": "flutter-intro",
+      "order": 1,
+      "title": "Flutter Setup, Widgets and Layout",
+      "goal": "Set up a development environment and build a basic screen.",
+      "estimatedHours": 2.77,
+      "videos": [
+        {
+          "id": "flutter-intro-yt-lRercKJaAes",
+          "title": "Flutter course - مقدمة عن فلاتر - تعلم برمجة تطبيقات الموبايل باستخدام فلاتر",
+          "youtubeId": "lRercKJaAes",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lRercKJaAes",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 2,
+          "durationSeconds": 137,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 1
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-W4xajA5e5nA",
+          "title": "Flutter Course - ما هو ولماذا فلاتر؟ - تعلم برمجة تطبيقات الموبايل باستخدام فلاتر",
+          "youtubeId": "W4xajA5e5nA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=W4xajA5e5nA",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 5,
+          "durationSeconds": 328,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 2
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-9Oblo1ZLY1I",
+          "title": "تحميل وتثبيت فلاتر وبرنامج أندرويد استوديو 2021 - تعلم برمجة تطبيقات الموبايل - Flutter install",
+          "youtubeId": "9Oblo1ZLY1I",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9Oblo1ZLY1I",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 18,
+          "durationSeconds": 1100,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 3
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-IxSNp7P36Qs",
+          "title": "Flutter - تحميل وتثبيت فيجوال استوديو كود 2020 - تعلم برمجة تطبيقات الموبايل",
+          "youtubeId": "IxSNp7P36Qs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=IxSNp7P36Qs",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 4,
+          "durationSeconds": 222,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 4
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-wlC5FBhrpTs",
+          "title": "تطبيق بسيط جدا 01 - تعلم برمجة تطبيقات الموابايل باستخدام فلاتر : Create App Files - Flutter",
+          "youtubeId": "wlC5FBhrpTs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wlC5FBhrpTs",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 7,
+          "durationSeconds": 441,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 5
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-JtcBZLbrajM",
+          "title": "تطبيق بسيط جدا 02 - تعلم برمجة تطبيقات الموابايل باستخدام فلاتر : Material App - Flutter",
+          "youtubeId": "JtcBZLbrajM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=JtcBZLbrajM",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 629,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 6
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-n4dwi9l_X1k",
+          "title": "تطبيق بسيط جدا 03 - تعلم برمجة تطبيقات الموابايل باستخدام فلاتر : Scaffold Widget - Flutter",
+          "youtubeId": "n4dwi9l_X1k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=n4dwi9l_X1k",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 17,
+          "durationSeconds": 1011,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 7
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-Par2c-IJBAU",
+          "title": "تطبيق بسيط جدا 04 - تعلم إضافة الصور لتطبيقات الموابايل باستخدام فلاتر : Assets Images - Flutter",
+          "youtubeId": "Par2c-IJBAU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Par2c-IJBAU",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 9,
+          "durationSeconds": 538,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 8
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-fINHBP40uqk",
+          "title": "تطبيق بسيط 01 (بطاقاتي) - كورس تعلم فلاتر باللغة العربية للمبتدئين من الصفر : Create Files - Flutter",
+          "youtubeId": "fINHBP40uqk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fINHBP40uqk",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 11,
+          "durationSeconds": 630,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 9
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-aigTbJnwv-8",
+          "title": "تطبيق بسيط 02 (بطاقاتي) - دورة تطوير فلاتر للمبتدئين من الصفر : Stateless Widget  - Flutter",
+          "youtubeId": "aigTbJnwv-8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=aigTbJnwv-8",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 8,
+          "durationSeconds": 480,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 10
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-4EZtvsvSswA",
+          "title": "تطبيق بسيط 03 (بطاقاتي) - سلسلة تطوير برامج الموبايل للمبتدئين مع فلاتر : Container Widget - Flutter",
+          "youtubeId": "4EZtvsvSswA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4EZtvsvSswA",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 11,
+          "durationSeconds": 652,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 11
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-fJwjM5bmBHU",
+          "title": "تطبيق بسيط 04 (بطاقاتي) - كورس تطوير فلاتر للمبتدئين من الصفر : Column & Row - Flutter",
+          "youtubeId": "fJwjM5bmBHU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fJwjM5bmBHU",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 16,
+          "durationSeconds": 967,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 12
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-Abu0w1-YDy0",
+          "title": "تطبيق بسيط 05 (بطاقاتي) - كورس تطوير فلاتر للمبتدئين من الصفر : CircleAvatar - Flutter",
+          "youtubeId": "Abu0w1-YDy0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Abu0w1-YDy0",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 9,
+          "durationSeconds": 529,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 13
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-OmQlBteoWzc",
+          "title": "تطبيق بسيط 06 (بطاقاتي) - كيف نضيف خط عربي مع فلاتر للمبتدئين من الصفر : Add Fonts - Flutter",
+          "youtubeId": "OmQlBteoWzc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OmQlBteoWzc",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 6,
+          "durationSeconds": 386,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 14
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-urKMZHTvuBM",
+          "title": "تطبيق بسيط 07 (بطاقاتي) - كيف نستخدم الأيقونات مع فلاتر للمبتدئين من الصفر : Add Icons - Flutter",
+          "youtubeId": "urKMZHTvuBM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=urKMZHTvuBM",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 629,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 15
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-2ywBwTK4qxs",
+          "title": "تطبيق بسيط 08 (بطاقاتي) - كيفية استخدام البطاقة مع فلاتر للمبتدئين : Card & ListTile - Flutter",
+          "youtubeId": "2ywBwTK4qxs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2ywBwTK4qxs",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 12,
+          "durationSeconds": 711,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 16
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-jh_alF4pymI",
+          "title": "تطبيق بسيط 09 (بطاقاتي) - تغيير شعار تطبيق الموبايل -كورس تطوير فلاتر للمبتدئين : App Icon - Flutter",
+          "youtubeId": "jh_alF4pymI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jh_alF4pymI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 5,
+          "durationSeconds": 329,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 17
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-intro-yt-RB-W4bNUnbU",
+          "title": "كيفية تشغيل تطبيق الموبايل على موبايل حقيقي خلال البرمجة : Run Mobile App on a real device - Flutter",
+          "youtubeId": "RB-W4bNUnbU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RB-W4bNUnbU",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 4,
+          "durationSeconds": 242,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 18
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "flutter-intro-q-9c4717f584",
+            "text": "Which command diagnoses missing Flutter development tooling?",
+            "options": [
+              "flutter clean",
+              "flutter doctor",
+              "flutter run",
+              "flutter create"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "9Oblo1ZLY1I",
+            "videoTitle": "تحميل وتثبيت فلاتر وبرنامج أندرويد استوديو 2021 - تعلم برمجة تطبيقات الموبايل - Flutter install"
+          },
+          {
+            "id": "flutter-intro-q-0b56ae611e",
+            "text": "Where does a Flutter Dart application start execution?",
+            "options": [
+              "pubspec.yaml",
+              "Scaffold",
+              "build",
+              "main"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "wlC5FBhrpTs",
+            "videoTitle": "تطبيق بسيط جدا 01 - تعلم برمجة تطبيقات الموابايل باستخدام فلاتر : Create App Files - Flutter"
+          },
+          {
+            "id": "flutter-intro-q1",
+            "text": "Which Flutter widget commonly configures the theme for a Material app?",
+            "options": [
+              "CircleAvatar",
+              "MaterialApp",
+              "ListTile",
+              "Icon"
+            ],
+            "kind": "conceptual",
+            "difficulty": "foundation",
+            "videoRef": "JtcBZLbrajM",
+            "videoTitle": "تطبيق بسيط جدا 02 - تعلم برمجة تطبيقات الموابايل باستخدام فلاتر : Material App - Flutter"
+          },
+          {
+            "id": "flutter-intro-q-760c61aefb",
+            "text": "Which MaterialApp property supplies a simple initial screen?",
+            "options": [
+              "title",
+              "theme",
+              "home",
+              "color"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "JtcBZLbrajM",
+            "videoTitle": "تطبيق بسيط جدا 02 - تعلم برمجة تطبيقات الموابايل باستخدام فلاتر : Material App - Flutter"
+          },
+          {
+            "id": "flutter-intro-q2",
+            "text": "Where does the main content of a Scaffold normally go?",
+            "options": [
+              "The theme color",
+              "The body property",
+              "The floatingActionButton tooltip",
+              "The appBar title property"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "n4dwi9l_X1k",
+            "videoTitle": "تطبيق بسيط جدا 03 - تعلم برمجة تطبيقات الموابايل باستخدام فلاتر : Scaffold Widget - Flutter"
+          },
+          {
+            "id": "flutter-intro-q-303de4d463",
+            "text": "Which Scaffold slot places a Material top bar above the screen body?",
+            "options": [
+              "drawer",
+              "floatingActionButton",
+              "bottomSheet",
+              "appBar"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "n4dwi9l_X1k",
+            "videoTitle": "تطبيق بسيط جدا 03 - تعلم برمجة تطبيقات الموابايل باستخدام فلاتر : Scaffold Widget - Flutter"
+          },
+          {
+            "id": "flutter-intro-q3",
+            "text": "An image file exists but Image.asset cannot load it. What should you check first?",
+            "options": [
+              "The image is registered with Firebase",
+              "The network has permission to connect",
+              "The route has a deep-link name",
+              "The declared asset path matches the path passed to Image.asset"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "Par2c-IJBAU",
+            "videoTitle": "تطبيق بسيط جدا 04 - تعلم إضافة الصور لتطبيقات الموابايل باستخدام فلاتر : Assets Images - Flutter"
+          },
+          {
+            "id": "flutter-intro-q-39c537aba0",
+            "text": "A StatelessWidget receives a changed title from its parent. What can happen?",
+            "options": [
+              "It rebuilds from the new configuration",
+              "It creates a State object automatically",
+              "It requires an app restart",
+              "It always keeps the initial title"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "aigTbJnwv-8",
+            "videoTitle": "تطبيق بسيط 02 (بطاقاتي) - دورة تطوير فلاتر للمبتدئين من الصفر : Stateless Widget  - Flutter"
+          },
+          {
+            "id": "flutter-intro-q-056e73d7ee",
+            "text": "Which Container property adds space inside its border?",
+            "options": [
+              "padding",
+              "alignment",
+              "constraints",
+              "margin"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "4EZtvsvSswA",
+            "videoTitle": "تطبيق بسيط 03 (بطاقاتي) - سلسلة تطوير برامج الموبايل للمبتدئين مع فلاتر : Container Widget - Flutter"
+          },
+          {
+            "id": "flutter-intro-q4",
+            "text": "How should you place an icon next to a vertical stack of two labels?",
+            "options": [
+              "Use an Icon as the parent of two Text widgets",
+              "Use one Column containing all three widgets",
+              "Use a Row with the icon and a Column containing the labels",
+              "Use one Row containing all three widgets"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "fJwjM5bmBHU",
+            "videoTitle": "تطبيق بسيط 04 (بطاقاتي) - كورس تطوير فلاتر للمبتدئين من الصفر : Column & Row - Flutter"
+          },
+          {
+            "id": "flutter-intro-q-07a0dde43d",
+            "text": "Why can a Row with long labels overflow?",
+            "options": [
+              "Rows stack children by default",
+              "The Row sets a fixed width for all siblings",
+              "The children request more total width than is available",
+              "Text wraps before constraints are received"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "fJwjM5bmBHU",
+            "videoTitle": "تطبيق بسيط 04 (بطاقاتي) - كورس تطوير فلاتر للمبتدئين من الصفر : Column & Row - Flutter"
+          },
+          {
+            "id": "flutter-intro-q-54ed4b69a4",
+            "text": "How can a CircleAvatar display a bundled photo?",
+            "options": [
+              "Set backgroundImage to an AssetImage",
+              "Pass the asset filename to minRadius",
+              "Set radius to the asset size",
+              "Set backgroundColor to a file path"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "Abu0w1-YDy0",
+            "videoTitle": "تطبيق بسيط 05 (بطاقاتي) - كورس تطوير فلاتر للمبتدئين من الصفر : CircleAvatar - Flutter"
+          },
+          {
+            "id": "flutter-intro-q-2b92cbacfa",
+            "text": "A bundled font falls back to the default. What should match?",
+            "options": [
+              "The asset folder and app title",
+              "The declared font family and the TextStyle fontFamily",
+              "The family name and route name",
+              "The font family and widget key"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "OmQlBteoWzc",
+            "videoTitle": "تطبيق بسيط 06 (بطاقاتي) - كيف نضيف خط عربي مع فلاتر للمبتدئين من الصفر : Add Fonts - Flutter"
+          },
+          {
+            "id": "flutter-intro-q-a2f3d3d4e8",
+            "text": "Which widget has standard leading, title and subtitle slots?",
+            "options": [
+              "ListTile",
+              "Column",
+              "MaterialApp",
+              "Card"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "2ywBwTK4qxs",
+            "videoTitle": "تطبيق بسيط 08 (بطاقاتي) - كيفية استخدام البطاقة مع فلاتر للمبتدئين : Card & ListTile - Flutter"
+          },
+          {
+            "id": "flutter-intro-q-58b12d6ab7",
+            "text": "Flutter cannot see a connected Android device. What should you check first?",
+            "options": [
+              "The image assets",
+              "The app title",
+              "USB debugging and host authorization",
+              "The current route"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "RB-W4bNUnbU",
+            "videoTitle": "كيفية تشغيل تطبيق الموبايل على موبايل حقيقي خلال البرمجة : Run Mobile App on a real device - Flutter"
+          }
+        ]
+      },
+      "project": {
+        "title": "Contact Card App",
+        "description": "Build and run a contact card app on an emulator or device."
+      }
+    },
+    {
+      "id": "dart-app-logic",
+      "order": 2,
+      "title": "Dart and Interactive Flutter Apps",
+      "goal": "Add interactive behavior and model app data with Dart.",
+      "estimatedHours": 5.18,
+      "videos": [
+        {
+          "id": "dart-app-logic-yt-smjlMKDxlW0",
+          "title": "تطبيق متوسط 01 - إنشاء الملفات - كيف تطوير التطبيقات مع فلاتر للمبتدئين : Create App files - Flutter",
+          "youtubeId": "smjlMKDxlW0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=smjlMKDxlW0",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 8,
+          "durationSeconds": 494,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 19
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt--VZHvAkzK1c",
+          "title": "تطبيق متوسط 02 - كيف نمنع خروج العناصرعن شاشة التطبيق مع فلاتر للمبتدئين : Expanded Widget - Flutter",
+          "youtubeId": "-VZHvAkzK1c",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-VZHvAkzK1c",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 615,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 20
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-1puDXWBEht4",
+          "title": "تطبيق متوسط 03 - كيف نستخدم الأزرار في تطوير تطبيق الموبايل مع فلاتر : Buttons & onPressed - Flutter",
+          "youtubeId": "1puDXWBEht4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1puDXWBEht4",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 9,
+          "durationSeconds": 525,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 21
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-brUGtdAJnhE",
+          "title": "تطبيق متوسط 04 - كيف نستخدم الدالة بتطوير تطبيقات الموبايل مع فلاتر : Functions in Dart - Flutter",
+          "youtubeId": "brUGtdAJnhE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=brUGtdAJnhE",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 4,
+          "durationSeconds": 235,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 22
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-KhTDULI2jTc",
+          "title": "تطبيق متوسط 05 - كيف نستخدم المتغيرات في برمجة تطبيق الموبايل مع فلاتر : Variables in Dart - Flutter",
+          "youtubeId": "KhTDULI2jTc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KhTDULI2jTc",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 8,
+          "durationSeconds": 469,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 23
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-48aPfXpLTrk",
+          "title": "تطبيق متوسط 06 - ما هي أنواع المتغيرات في تطوير تطبيق الموبايل مع فلاتر : Dart Data Types  - Flutter",
+          "youtubeId": "48aPfXpLTrk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=48aPfXpLTrk",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 9,
+          "durationSeconds": 530,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 24
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-pvEfXKifO4U",
+          "title": "تطبيق متوسط 07 - ما الفرق بين أهم مكونين لتطوير التطبيق مع فلاتر : Stateless vs. Stateful  - Flutter",
+          "youtubeId": "pvEfXKifO4U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pvEfXKifO4U",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 11,
+          "durationSeconds": 668,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 25
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-ytKryU1Vs5g",
+          "title": "تطبيق متوسط 08 - كيف نولد رقم عشوائي في تطوير تطبيقات الموبايل مع فلاتر : Random number  - Flutter",
+          "youtubeId": "ytKryU1Vs5g",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ytKryU1Vs5g",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 12,
+          "durationSeconds": 716,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 26
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-YFGBnyTF3tE",
+          "title": "استنساخ وتحميل ملفات أي تطبيق موبايل آخر من كت هاب : Clone Apps - Github - Flutter",
+          "youtubeId": "YFGBnyTF3tE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YFGBnyTF3tE",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 4,
+          "durationSeconds": 242,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 27
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-KLtlGIXQyjU",
+          "title": "تطبيق متوسط 01 - كيف نستخدم البرامج المساعدة في تطوير تطبيقات الموبايل مع فلاتر : Packages - Flutter",
+          "youtubeId": "KLtlGIXQyjU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KLtlGIXQyjU",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 16,
+          "durationSeconds": 958,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 28
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-bhcbFNmZJ5U",
+          "title": "تطبيق متوسط 02 - كيف نستخدم المدخلات في الدالة لتطوير التطبيقات مع فلاتر : Input argument - Flutter",
+          "youtubeId": "bhcbFNmZJ5U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bhcbFNmZJ5U",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 9,
+          "durationSeconds": 531,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 29
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-DAuW5pJqjuI",
+          "title": "متوسط 03 - تصميم وبرمجة تطبيق موبايل النغمات مع كورس فلاتر : Mobile App design - Flutter",
+          "youtubeId": "DAuW5pJqjuI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=DAuW5pJqjuI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 4,
+          "durationSeconds": 250,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 30
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-45G4q-CX4C0",
+          "title": "تطبيق متوسط 04 - كيف نستخدم مخرجات الدالة لتطوير التطبيقات مع فلاتر : Output in Functions - Flutter",
+          "youtubeId": "45G4q-CX4C0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=45G4q-CX4C0",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 15,
+          "durationSeconds": 925,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 31
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-cibpxicoAUQ",
+          "title": "تطبيق متوسط 05 - العمل على التصميم النهائي لتطبيق نغمات مع فلاتر للمبتدئين : Final Design - Flutter",
+          "youtubeId": "cibpxicoAUQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=cibpxicoAUQ",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 7,
+          "durationSeconds": 409,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 32
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-uL8l0KbeEXY",
+          "title": "فوق المتوسط 01 - إنشاء الملفات - برمجة تطبيق إختبار مع فلاتر للمبتدئين : Create App files - Flutter",
+          "youtubeId": "uL8l0KbeEXY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uL8l0KbeEXY",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 17,
+          "durationSeconds": 1029,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 34
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-Wa6sMJIf9ZY",
+          "title": "فوق المتوسط 02 - عرض نتيجة إجابة الأسئلة على الشاشة مع فلاتر للمبتدئين : List [ ] in Dart - Flutter",
+          "youtubeId": "Wa6sMJIf9ZY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Wa6sMJIf9ZY",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 625,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 35
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-MFadZ5cOP9I",
+          "title": "فوق المتوسط 03 - عرض الأسئلة واستداعئها من القائمة : List for questions - Flutter",
+          "youtubeId": "MFadZ5cOP9I",
+          "youtubeUrl": "https://www.youtube.com/watch?v=MFadZ5cOP9I",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 12,
+          "durationSeconds": 722,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 36
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-5cLg2_ZZ5vU",
+          "title": "فوق المتوسط 04 - كيف تستخدم إذا الشرطية للتأكد من صحة الأسئلة مع فلاتر : if Conditional - Flutter",
+          "youtubeId": "5cLg2_ZZ5vU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5cLg2_ZZ5vU",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 11,
+          "durationSeconds": 688,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 37
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-krGB3zjKWP0",
+          "title": "فوق المتوسط 05 - كيف تنشأ الكلاس والباني مع فلاتر : Classes & Constructor - Flutter",
+          "youtubeId": "krGB3zjKWP0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=krGB3zjKWP0",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 16,
+          "durationSeconds": 958,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 38
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-Y7-rpMoQo2Q",
+          "title": "فوق المتوسط 06 - كيفية تطوير وإضافة أيكون لقائمة عند الضغط على الزر : Add icons to list - Flutter",
+          "youtubeId": "Y7-rpMoQo2Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Y7-rpMoQo2Q",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 9,
+          "durationSeconds": 553,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 39
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-bBwz0eC6E5o",
+          "title": "فوق المتوسط 07 - تبسيط الكود المعقد وتجريده مع فلاتر : Abstraction - Flutter",
+          "youtubeId": "bBwz0eC6E5o",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bBwz0eC6E5o",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 8,
+          "durationSeconds": 504,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 40
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-7f3Hoo5yIxM",
+          "title": "فوق المتوسط 08 - تعلم التغليف أو الحماية في لغات البرمجة مع فلاتر : Encapsulation - Flutter",
+          "youtubeId": "7f3Hoo5yIxM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7f3Hoo5yIxM",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 15,
+          "durationSeconds": 924,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 41
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-xFl3gjLvTcI",
+          "title": "فوق المتوسط 09 - تعلم التوريث في البرمجة لمنع التكرار مع فلاتر : Inheritance - Flutter",
+          "youtubeId": "xFl3gjLvTcI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xFl3gjLvTcI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 9,
+          "durationSeconds": 550,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 42
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-WWpMAHp8gpg",
+          "title": "فوق المتوسط 10 - تعلم تعدد الأشكال بالبرمجة لتعديل الكود بالكلاس الرئيسي : Polymorphism - Flutter",
+          "youtubeId": "WWpMAHp8gpg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=WWpMAHp8gpg",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 623,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 43
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-a55sLMvu36s",
+          "title": "فوق المتوسط 11 - إنهاء برمجة تطبيق الموبايل اختبار : Finishing the app - Flutter",
+          "youtubeId": "a55sLMvu36s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=a55sLMvu36s",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 15,
+          "durationSeconds": 914,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 44
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "dart-app-logic-yt-V9vL9whDEQc",
+          "title": "برمجة تطبيق موبايل متجر الكترونيات كامل مع فلاتر خطوة بخطوة - Electrical store mobile app - Flutter",
+          "youtubeId": "V9vL9whDEQc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=V9vL9whDEQc",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 50,
+          "durationSeconds": 3001,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 45
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "dart-app-logic-q-e976c00268",
+            "text": "A label shares a Row with a fixed-width icon. How can it use the rest of the width?",
+            "options": [
+              "Add a Spacer beside the label",
+              "Wrap the label in UnconstrainedBox",
+              "Expand the icon and leave the label unconstrained",
+              "Wrap the label in Expanded"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "-VZHvAkzK1c",
+            "videoTitle": "تطبيق متوسط 02 - كيف نمنع خروج العناصرعن شاشة التطبيق مع فلاتر للمبتدئين : Expanded Widget - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q1",
+            "text": "A button should do work only when pressed. What should its onPressed receive?",
+            "options": [
+              "A string naming the function",
+              "The result of doing the work during build",
+              "A widget describing the work",
+              "A function to call on the press"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "1puDXWBEht4",
+            "videoTitle": "تطبيق متوسط 03 - كيف نستخدم الأزرار في تطوير تطبيق الموبايل مع فلاتر : Buttons & onPressed - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-f92ff62daf",
+            "text": "Which current widget replaces FlatButton?",
+            "options": [
+              "IconButton",
+              "OutlinedButton",
+              "ElevatedButton",
+              "TextButton"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "1puDXWBEht4",
+            "videoTitle": "تطبيق متوسط 03 - كيف نستخدم الأزرار في تطوير تطبيق الموبايل مع فلاتر : Buttons & onPressed - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q2",
+            "text": "What does Dart print for int twice(int x) => x * 2; print(twice(3) + 1);?",
+            "options": [
+              "7",
+              "31",
+              "8",
+              "6"
+            ],
+            "kind": "code-output",
+            "difficulty": "foundation",
+            "videoRef": "brUGtdAJnhE",
+            "videoTitle": "تطبيق متوسط 04 - كيف نستخدم الدالة بتطوير تطبيقات الموبايل مع فلاتر : Functions in Dart - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-8c7a34ce4c",
+            "text": "What does Dart print for var count = 2; count += 3; print(count);?",
+            "options": [
+              "3",
+              "5",
+              "2",
+              "23"
+            ],
+            "kind": "code-output",
+            "difficulty": "foundation",
+            "videoRef": "KhTDULI2jTc",
+            "videoTitle": "تطبيق متوسط 05 - كيف نستخدم المتغيرات في برمجة تطبيق الموبايل مع فلاتر : Variables in Dart - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-0fb9ba95fc",
+            "text": "What does Dart print for double rate = 2.5; print(rate * 2);?",
+            "options": [
+              "25",
+              "4.5",
+              "5.0",
+              "5"
+            ],
+            "kind": "code-output",
+            "difficulty": "foundation",
+            "videoRef": "48aPfXpLTrk",
+            "videoTitle": "تطبيق متوسط 06 - ما هي أنواع المتغيرات في تطوير تطبيق الموبايل مع فلاتر : Dart Data Types  - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q3",
+            "text": "An interactive score resets whenever its widget rebuilds. Where should persistent local widget data live?",
+            "options": [
+              "In the key assigned to the parent widget",
+              "In a new State object created inside build",
+              "In a local variable initialized on every build",
+              "In the State object"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "pvEfXKifO4U",
+            "videoTitle": "تطبيق متوسط 07 - ما الفرق بين أهم مكونين لتطوير التطبيق مع فلاتر : Stateless vs. Stateful  - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-e144c14190",
+            "text": "Which values can Random().nextInt(6) return?",
+            "options": [
+              "0 through 6",
+              "0 through 5",
+              "1 through 6",
+              "1 through 5"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "ytKryU1Vs5g",
+            "videoTitle": "تطبيق متوسط 08 - كيف نولد رقم عشوائي في تطوير تطبيقات الموبايل مع فلاتر : Random number  - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-e73e60758a",
+            "text": "Where does a Flutter app declare an external package dependency?",
+            "options": [
+              "The main function",
+              "The MaterialApp theme",
+              "The dependencies section of pubspec.yaml",
+              "The consuming widget’s constructor"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "KLtlGIXQyjU",
+            "videoTitle": "تطبيق متوسط 01 - كيف نستخدم البرامج المساعدة في تطوير تطبيقات الموبايل مع فلاتر : Packages - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-cf3729f386",
+            "text": "Which call supplies the argument for void play({required int note})?",
+            "options": [
+              "play(3)",
+              "play()",
+              "play(note: 3)",
+              "play('note', 3)"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "bhcbFNmZJ5U",
+            "videoTitle": "تطبيق متوسط 02 - كيف نستخدم المدخلات في الدالة لتطوير التطبيقات مع فلاتر : Input argument - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-320848a0a7",
+            "text": "How should a function provide its computed score to its caller?",
+            "options": [
+              "Write it to a button label",
+              "Return it with an appropriate return type",
+              "Print it and declare the function void",
+              "Keep it only in a local variable"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "45G4q-CX4C0",
+            "videoTitle": "تطبيق متوسط 04 - كيف نستخدم مخرجات الدالة لتطوير التطبيقات مع فلاتر : Output in Functions - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q4",
+            "text": "What does Dart print for final values = [2, 4, 6]; print(values[1]);?",
+            "options": [
+              "2",
+              "4",
+              "1",
+              "6"
+            ],
+            "kind": "code-output",
+            "difficulty": "foundation",
+            "videoRef": "Wa6sMJIf9ZY",
+            "videoTitle": "فوق المتوسط 02 - عرض نتيجة إجابة الأسئلة على الشاشة مع فلاتر للمبتدئين : List [ ] in Dart - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-50adf3f4fa",
+            "text": "What prevents indexing past the end after the final quiz answer?",
+            "options": [
+              "Read questions before checking the index",
+              "Test only whether the index is positive",
+              "Show the result when the next index reaches questions.length",
+              "Set the question index to questions.length"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "MFadZ5cOP9I",
+            "videoTitle": "فوق المتوسط 03 - عرض الأسئلة واستداعئها من القائمة : List for questions - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q5",
+            "text": "What does Dart print for int score = 2; if (score >= 3) { score += 2; } else { score += 1; } print(score);?",
+            "options": [
+              "5",
+              "4",
+              "2",
+              "3"
+            ],
+            "kind": "code-output",
+            "difficulty": "applied",
+            "videoRef": "5cLg2_ZZ5vU",
+            "videoTitle": "فوق المتوسط 04 - كيف تستخدم إذا الشرطية للتأكد من صحة الأسئلة مع فلاتر : if Conditional - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q6",
+            "text": "What does Dart print for class Item { final int price; Item(this.price); } and print(Item(9).price);?",
+            "options": [
+              "9",
+              "null",
+              "0",
+              "Item"
+            ],
+            "kind": "code-output",
+            "difficulty": "applied",
+            "videoRef": "krGB3zjKWP0",
+            "videoTitle": "فوق المتوسط 05 - كيف تنشأ الكلاس والباني مع فلاتر : Classes & Constructor - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-6017ddf044",
+            "text": "A score icon is added to a list but does not appear. What should be checked?",
+            "options": [
+              "Whether the state change schedules a rebuild",
+              "Whether the route title changed",
+              "Whether the app bar changed height",
+              "Whether the asset directory changed"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "Y7-rpMoQo2Q",
+            "videoTitle": "فوق المتوسط 06 - كيفية تطوير وإضافة أيكون لقائمة عند الضغط على الزر : Add icons to list - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-175e1f7053",
+            "text": "Why put scoring logic behind an answerCurrentQuestion method?",
+            "options": [
+              "Every score becomes a constant",
+              "The method makes validation unnecessary",
+              "The UI can invoke one operation without duplicating the scoring rules",
+              "Callers can mutate all internal fields"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "bBwz0eC6E5o",
+            "videoTitle": "فوق المتوسط 07 - تبسيط الكود المعقد وتجريده مع فلاتر : Abstraction - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q7",
+            "text": "In Dart, what does a leading underscore on a field name mean?",
+            "options": [
+              "The field is public but read-only",
+              "The field is private to its library",
+              "The field is private to its class only",
+              "The field can only be accessed by subclasses"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "7f3Hoo5yIxM",
+            "videoTitle": "فوق المتوسط 08 - تعلم التغليف أو الحماية في لغات البرمجة مع فلاتر : Encapsulation - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q-c6eef82eac",
+            "text": "When is inheritance reasonable for two question types?",
+            "options": [
+              "Both honor the same base question contract",
+              "They need to change their base class at runtime",
+              "They have no common behavior or contract",
+              "They share a background color only"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "xFl3gjLvTcI",
+            "videoTitle": "فوق المتوسط 09 - تعلم التوريث في البرمجة لمنع التكرار مع فلاتر : Inheritance - Flutter"
+          },
+          {
+            "id": "dart-app-logic-q8",
+            "text": "What does Dart print if Base defines String label() => 'base', Child extends Base and overrides label() to return 'child', and main runs Base item = Child(); print(item.label());?",
+            "options": [
+              "child",
+              "base",
+              "An empty string",
+              "A compile-time error"
+            ],
+            "kind": "code-output",
+            "difficulty": "applied",
+            "videoRef": "WWpMAHp8gpg",
+            "videoTitle": "فوق المتوسط 10 - تعلم تعدد الأشكال بالبرمجة لتعديل الكود بالكلاس الرئيسي : Polymorphism - Flutter"
+          }
+        ]
+      },
+      "project": {
+        "title": "Interactive Quiz App",
+        "description": "Build the quiz app and keep question data and scoring logic separate from display widgets."
+      }
+    },
+    {
+      "id": "nav-state",
+      "order": 3,
+      "title": "Navigation and the Travel App",
+      "goal": "Build a multi-screen app that passes and filters data.",
+      "estimatedHours": 5.41,
+      "videos": [
+        {
+          "id": "nav-state-yt-FrYDUIdZNzo",
+          "title": "فوق المتوسط 01 - شرح آلية عمل تطبيق الدليل السياحي ومراحل برمجته ـ فلاتر Mobile travel app - Flutter",
+          "youtubeId": "FrYDUIdZNzo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=FrYDUIdZNzo",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 7,
+          "durationSeconds": 399,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 46
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-gH55mpPfGBc",
+          "title": "فوق المتوسط 02 - إنشاء ملفات التطبيق وتجهيز قاعدة البيانات : Travel app - Flutter",
+          "youtubeId": "gH55mpPfGBc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=gH55mpPfGBc",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 15,
+          "durationSeconds": 909,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 47
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-3eGiYzl8uxI",
+          "title": "فوق المتوسط 03 - عرض الصور والعنوان من ملف البيانات : Travel app - Flutter",
+          "youtubeId": "3eGiYzl8uxI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3eGiYzl8uxI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 11,
+          "durationSeconds": 688,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 48
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-GHIUFzuTFIs",
+          "title": "فوق المتوسط 04 - إضافة خط عربي وتحويل إتجاه الكتابة : Travel app - Flutter",
+          "youtubeId": "GHIUFzuTFIs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GHIUFzuTFIs",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 8,
+          "durationSeconds": 453,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 49
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-fQsXCvru9Hc",
+          "title": "فوق المتوسط 05 - التنقل بين صحفات البرنامج وفتح وإغلاق شاشات التطبيق : Travel app - Flutter",
+          "youtubeId": "fQsXCvru9Hc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fQsXCvru9Hc",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 627,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 50
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-A4d6La_kMJI",
+          "title": "فوق المتوسط 06 - تمرير بيانات تطبيق الموبايل من خلال استخدام الباني : Travel mobile app - Flutter",
+          "youtubeId": "A4d6La_kMJI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=A4d6La_kMJI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 3,
+          "durationSeconds": 189,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 51
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-snTHmeSKms8",
+          "title": "فوق المتوسط 07 - تمرير وفتح صفحات التطبيق باستخدام الراوت : Travel app - Flutter",
+          "youtubeId": "snTHmeSKms8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=snTHmeSKms8",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 9,
+          "durationSeconds": 518,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 52
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-zy8JlDyi7uU",
+          "title": "فوق المتوسط 08 - استخدام متغير ثابت لتمرير وفتح صفحات التطبيق باستخدام الراوت : Travel app - Flutter",
+          "youtubeId": "zy8JlDyi7uU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=zy8JlDyi7uU",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 4,
+          "durationSeconds": 256,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 53
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-k6rMYX0Png8",
+          "title": "فوق المتوسط 09 - تجهيز بيانات الرحلات وإنشاء الباني لها واستخدام الإينام : Travel app - Flutter",
+          "youtubeId": "k6rMYX0Png8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=k6rMYX0Png8",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 12,
+          "durationSeconds": 706,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 54
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-3LyB26t0Brs",
+          "title": "فوق المتوسط 10 - فلترة الرحلات حسب التصنيفات : Travel app - Flutter",
+          "youtubeId": "3LyB26t0Brs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3LyB26t0Brs",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 5,
+          "durationSeconds": 300,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 55
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-eGt8wh6nB1Q",
+          "title": "فوق المتوسط 11 - تصميم بطاقة الرحلات في صفحة التصنيفات : Travel app - Flutter",
+          "youtubeId": "eGt8wh6nB1Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=eGt8wh6nB1Q",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 11,
+          "durationSeconds": 681,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 56
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-bEyN_5z9ecU",
+          "title": "فوق المتوسط 12 - استكمال تصميم بطاقة الرحلات في صفحة التصنيفات : Travel app - Flutter",
+          "youtubeId": "bEyN_5z9ecU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bEyN_5z9ecU",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 18,
+          "durationSeconds": 1053,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 57
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-Gd99AwQgFCk",
+          "title": "فوق المتوسط 13 - كيفية فتح صفحة تفاصيل الرحلة : Travel app - Flutter",
+          "youtubeId": "Gd99AwQgFCk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Gd99AwQgFCk",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 9,
+          "durationSeconds": 526,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 58
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-nawTCIr1JNI",
+          "title": "فوق المتوسط 14 - تصميم صفحة تفاصيل الرحلة  : Travel app - Flutter",
+          "youtubeId": "nawTCIr1JNI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nawTCIr1JNI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 19,
+          "durationSeconds": 1145,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 59
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-1iCyq1cgGE0",
+          "title": "فوق المتوسط 15 - برمجة شريط التبويب العلوي أو التاب بار  : Travel app - Flutter",
+          "youtubeId": "1iCyq1cgGE0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1iCyq1cgGE0",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 619,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 60
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-j8i7IsSGcDo",
+          "title": "فوق المتوسط 16 - برمجة شريط التبويب أو التاب بار في أسفل الشاشة  : Travel Mobile app - Flutter",
+          "youtubeId": "j8i7IsSGcDo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=j8i7IsSGcDo",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 12,
+          "durationSeconds": 749,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 61
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-ZWvh_dEU3vw",
+          "title": "فوق المتوسط 17 - ما هي الـ ماب في لغة البرمجة دارت وكيفية استخدامها  : Travel Mobile app - Flutter",
+          "youtubeId": "ZWvh_dEU3vw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ZWvh_dEU3vw",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 13,
+          "durationSeconds": 794,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 62
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-TRowxBh8ylw",
+          "title": "فوق المتوسط 18 - برمجة قائمة السحب في الشريط العلوي لتطبيق الموبايل  : Travel Mobile app - Flutter",
+          "youtubeId": "TRowxBh8ylw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TRowxBh8ylw",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 17,
+          "durationSeconds": 1046,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 63
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-6wIYuFuB9qM",
+          "title": "فوق المتوسط 19 - برمجة وتطويل صفحة الفلترة لتطبيق موبايل الرحلات فلاتر : Travel mobile app - Flutter",
+          "youtubeId": "6wIYuFuB9qM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6wIYuFuB9qM",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 11,
+          "durationSeconds": 640,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 64
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-6HeOfLPieo8",
+          "title": "فوق المتوسط 20 - تمرير البيانات بين صفحات تطبيق الدليل السياحي بفلاتر : Travel mobile app - Flutter",
+          "youtubeId": "6HeOfLPieo8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6HeOfLPieo8",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 16,
+          "durationSeconds": 985,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 65
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-Oo9itGSoFVg",
+          "title": "فوق المتوسط 21 - برمجة آلية عمل أزرار الفلترة بتطبيق الدليل السياحي : Travel mobile app - Flutter",
+          "youtubeId": "Oo9itGSoFVg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Oo9itGSoFVg",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 21,
+          "durationSeconds": 1275,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 67
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-xeXuHV8mClg",
+          "title": "فوق المتوسط 22 - كيفية برمجة صفحة المفضلة وإنهاء تطبيق الدليل السياحي : Travel mobile app - Flutter",
+          "youtubeId": "xeXuHV8mClg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xeXuHV8mClg",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 20,
+          "durationSeconds": 1211,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 68
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "nav-state-yt-XOBZYosTgFA",
+          "title": "برمجة موقع ويب وتطبيق موبايل كامل مع فلاتر ـ موقع تطويرعقاري - Real Estate mobile app - Flutter web",
+          "youtubeId": "XOBZYosTgFA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XOBZYosTgFA",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 62,
+          "durationSeconds": 3701,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 69
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "nav-state-q-7f7a1ef12e",
+            "text": "Which widget displays scrollable travel categories in a grid?",
+            "options": [
+              "TabBar",
+              "GridView",
+              "Navigator",
+              "ListTile"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "gH55mpPfGBc",
+            "videoTitle": "فوق المتوسط 02 - إنشاء ملفات التطبيق وتجهيز قاعدة البيانات : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q-3d2891de61",
+            "text": "What should a card show when given a Category with title and image fields?",
+            "options": [
+              "The supplied title and image",
+              "The first category’s data",
+              "A randomly selected category",
+              "A title based on route count"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "3eGiYzl8uxI",
+            "videoTitle": "فوق المتوسط 03 - عرض الصور والعنوان من ملف البيانات : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q-288350f5bf",
+            "text": "What preserves start-edge spacing in both LTR and RTL layouts?",
+            "options": [
+              "A fixed left inset",
+              "A fixed right inset",
+              "Equal negative horizontal padding",
+              "EdgeInsetsDirectional.start"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "GHIUFzuTFIs",
+            "videoTitle": "فوق المتوسط 04 - إضافة خط عربي وتحويل إتجاه الكتابة : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q1",
+            "text": "How do you send a user back from a pushed details route?",
+            "options": [
+              "Push the same route again",
+              "Replace the entire app theme",
+              "Rebuild the current widget only",
+              "Pop the current route"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "fQsXCvru9Hc",
+            "videoTitle": "فوق المتوسط 05 - التنقل بين صحفات البرنامج وفتح وإغلاق شاشات التطبيق : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q-a3e4a07b88",
+            "text": "What happens when Navigator pushes a details route?",
+            "options": [
+              "The initial route is permanently changed",
+              "It appears on top of the existing route",
+              "All routes are cleared",
+              "The original route is always removed"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "fQsXCvru9Hc",
+            "videoTitle": "فوق المتوسط 05 - التنقل بين صحفات البرنامج وفتح وإغلاق شاشات التطبيق : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q2",
+            "text": "How can a details screen get the selected trip when constructed directly?",
+            "options": [
+              "Hard-code the first trip in the screen",
+              "Read the app icon for the trip ID",
+              "Pass the trip through the screen’s constructor",
+              "Require a theme change before opening"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "A4d6La_kMJI",
+            "videoTitle": "فوق المتوسط 06 - تمرير بيانات تطبيق الموبايل من خلال استخدام الباني : Travel mobile app - Flutter"
+          },
+          {
+            "id": "nav-state-q-1efd5cb1fc",
+            "text": "Why pass a trip ID instead of its current list index?",
+            "options": [
+              "It still identifies the trip after sorting or filtering",
+              "It always equals the current row number",
+              "It triggers an app bar rebuild",
+              "It is guaranteed to use fewer bytes"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "A4d6La_kMJI",
+            "videoTitle": "فوق المتوسط 06 - تمرير بيانات تطبيق الموبايل من خلال استخدام الباني : Travel mobile app - Flutter"
+          },
+          {
+            "id": "nav-state-q-767a64522b",
+            "text": "What must the app do for Navigator.pushNamed to work?",
+            "options": [
+              "Keep the destination at the top of the stack",
+              "Persist destination data in a file",
+              "Resolve the requested route name",
+              "Make the destination stateless"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "snTHmeSKms8",
+            "videoTitle": "فوق المتوسط 07 - تمرير وفتح صفحات التطبيق باستخدام الراوت : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q-83445eace2",
+            "text": "Why reuse a constant for a route name?",
+            "options": [
+              "It validates the route’s payload automatically",
+              "It eliminates the Navigator",
+              "It reduces mismatches between registration and navigation",
+              "It persists screen state after app restart"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "zy8JlDyi7uU",
+            "videoTitle": "فوق المتوسط 08 - استخدام متغير ثابت لتمرير وفتح صفحات التطبيق باستخدام الراوت : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q-527b60fb45",
+            "text": "Why use an enum for a fixed set of trip seasons?",
+            "options": [
+              "It provides a finite set of named values",
+              "It generates routes for each season",
+              "It automatically loads the trips",
+              "It accepts arbitrary seasons from user input"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "k6rMYX0Png8",
+            "videoTitle": "فوق المتوسط 09 - تجهيز بيانات الرحلات وإنشاء الباني لها واستخدام الإينام : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q3",
+            "text": "A filter should display only trips in a category while keeping the original list for later filters. What should it do?",
+            "options": [
+              "Remove every other trip permanently",
+              "Sort the original list and show every trip",
+              "Copy only the screen title",
+              "Derive a filtered list from the original data"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "3LyB26t0Brs",
+            "videoTitle": "فوق المتوسط 10 - فلترة الرحلات حسب التصنيفات : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q-a3325e52bc",
+            "text": "An oversized image breaks a travel card’s dimensions. Which local fix helps?",
+            "options": [
+              "Resize all cards to the widest photo",
+              "Constrain the image in the card and choose a fit",
+              "Hard-code the entire app width",
+              "Hide cards with different source sizes"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "eGt8wh6nB1Q",
+            "videoTitle": "فوق المتوسط 11 - تصميم بطاقة الرحلات في صفحة التصنيفات : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q-6daeadd6c4",
+            "text": "A filtered trip list opens the wrong details page. What should you inspect?",
+            "options": [
+              "The icon style",
+              "The app bar alignment",
+              "The ID supplied by the tapped visible item",
+              "The route animation duration"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "Gd99AwQgFCk",
+            "videoTitle": "فوق المتوسط 13 - كيفية فتح صفحة تفاصيل الرحلة : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q-dec4a42692",
+            "text": "Which TabBar and TabBarView values must agree?",
+            "options": [
+              "The theme name and controller length",
+              "The controller length and the two child counts",
+              "Label text and class names",
+              "The icon sizes and route count"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "1iCyq1cgGE0",
+            "videoTitle": "فوق المتوسط 15 - برمجة شريط التبويب العلوي أو التاب بار  : Travel app - Flutter"
+          },
+          {
+            "id": "nav-state-q-4af7668b09",
+            "text": "A bottom tab highlights Favorites but shows Trips. What should be checked?",
+            "options": [
+              "Favorites has a different query string",
+              "The icons use the same font",
+              "The Trips title uses a longer label",
+              "Both highlight and content use the same selected index"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "j8i7IsSGcDo",
+            "videoTitle": "فوق المتوسط 16 - برمجة شريط التبويب أو التاب بار في أسفل الشاشة  : Travel Mobile app - Flutter"
+          },
+          {
+            "id": "nav-state-q4",
+            "text": "What does Dart print for final counts = {'beach': 2}; print(counts['city'] ?? 0);?",
+            "options": [
+              "2",
+              "0",
+              "null",
+              "city"
+            ],
+            "kind": "code-output",
+            "difficulty": "applied",
+            "videoRef": "ZWvh_dEU3vw",
+            "videoTitle": "فوق المتوسط 17 - ما هي الـ ماب في لغة البرمجة دارت وكيفية استخدامها  : Travel Mobile app - Flutter"
+          },
+          {
+            "id": "nav-state-q-39c9903bc0",
+            "text": "What does Dart print for final a = {'coast': 2}; a['coast'] = 4; print(a.length);?",
+            "options": [
+              "1",
+              "2",
+              "6",
+              "4"
+            ],
+            "kind": "code-output",
+            "difficulty": "foundation",
+            "videoRef": "ZWvh_dEU3vw",
+            "videoTitle": "فوق المتوسط 17 - ما هي الـ ماب في لغة البرمجة دارت وكيفية استخدامها  : Travel Mobile app - Flutter"
+          },
+          {
+            "id": "nav-state-q-2f38060669",
+            "text": "Which Scaffold property displays a leading-edge side drawer?",
+            "options": [
+              "bottomSheet",
+              "persistentFooterButtons",
+              "drawer",
+              "endDrawer"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "TRowxBh8ylw",
+            "videoTitle": "فوق المتوسط 18 - برمجة قائمة السحب في الشريط العلوي لتطبيق الموبايل  : Travel Mobile app - Flutter"
+          },
+          {
+            "id": "nav-state-q-c48260308f",
+            "text": "How can a filter screen return a category to its caller?",
+            "options": [
+              "Await push and pass a result to pop",
+              "Push another copy of the previous route",
+              "Replace both routes with an unrelated screen",
+              "Update only the filter screen’s title"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "6HeOfLPieo8",
+            "videoTitle": "فوق المتوسط 20 - تمرير البيانات بين صفحات تطبيق الدليل السياحي بفلاتر : Travel mobile app - Flutter"
+          },
+          {
+            "id": "nav-state-q-a827e8c640",
+            "text": "How should favorites remain associated with trips when the list is filtered?",
+            "options": [
+              "Store screen pixel positions",
+              "Store only local card flags",
+              "Store filtered row numbers",
+              "Store stable trip IDs"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "xeXuHV8mClg",
+            "videoTitle": "فوق المتوسط 22 - كيفية برمجة صفحة المفضلة وإنهاء تطبيق الدليل السياحي : Travel mobile app - Flutter"
+          }
+        ]
+      },
+      "project": {
+        "title": "Travel Catalog App",
+        "description": "Build a travel catalog with category filtering, trip details and in-app favorites."
+      }
+    },
+    {
+      "id": "flutter-cloud",
+      "order": 4,
+      "title": "Firebase Chat and Release Workflow",
+      "goal": "Integrate Firebase authentication and asynchronous chat data.",
+      "estimatedHours": 4.81,
+      "videos": [
+        {
+          "id": "flutter-cloud-yt-knbWcmJAWNA",
+          "title": "برمجة تطبيق موبايل مع قاعدة بيانات من الفايربيز : Chat mobile app - Flutter & Firebase/Firestore",
+          "youtubeId": "knbWcmJAWNA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=knbWcmJAWNA",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 2,
+          "durationSeconds": 110,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 70
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-ACfmQbRoKus",
+          "title": "تصميم وبرمجة صفحات تطبيق الموبايل المحادثة مع فلاتر : Chat mobile app - Flutter & Firebase/Firestore",
+          "youtubeId": "ACfmQbRoKus",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ACfmQbRoKus",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 27,
+          "durationSeconds": 1645,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 71
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-KqtSJw85TzY",
+          "title": "التنقل بين صفحات تطبيق الموبايل : Chat mobile app 03 - Flutter & Firebase/Firestore",
+          "youtubeId": "KqtSJw85TzY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KqtSJw85TzY",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 9,
+          "durationSeconds": 550,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 72
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-dkkuMdCkQFo",
+          "title": "إنشاء مشروع فايربيز وربطه بالتطبيق : Chat mobile app 04 - Flutter & Firebase/Firestore",
+          "youtubeId": "dkkuMdCkQFo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=dkkuMdCkQFo",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 627,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 73
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-_bDUfpVwtS0",
+          "title": "تسجيل جهاز موابايل أيفون بمشروع الفايربيز : Chat app 05 - Flutter & Firebase/Firestore",
+          "youtubeId": "_bDUfpVwtS0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_bDUfpVwtS0",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 5,
+          "durationSeconds": 277,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 74
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-Q75TOe74MYo",
+          "title": "تحميل البرامج المساعدة الخاصة بالفايربيز : Chat app 06 - Flutter & Firebase/Firestore",
+          "youtubeId": "Q75TOe74MYo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Q75TOe74MYo",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 7,
+          "durationSeconds": 430,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 75
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-pHGU9p1TOHQ",
+          "title": "كيفية تسجيل مستخدم جديد بقاعدة البيانات مع الفايربيز : Chat app 07 - Flutter & Firebase/Firestore",
+          "youtubeId": "pHGU9p1TOHQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pHGU9p1TOHQ",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 17,
+          "durationSeconds": 996,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 76
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-1gM7WT9KEiA",
+          "title": "كيفية عمل تسجيل دخول وخروج لمستخدم قديم مع الفايربيز : Chat app 08 - Flutter & Firebase/Firestore",
+          "youtubeId": "1gM7WT9KEiA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1gM7WT9KEiA",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 5,
+          "durationSeconds": 304,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 77
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-eqhYuom-tdI",
+          "title": "كيفية إضافة مؤشر التحميل قبل ظهور البيانات من الانترنت : Chat app 09 - Flutter & Firebase/Firestore",
+          "youtubeId": "eqhYuom-tdI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=eqhYuom-tdI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 8,
+          "durationSeconds": 457,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 78
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-1fn_l-Lq5J0",
+          "title": "كيفية حفظ الرسائل من التطبيق على قاعدة البيانات بالانترنت : Chat 10 - Flutter & Firebase/Firestore",
+          "youtubeId": "1fn_l-Lq5J0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1fn_l-Lq5J0",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 8,
+          "durationSeconds": 497,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 79
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-OQQFZu972iU",
+          "title": "كيفية استدعاء الرسائل أو الداتا من قاعدة البيانات الفايربيز : Chat 11 - Flutter & Firebase/Firestore",
+          "youtubeId": "OQQFZu972iU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OQQFZu972iU",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 5,
+          "durationSeconds": 308,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 80
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-q6SUsxiJH88",
+          "title": "كيفية دفع الرسائل وليس استدعائها من الفايربيز : Chat 12 - Flutter & Firebase/Firestore",
+          "youtubeId": "q6SUsxiJH88",
+          "youtubeUrl": "https://www.youtube.com/watch?v=q6SUsxiJH88",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 5,
+          "durationSeconds": 270,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 81
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-6J5nraNua6c",
+          "title": "استخدام الودجت الخاصة لعرض الرسائل على الشاشة من الفايربيز : Chat 13 - Flutter & Firebase/Firestore",
+          "youtubeId": "6J5nraNua6c",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6J5nraNua6c",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 9,
+          "durationSeconds": 528,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 82
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-mKqyw7pAFtE",
+          "title": "تصميم كيفية عرض الرسائل على شاشة الموبايل : Chat 14 - Flutter & Firebase/Firestore",
+          "youtubeId": "mKqyw7pAFtE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mKqyw7pAFtE",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 588,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 83
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt--8Lf6qV0bT8",
+          "title": "تصميم شاشة المحادثة : Chat 15 - Flutter & Firebase/Firestore",
+          "youtubeId": "-8Lf6qV0bT8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-8Lf6qV0bT8",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 9,
+          "durationSeconds": 536,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 84
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-FATHYzd-2gk",
+          "title": "ترتيب الرسائل حسب التوقيت وإبقاء التطبيق بحالة تسجيل دخول : Chat 16 - Flutter & Firebase/Firestore",
+          "youtubeId": "FATHYzd-2gk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=FATHYzd-2gk",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 6,
+          "durationSeconds": 335,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 85
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-wXtAm2zXE8Q",
+          "title": "تعلم فلاتر والفايربيز مع برمجة تطبيق محادثة : Chat app - Flutter & Firebase",
+          "youtubeId": "wXtAm2zXE8Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wXtAm2zXE8Q",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 132,
+          "durationSeconds": 7922,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 86
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-cloud-yt-_enL3bRiHVI",
+          "title": "كيفية نشر وتحميل تطبيق فلاتر على متجر تطبيقات جوجل - Flutter & Google Play Store",
+          "youtubeId": "_enL3bRiHVI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_enL3bRiHVI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 16,
+          "durationSeconds": 948,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 87
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "flutter-cloud-q-4ea674b92e",
+            "text": "What is Firestore’s role in the chat app?",
+            "options": [
+              "Issue authentication credentials",
+              "Persist and query shared messages",
+              "Lay out conversation widgets",
+              "Compile the Dart project"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "knbWcmJAWNA",
+            "videoTitle": "برمجة تطبيق موبايل مع قاعدة بيانات من الفايربيز : Chat mobile app - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-c37a8ce217",
+            "text": "When should sign-in navigate to the chat route?",
+            "options": [
+              "After authentication succeeds",
+              "After the user taps twice",
+              "When the field icon appears",
+              "As soon as the layout builds"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "KqtSJw85TzY",
+            "videoTitle": "التنقل بين صفحات تطبيق الموبايل : Chat mobile app 03 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q1",
+            "text": "Why connect a Flutter app to the intended Firebase project before testing chat?",
+            "options": [
+              "So every login automatically succeeds",
+              "So all user messages become local assets",
+              "So its Firebase services target the correct backend",
+              "So the Flutter layout stops rebuilding"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "dkkuMdCkQFo",
+            "videoTitle": "إنشاء مشروع فايربيز وربطه بالتطبيق : Chat mobile app 04 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-bfe9cb7173",
+            "text": "Why initialize Firebase before using a service plugin?",
+            "options": [
+              "It sets route animation speed",
+              "The plugin needs the configured Firebase app",
+              "It makes requests synchronous",
+              "It signs in the first user"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "dkkuMdCkQFo",
+            "videoTitle": "إنشاء مشروع فايربيز وربطه بالتطبيق : Chat mobile app 04 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-f1089a887a",
+            "text": "Which plugin exposes account and sign-in operations?",
+            "options": [
+              "cloud_firestore",
+              "firebase_core",
+              "firebase_auth",
+              "flutter_test"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "Q75TOe74MYo",
+            "videoTitle": "تحميل البرامج المساعدة الخاصة بالفايربيز : Chat app 06 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q2",
+            "text": "What should a sign-up screen do if account creation returns an error?",
+            "options": [
+              "Open the signed-in chat screen regardless",
+              "Wait indefinitely without feedback",
+              "Display a success message and discard the error",
+              "Keep the user on the form with an actionable error message"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "pHGU9p1TOHQ",
+            "videoTitle": "كيفية تسجيل مستخدم جديد بقاعدة البيانات مع الفايربيز : Chat app 07 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-7522008cd1",
+            "text": "Why handle sign-up errors after checking email format locally?",
+            "options": [
+              "Local validation writes the account",
+              "A valid email guarantees account creation",
+              "The account already exists when validation runs",
+              "The service can reject a valid-looking request"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "pHGU9p1TOHQ",
+            "videoTitle": "كيفية تسجيل مستخدم جديد بقاعدة البيانات مع الفايربيز : Chat app 07 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-b4eb4f0400",
+            "text": "What should be cleared or hidden on sign-out?",
+            "options": [
+              "The signed-in view and session-specific data",
+              "The shared chat collection",
+              "All installed packages",
+              "The Firebase project configuration"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "1gM7WT9KEiA",
+            "videoTitle": "كيفية عمل تسجيل دخول وخروج لمستخدم قديم مع الفايربيز : Chat app 08 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q3",
+            "text": "A message list shows a spinner while loading. Which additional state should render after a successful response with zero messages?",
+            "options": [
+              "A message-send error",
+              "An empty state",
+              "A fabricated chat message",
+              "A permanent spinner"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "eqhYuom-tdI",
+            "videoTitle": "كيفية إضافة مؤشر التحميل قبل ظهور البيانات من الانترنت : Chat app 09 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-644f8c9d78",
+            "text": "Where should the body and sender be saved so other clients can read them?",
+            "options": [
+              "The sending device’s app bar",
+              "The Firebase display name",
+              "The local composer only",
+              "Fields on a new message document"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "1fn_l-Lq5J0",
+            "videoTitle": "كيفية حفظ الرسائل من التطبيق على قاعدة البيانات بالانترنت : Chat 10 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-6701993894",
+            "text": "What does a successful chat query with no documents mean?",
+            "options": [
+              "The query completed with an empty result",
+              "The user must be signed out",
+              "The client is still loading",
+              "The client must be disconnected"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "OQQFZu972iU",
+            "videoTitle": "كيفية استدعاء الرسائل أو الداتا من قاعدة البيانات الفايربيز : Chat 11 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q4",
+            "text": "How should a chat screen keep showing new messages after the initial load?",
+            "options": [
+              "Add a new dummy message on every rebuild",
+              "Read a static list once when the app starts",
+              "Reload only when the user changes the theme",
+              "Listen to updates from the message query"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "q6SUsxiJH88",
+            "videoTitle": "كيفية دفع الرسائل وليس استدعائها من الفايربيز : Chat 12 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-158741a7b5",
+            "text": "What should a StreamBuilder show before receiving its initial chat snapshot?",
+            "options": [
+              "A copy of another account’s chat",
+              "A loading state",
+              "An assertion that the chat is empty",
+              "A sign-in success message"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "6J5nraNua6c",
+            "videoTitle": "استخدام الودجت الخاصة لعرض الرسائل على الشاشة من الفايربيز : Chat 13 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-3e45c4148c",
+            "text": "What should determine outgoing versus incoming message alignment?",
+            "options": [
+              "Use the message list index",
+              "Compare message text with the current composer",
+              "Compare sender identity with the authenticated user",
+              "Use device brightness"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "mKqyw7pAFtE",
+            "videoTitle": "تصميم كيفية عرض الرسائل على شاشة الموبايل : Chat 14 - Flutter & Firebase/Firestore"
+          },
+          {
+            "id": "flutter-cloud-q-01b9d2454e",
+            "text": "Which field lets different clients sort messages consistently by creation time?",
+            "options": [
+              "A consistent creation timestamp",
+              "The message bubble width",
+              "The number of words",
+              "Each device’s local list index"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "FATHYzd-2gk",
+            "videoTitle": "ترتيب الرسائل حسب التوقيت وإبقاء التطبيق بحالة تسجيل دخول : Chat 16 - Flutter & Firebase/Firestore"
+          }
+        ]
+      },
+      "project": {
+        "title": "Firebase Chat App",
+        "description": "Build a chat app with sign-in, a message composer, and an empty or loading state."
+      }
+    },
+    {
+      "id": "flutter-state-management",
+      "order": 5,
+      "title": "State Management with the Todo App",
+      "goal": "Move shared state from local widgets into Provider.",
+      "estimatedHours": 1.54,
+      "videos": [
+        {
+          "id": "flutter-state-management-yt-LfcDPKHBbtA",
+          "title": "برمجة تطبيق موبايل لإدارة المهام مع فلاتر : Todo app 01 - Flutter",
+          "youtubeId": "LfcDPKHBbtA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=LfcDPKHBbtA",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 1,
+          "durationSeconds": 76,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 88
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-JSvoNKCAqmI",
+          "title": "برمجة واجهة تطبيق موبايل إدارة المهام مع فلاتر : Todo app 02 - Flutter",
+          "youtubeId": "JSvoNKCAqmI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=JSvoNKCAqmI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 8,
+          "durationSeconds": 476,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 89
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-r0HQSEXSwfg",
+          "title": "عرض قائمة المهام : Todo app 03 - Flutter",
+          "youtubeId": "r0HQSEXSwfg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=r0HQSEXSwfg",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 4,
+          "durationSeconds": 246,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 90
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-z0XlxGV-O-w",
+          "title": "برمجة صفحة إضافة مهمة جديدة : Todo app 04 - Flutter",
+          "youtubeId": "z0XlxGV-O-w",
+          "youtubeUrl": "https://www.youtube.com/watch?v=z0XlxGV-O-w",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 7,
+          "durationSeconds": 432,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 91
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-uPd9mITpVBs",
+          "title": "شرح معنى حالة التطبيق : Todo app 05 - Flutter",
+          "youtubeId": "uPd9mITpVBs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uPd9mITpVBs",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 5,
+          "durationSeconds": 297,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 92
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-6jIenhu1Sns",
+          "title": "Stateful widget : Todo app 06 - Flutter",
+          "youtubeId": "6jIenhu1Sns",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6jIenhu1Sns",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 8,
+          "durationSeconds": 475,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 93
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-wMwtJ9DBTTo",
+          "title": "تحويل المهام وعرضهم في قائمة : Todo app 07 - Flutter",
+          "youtubeId": "wMwtJ9DBTTo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wMwtJ9DBTTo",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 9,
+          "durationSeconds": 539,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 94
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-lDgwt837gRE",
+          "title": "ListView builder : Todo app 08 - Flutter",
+          "youtubeId": "lDgwt837gRE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lDgwt837gRE",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 4,
+          "durationSeconds": 219,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 95
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-q8Ezruwv7HA",
+          "title": "إعادة تشغيل مربع التحديد : Todo app 09 - Flutter",
+          "youtubeId": "q8Ezruwv7HA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=q8Ezruwv7HA",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 3,
+          "durationSeconds": 181,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 96
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-2DiVwB0X1Bg",
+          "title": "رفع متغير لودجت أعلى في شجرة المكونات : Todo app 10 - Flutter",
+          "youtubeId": "2DiVwB0X1Bg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2DiVwB0X1Bg",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 5,
+          "durationSeconds": 282,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 97
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-KVPVT9gvGLE",
+          "title": "عرض المهمة الجديدة على الشاشة : Todo app 11 - Flutter",
+          "youtubeId": "KVPVT9gvGLE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KVPVT9gvGLE",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 7,
+          "durationSeconds": 413,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 98
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-GILkMtpdogk",
+          "title": "State management with Provider package : Todo app 12 - Flutter",
+          "youtubeId": "GILkMtpdogk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GILkMtpdogk",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 17,
+          "durationSeconds": 1003,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 99
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-VHODKtQW-Kk",
+          "title": "عرض المهمة الجديدة على الشاشة باستخدام البروفايدر : Todo app 13 - Flutter",
+          "youtubeId": "VHODKtQW-Kk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=VHODKtQW-Kk",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 6,
+          "durationSeconds": 344,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 100
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-WsCqMOpDqnE",
+          "title": "تحديد مهمة باستخدام البروفايدر : Todo app 14 - Flutter",
+          "youtubeId": "WsCqMOpDqnE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=WsCqMOpDqnE",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 5,
+          "durationSeconds": 275,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 101
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-state-management-yt-4KPWiwEHOUI",
+          "title": "حذف مهمة باستخدام البروفايدر وإنهاء التطبيق : Todo app 15 - Flutter",
+          "youtubeId": "4KPWiwEHOUI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4KPWiwEHOUI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 5,
+          "durationSeconds": 285,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 102
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "flutter-state-management-q-3749250425",
+            "text": "An input contains only whitespace. How should Add Task handle it?",
+            "options": [
+              "Trim and reject the empty value",
+              "Duplicate the last task",
+              "Clear the list",
+              "Create a whitespace-only task"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "z0XlxGV-O-w",
+            "videoTitle": "برمجة صفحة إضافة مهمة جديدة : Todo app 04 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q-3b5f2a746a",
+            "text": "Which value is task-list state?",
+            "options": [
+              "The declared package name",
+              "The Material import path",
+              "A fixed Add button label",
+              "A task’s completed flag"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "uPd9mITpVBs",
+            "videoTitle": "شرح معنى حالة التطبيق : Todo app 05 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q1",
+            "text": "Which mechanism can notify Flutter that a local StatefulWidget view needs rebuilding after a task toggle?",
+            "options": [
+              "Change the icon asset name",
+              "Create an unrelated route",
+              "Call setState around the local state change",
+              "Change a field without scheduling any update"
+            ],
+            "kind": "conceptual",
+            "difficulty": "foundation",
+            "videoRef": "6jIenhu1Sns",
+            "videoTitle": "Stateful widget : Todo app 06 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q-e7a428c4d1",
+            "text": "Which item should a list builder render for a supplied index?",
+            "options": [
+              "The widget class name",
+              "The model at that index",
+              "The theme’s brightness",
+              "The current composer text"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "wMwtJ9DBTTo",
+            "videoTitle": "تحويل المهام وعرضهم في قائمة : Todo app 07 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q2",
+            "text": "Which Flutter list constructor is designed to request children by index as needed?",
+            "options": [
+              "Row with all tasks as children",
+              "Column with all children created up front",
+              "SizedBox without children",
+              "ListView.builder"
+            ],
+            "kind": "conceptual",
+            "difficulty": "foundation",
+            "videoRef": "lDgwt837gRE",
+            "videoTitle": "ListView builder : Todo app 08 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q-e93f3f4253",
+            "text": "What should a checkbox’s displayed value reflect?",
+            "options": [
+              "The title length",
+              "Whether the list has at least two tasks",
+              "The index of the checkbox in the row",
+              "The task’s latest completion flag"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "q8Ezruwv7HA",
+            "videoTitle": "إعادة تشغيل مربع التحديد : Todo app 09 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q3",
+            "text": "The add-task screen and task list both need to work with the same collection. Where should the collection be owned?",
+            "options": [
+              "In every checkbox separately",
+              "In two independent mutable copies",
+              "In shared state above the consumers",
+              "In the label of the Add button"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "2DiVwB0X1Bg",
+            "videoTitle": "رفع متغير لودجت أعلى في شجرة المكونات : Todo app 10 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q-c3fdeee5df",
+            "text": "A form returns a new task title. What makes the task visible to all list consumers?",
+            "options": [
+              "Add it through the shared model",
+              "Rebuild without changing data",
+              "Change the background color",
+              "Keep it in a form-local string"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "KVPVT9gvGLE",
+            "videoTitle": "عرض المهمة الجديدة على الشاشة : Todo app 11 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q4",
+            "text": "A task is added to a ChangeNotifier model but listening widgets do not update. What should you check?",
+            "options": [
+              "Whether the icon file is larger than the screen",
+              "Whether model updates happen inside Text constructors",
+              "Whether the model calls notifyListeners after changing its data",
+              "Whether every task has the same label"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "GILkMtpdogk",
+            "videoTitle": "State management with Provider package : Todo app 12 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q-639ad1f475",
+            "text": "Which Provider access subscribes a widget to TaskModel updates during build?",
+            "options": [
+              "TaskModel()",
+              "context.watch<TaskModel>()",
+              "Navigator.of(context)",
+              "context.read<TaskModel>()"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "VHODKtQW-Kk",
+            "videoTitle": "عرض المهمة الجديدة على الشاشة باستخدام البروفايدر : Todo app 13 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q-5ecbbd24ce",
+            "text": "Which Provider access fits a tap callback that only needs to invoke a mutation?",
+            "options": [
+              "context.read<TaskModel>()",
+              "Re-registering the provider on tap",
+              "Creating an unrelated TaskModel",
+              "context.watch<TaskModel>() inside the callback"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "WsCqMOpDqnE",
+            "videoTitle": "تحديد مهمة باستخدام البروفايدر : Todo app 14 - Flutter"
+          },
+          {
+            "id": "flutter-state-management-q-5ae5153602",
+            "text": "Deleting from a filtered view removes the wrong task. How can the operation target the right record?",
+            "options": [
+              "Sort the rows before deleting by index",
+              "Delete using the stable task ID",
+              "Delete the last record instead",
+              "Delete using the visible index in the full list"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "4KPWiwEHOUI",
+            "videoTitle": "حذف مهمة باستخدام البروفايدر وإنهاء التطبيق : Todo app 15 - Flutter"
+          }
+        ]
+      },
+      "project": {
+        "title": "Provider-based Todo App",
+        "description": "Build a todo list with add, toggle and delete actions backed by one task model."
+      }
+    },
+    {
+      "id": "flutter-polish",
+      "order": 6,
+      "title": "UI Patterns and Firebase Sign-in Practice",
+      "goal": "Refine interaction patterns and practice email authentication.",
+      "estimatedHours": 1.09,
+      "videos": [
+        {
+          "id": "flutter-polish-yt-j_oO4jd5544",
+          "title": "فلاتر على الماشي - نافذة اختيار التاريخ : Flutter to go - Date Picker",
+          "youtubeId": "j_oO4jd5544",
+          "youtubeUrl": "https://www.youtube.com/watch?v=j_oO4jd5544",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 3,
+          "durationSeconds": 184,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 103
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-S4EuyOU43xc",
+          "title": "فلاتر على الماشي - نافذة اختيار التوقيت : Flutter to go - Date Picker",
+          "youtubeId": "S4EuyOU43xc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=S4EuyOU43xc",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 3,
+          "durationSeconds": 153,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 104
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-O692euMb57s",
+          "title": "فلاتر على الماشي - نافذة اختيار التاريخ والتوقيت معا : Flutter to go - DateTime Picker",
+          "youtubeId": "O692euMb57s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=O692euMb57s",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 5,
+          "durationSeconds": 285,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 105
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-lLe9LDzVPYk",
+          "title": "فلاتر على الماشي - نوافذ التبويب السفلية : Flutter to go - NavigationBar",
+          "youtubeId": "lLe9LDzVPYk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lLe9LDzVPYk",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 3,
+          "durationSeconds": 198,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 106
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-I-iglj1hXkY",
+          "title": "فلاتر على الماشي - نافذة مربع الحوار : Flutter to go - Pop-up Dialog",
+          "youtubeId": "I-iglj1hXkY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=I-iglj1hXkY",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 1,
+          "durationSeconds": 78,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 107
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-Cdd0lvEbTN0",
+          "title": "فلاتر على الماشي -  القائمة المنسدلة : Flutter to go - Dropdown Menu",
+          "youtubeId": "Cdd0lvEbTN0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Cdd0lvEbTN0",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 2,
+          "durationSeconds": 133,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 109
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt--z7wBTsMfvw",
+          "title": "فلاتر على الماشي -  حجم خط متناسب مع مساحة الصندوق : Flutter to go - FittedBox Widget",
+          "youtubeId": "-z7wBTsMfvw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-z7wBTsMfvw",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 2,
+          "durationSeconds": 101,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 110
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-dhRLHVXO3TA",
+          "title": "فلاتر على الماشي -  إعادة ترتيب قائمة عن طريق السحب : Flutter to go - Drag & Drop",
+          "youtubeId": "dhRLHVXO3TA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=dhRLHVXO3TA",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 2,
+          "durationSeconds": 102,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 111
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-rYnXYH4l7VA",
+          "title": "فلاتر على الماشي -  سحب وإفلات عنصر على الشاشة : Flutter to go - Drag & Drop",
+          "youtubeId": "rYnXYH4l7VA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rYnXYH4l7VA",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 4,
+          "durationSeconds": 238,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 112
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-71phqmaMsKc",
+          "title": "فلاتر على الماشي -  تصميم متناسب ومتجاوب مع جميع الشاشات : Flutter to go - Responsive Design",
+          "youtubeId": "71phqmaMsKc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=71phqmaMsKc",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 3,
+          "durationSeconds": 207,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 113
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-bxIcWZIZ0HI",
+          "title": "برمجة صفحة تسجيل الدخول مع الفايربيز : Firebase - Sign In #1 - Flutter",
+          "youtubeId": "bxIcWZIZ0HI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bxIcWZIZ0HI",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 12,
+          "durationSeconds": 702,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 114
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-4vx8uJieD28",
+          "title": "إنشاء وربط حساب فايربيز لأجهزة الأندرويد والآبل : Firebase - Setup #2 - Flutter",
+          "youtubeId": "4vx8uJieD28",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4vx8uJieD28",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 8,
+          "durationSeconds": 456,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 115
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-eUWYn1aajrM",
+          "title": "تسجيل دخول المستخدم باستخدام الايميل وكلمة السر مع الفايربيز : Firebase - Sign in #3 - Flutter",
+          "youtubeId": "eUWYn1aajrM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=eUWYn1aajrM",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 9,
+          "durationSeconds": 546,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 116
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "flutter-polish-yt-Z7P3ZVhS9iE",
+          "title": "برمجة صفحة تسجيل المستخدم : Firebase - Sign up #4 - Flutter",
+          "youtubeId": "Z7P3ZVhS9iE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Z7P3ZVhS9iE",
+          "channel": "Ammar Alkhatib",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 9,
+          "durationSeconds": 550,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "playlistTitle": "كورس فلاتر كامل للمبتدئين من الصفر - تطوير وبرمجة تطبيقات الموبايل",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLw6Y5u47CYq47oDw63bMqkq06fjuoK_GJ",
+            "originalPosition": 117
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "flutter-polish-q1",
+            "text": "What should happen to an existing selected date when a user cancels the date picker?",
+            "options": [
+              "Advance it by one day",
+              "Replace it with today every time",
+              "Keep the existing date",
+              "Clear it regardless of user intent"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "j_oO4jd5544",
+            "videoTitle": "فلاتر على الماشي - نافذة اختيار التاريخ : Flutter to go - Date Picker"
+          },
+          {
+            "id": "flutter-polish-q-1ea570acb3",
+            "text": "Which standard Material picker selects an hour and minute?",
+            "options": [
+              "showDateRangePicker",
+              "showDatePicker",
+              "showMenu",
+              "showTimePicker"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "S4EuyOU43xc",
+            "videoTitle": "فلاتر على الماشي - نافذة اختيار التوقيت : Flutter to go - Date Picker"
+          },
+          {
+            "id": "flutter-polish-q-899139aa3d",
+            "text": "A reminder keeps its saved time when the selected date changes. How should the values be combined?",
+            "options": [
+              "Use the new date with the saved hour and minute",
+              "Add the hour to the current clock time",
+              "Keep the old day and change only the month",
+              "Always use midnight on the new date"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "O692euMb57s",
+            "videoTitle": "فلاتر على الماشي - نافذة اختيار التاريخ والتوقيت معا : Flutter to go - DateTime Picker"
+          },
+          {
+            "id": "flutter-polish-q-c2b956b9a4",
+            "text": "How does a NavigationBar highlight the newly tapped destination?",
+            "options": [
+              "Use a separate bar for the highlight",
+              "Change the icon directly during build",
+              "Update selectedIndex after onDestinationSelected",
+              "Set selectedIndex to zero after every tap"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "lLe9LDzVPYk",
+            "videoTitle": "فلاتر على الماشي - نوافذ التبويب السفلية : Flutter to go - NavigationBar"
+          },
+          {
+            "id": "flutter-polish-q2",
+            "text": "A delete dialog needs to let users decline. When should deletion run?",
+            "options": [
+              "When the cancel button receives focus",
+              "Whenever the dialog closes",
+              "When the dialog first opens",
+              "After an explicit confirmation result"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "I-iglj1hXkY",
+            "videoTitle": "فلاتر على الماشي - نافذة مربع الحوار : Flutter to go - Pop-up Dialog"
+          },
+          {
+            "id": "flutter-polish-q-74aa9fb813",
+            "text": "A dropdown shows no current choice after selection. What should be checked?",
+            "options": [
+              "The dropdown is inside a scroll view",
+              "Every menu row uses the same text size",
+              "The selected value is updated and exists in the item list",
+              "The labels are the same length"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "Cdd0lvEbTN0",
+            "videoTitle": "فلاتر على الماشي -  القائمة المنسدلة : Flutter to go - Dropdown Menu"
+          },
+          {
+            "id": "flutter-polish-q-c16624449f",
+            "text": "How does FittedBox accommodate an oversized child within constrained dimensions?",
+            "options": [
+              "Insert line breaks automatically",
+              "Scale the child according to the fit",
+              "Expand the viewport without limit",
+              "Shorten the underlying string"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "-z7wBTsMfvw",
+            "videoTitle": "فلاتر على الماشي -  حجم خط متناسب مع مساحة الصندوق : Flutter to go - FittedBox Widget"
+          },
+          {
+            "id": "flutter-polish-q3",
+            "text": "A reorder callback receives oldIndex 0 and newIndex 3 for [A, B, C]. After removing A and adjusting the downward destination, what order should result?",
+            "options": [
+              "A, C, B",
+              "B, A, C",
+              "C, A, B",
+              "B, C, A"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "dhRLHVXO3TA",
+            "videoTitle": "فلاتر على الماشي -  إعادة ترتيب قائمة عن طريق السحب : Flutter to go - Drag & Drop"
+          },
+          {
+            "id": "flutter-polish-q4",
+            "text": "A two-column layout overflows on narrow screens. What should the layout decision use?",
+            "options": [
+              "The number of requests made to Firebase",
+              "The available layout width to choose between one and two columns",
+              "The user’s account age",
+              "The OS name as the only input"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "71phqmaMsKc",
+            "videoTitle": "فلاتر على الماشي -  تصميم متناسب ومتجاوب مع جميع الشاشات : Flutter to go - Responsive Design"
+          },
+          {
+            "id": "flutter-polish-q-8748961cfa",
+            "text": "How can a sign-in form avoid duplicate requests from repeated taps?",
+            "options": [
+              "Clear the email field on every tap",
+              "Disable submission while the request is pending",
+              "Keep the button active for parallel sign-ins",
+              "Start a new request on each spinner rebuild"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "bxIcWZIZ0HI",
+            "videoTitle": "برمجة صفحة تسجيل الدخول مع الفايربيز : Firebase - Sign In #1 - Flutter"
+          },
+          {
+            "id": "flutter-polish-q-c5447b18ab",
+            "text": "Which operation signs in an existing Firebase email/password account?",
+            "options": [
+              "signInWithEmailAndPassword",
+              "createUserWithEmailAndPassword",
+              "sendPasswordResetEmail",
+              "signOut"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "eUWYn1aajrM",
+            "videoTitle": "تسجيل دخول المستخدم باستخدام الايميل وكلمة السر مع الفايربيز : Firebase - Sign in #3 - Flutter"
+          },
+          {
+            "id": "flutter-polish-q-582fdaa0c5",
+            "text": "Password and confirmation differ on sign-up. What should the form do?",
+            "options": [
+              "Show the mismatch before requesting account creation",
+              "Send both values as separate credentials",
+              "Navigate to the signed-in screen immediately",
+              "Ignore the confirmation and report a remote error"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "Z7P3ZVhS9iE",
+            "videoTitle": "برمجة صفحة تسجيل المستخدم : Firebase - Sign up #4 - Flutter"
+          }
+        ]
+      },
+      "project": {
+        "title": "UI Enhancements and Firebase Auth Practice",
+        "description": "Add a due-date picker and delete confirmation to the todo app, then build a separate sign-in/sign-up flow."
+      }
+    },
+    {
+      "id": "flutter-practical-project",
+      "order": 7,
+      "title": "Practical Flutter Project",
+      "goal": "Integrate UI, navigation, state and data in a complete app.",
+      "estimatedHours": 0.63,
+      "videos": [
+        {
+          "id": "flutter-practical-project-yt-qs7yjI43Ozw",
+          "title": "تحدي 40 يوم لتعلم البرمجة | Flutter",
+          "youtubeId": "qs7yjI43Ozw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qs7yjI43Ozw",
+          "channel": "راكوان للبرمجة - CodeRK",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 38,
+          "durationSeconds": 2271,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "video",
+            "videoId": "qs7yjI43Ozw",
+            "videoUrl": "https://www.youtube.com/watch?v=qs7yjI43Ozw"
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "flutter-practical-project-q1",
+            "text": "A Flutter button fetches remote data. Where should loading status be set so the UI reflects a pending request?",
+            "options": [
+              "Only after the screen is closed",
+              "Only after the response is parsed",
+              "Before awaiting the request",
+              "Only inside the successful response widget"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "qs7yjI43Ozw",
+            "videoTitle": "تحدي 40 يوم لتعلم البرمجة | Flutter"
+          },
+          {
+            "id": "flutter-practical-project-q2",
+            "text": "An async request fails in the project app. How should the view recover?",
+            "options": [
+              "Duplicate the failed response in UI state",
+              "Show an empty success state regardless",
+              "Leave loading active until app restart",
+              "Clear loading and show an error with a retry action"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "qs7yjI43Ozw",
+            "videoTitle": "تحدي 40 يوم لتعلم البرمجة | Flutter"
+          },
+          {
+            "id": "flutter-practical-project-q3",
+            "text": "Which organization makes an API-driven Flutter screen easier to test?",
+            "options": [
+              "Start a new request on every build call",
+              "Store every response in an icon widget",
+              "Copy the same request logic into every text field",
+              "Separate fetching and parsing from widget rendering"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "qs7yjI43Ozw",
+            "videoTitle": "تحدي 40 يوم لتعلم البرمجة | Flutter"
+          },
+          {
+            "id": "flutter-practical-project-q4",
+            "text": "A response arrives after the user leaves a StatefulWidget screen. What check is appropriate before calling setState?",
+            "options": [
+              "Check only whether the HTTP request succeeded",
+              "Check that the State is still mounted",
+              "Check only whether internet connectivity is still available",
+              "Check only whether the State was mounted before sending the request"
+            ],
+            "kind": "debugging",
+            "difficulty": "applied",
+            "videoRef": "qs7yjI43Ozw",
+            "videoTitle": "تحدي 40 يوم لتعلم البرمجة | Flutter"
+          },
+          {
+            "id": "flutter-practical-project-q-e17bd56bda",
+            "text": "Which test demonstrates that a data screen handles delayed responses?",
+            "options": [
+              "Use a controllable delay and verify loading followed by content",
+              "Wait without checking the UI",
+              "Use an immediate success response only",
+              "Check only that the app starts"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "qs7yjI43Ozw",
+            "videoTitle": "تحدي 40 يوم لتعلم البرمجة | Flutter"
+          },
+          {
+            "id": "flutter-practical-project-q-5f7f6f114f",
+            "text": "A successful HTTP response contains JSON in an unexpected shape. What should happen?",
+            "options": [
+              "Report a parsing error with a recoverable state",
+              "Assume every expected field is present",
+              "Retry indefinitely without changing anything",
+              "Present old data as the current response"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "qs7yjI43Ozw",
+            "videoTitle": "تحدي 40 يوم لتعلم البرمجة | Flutter"
+          },
+          {
+            "id": "flutter-practical-project-q-2b7fcb1581",
+            "text": "What should identify an API item when opening its details view?",
+            "options": [
+              "Its index in the last response",
+              "The stable API identifier",
+              "When its card first appeared",
+              "The app bar title"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "qs7yjI43Ozw",
+            "videoTitle": "تحدي 40 يوم لتعلم البرمجة | Flutter"
+          },
+          {
+            "id": "flutter-practical-project-q-ae08670c53",
+            "text": "An old user’s content remains visible after sign-out. What should the app do?",
+            "options": [
+              "Wait until the app restarts",
+              "Hide the sign-in button only",
+              "Invalidate account-scoped state when authentication changes",
+              "Keep the data until manual navigation"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "qs7yjI43Ozw",
+            "videoTitle": "تحدي 40 يوم لتعلم البرمجة | Flutter"
+          }
+        ]
+      },
+      "project": {
+        "title": "Final Practical Flutter Project",
+        "description": "Rebuild the demonstrated app and verify one successful, loading, and failed data flow."
+      }
+    }
+  ],
+  "roadmapVersion": "mobile-flutter-approved-curriculum-v1"
+}

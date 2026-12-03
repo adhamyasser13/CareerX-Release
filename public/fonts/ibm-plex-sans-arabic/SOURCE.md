@@ -1,0 +1,1 @@
+IBM Plex Sans Arabic from IBM’s official `@ibm/plex-sans-arabic@1.1.0` release. The included unmodified WOFF2 faces are Regular (400), SemiBold (600), and Bold (700). See the accompanying SIL Open Font License.

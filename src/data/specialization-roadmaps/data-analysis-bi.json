@@ -1,0 +1,721 @@
+{
+  "id": "data-analysis-bi",
+  "title": "BI & Dashboarding",
+  "level": "beginner",
+  "description": "BI & Dashboarding",
+  "prerequisites": "Basic data literacy and a Power BI Desktop environment.",
+  "coverageNotes": "Data preparation, filtering, interaction, matrix, DAX and report/dashboard examples are visible. Star-schema modeling, full Power Query depth, Tableau and Service sharing/deployment are unverified.",
+  "stages": [
+    {
+      "id": "bi-prepare",
+      "order": 1,
+      "title": "Power BI preparation and interactive visuals",
+      "goal": "Load prepared data and create interactive visuals with filters and formatting.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 4.79,
+      "videos": [
+        {
+          "id": "lesson-v_re3WCPOjI",
+          "title": "تجهيز البيانات    كورس الباور بي حلقه 1   PowerBI Course  Arabic  E1   تجهيز البيانات",
+          "youtubeId": "v_re3WCPOjI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=v_re3WCPOjI",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 2796,
+          "durationMin": 47,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-n_OnRL0XHZA",
+          "title": "حلقه 2   Small Multiples كورس الباور بي اي  PowerBI  Arabic",
+          "youtubeId": "n_OnRL0XHZA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=n_OnRL0XHZA",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 922,
+          "durationMin": 15,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-3bDK3kpPBMg",
+          "title": "Filtering - كورس الباور بي اي - PowerBI  (Arabic)  - حلقه 3",
+          "youtubeId": "3bDK3kpPBMg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3bDK3kpPBMg",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 669,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-ALnZsmApn-g",
+          "title": "حلقه 4 -  Interactions - كورس الباور بي اي  (PowerBI  Arabic)",
+          "youtubeId": "ALnZsmApn-g",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ALnZsmApn-g",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 552,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-Wd3wfQ70RRI",
+          "title": "حلقه 5 -  جدول المصفوفات في باور بي اي -  Power Bi Arabic Matrix Tables",
+          "youtubeId": "Wd3wfQ70RRI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Wd3wfQ70RRI",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 790,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-iSz-tpUQXIc",
+          "title": "حلقه 6  -  التنسيق الشرطي في باور بي اي  -  Conditional Formatting - PowerBi Arabic",
+          "youtubeId": "iSz-tpUQXIc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=iSz-tpUQXIc",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 699,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 6
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-bi.bi-prepare.q01",
+            "text": "What should you check before aggregating a revenue column imported as text?",
+            "options": [
+              "That the chart uses a dark theme",
+              "That all report pages have the same name",
+              "That the model has a matrix visual",
+              "That it has been converted to a suitable numeric data type"
+            ],
+            "videoRef": "v_re3WCPOjI",
+            "kind": "best-practice",
+            "videoTitle": "تجهيز البيانات    كورس الباور بي حلقه 1   PowerBI Course  Arabic  E1   تجهيز البيانات"
+          },
+          {
+            "id": "data-analysis-bi.bi-prepare.q02",
+            "text": "Why inspect rows after changing a date column's type?",
+            "options": [
+              "To ensure every date appears only once",
+              "To keep all original text values unchanged",
+              "To catch values that failed conversion or were interpreted incorrectly",
+              "To make every visual ignore date filtering"
+            ],
+            "videoRef": "v_re3WCPOjI",
+            "kind": "analytical-reasoning",
+            "videoTitle": "تجهيز البيانات    كورس الباور بي حلقه 1   PowerBI Course  Arabic  E1   تجهيز البيانات"
+          },
+          {
+            "id": "data-analysis-bi.bi-prepare.q03",
+            "text": "What does a small-multiples visual do?",
+            "options": [
+              "Combines categories into one series without labels",
+              "Creates a comparable panel for each category",
+              "Creates a new table for every month",
+              "Displays only one global KPI"
+            ],
+            "videoRef": "n_OnRL0XHZA",
+            "kind": "conceptual",
+            "videoTitle": "حلقه 2   Small Multiples كورس الباور بي اي  PowerBI  Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-prepare.q04",
+            "text": "What makes comparisons across regional small-multiple panels easier?",
+            "options": [
+              "Use a different unit in each panel",
+              "Hide all categories except the highest",
+              "Sort each panel's dates differently",
+              "Use consistent axes when comparing magnitudes"
+            ],
+            "videoRef": "n_OnRL0XHZA",
+            "kind": "best-practice",
+            "videoTitle": "حلقه 2   Small Multiples كورس الباور بي اي  PowerBI  Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-prepare.q05",
+            "text": "Which filter scope is appropriate when only one visual should show the current year?",
+            "options": [
+              "Page-level filter",
+              "Report-level filter",
+              "Visual-level filter",
+              "Data source removal"
+            ],
+            "videoRef": "3bDK3kpPBMg",
+            "kind": "practical",
+            "videoTitle": "Filtering - كورس الباور بي اي - PowerBI  (Arabic)  - حلقه 3"
+          },
+          {
+            "id": "data-analysis-bi.bi-prepare.q06",
+            "text": "Which filter scope changes visuals across all pages in a report?",
+            "options": [
+              "Report-level filter",
+              "Visual-level filter",
+              "Single-page filter",
+              "Matrix row grouping"
+            ],
+            "videoRef": "3bDK3kpPBMg",
+            "kind": "practical",
+            "videoTitle": "Filtering - كورس الباور بي اي - PowerBI  (Arabic)  - حلقه 3"
+          },
+          {
+            "id": "data-analysis-bi.bi-prepare.q07",
+            "text": "Selecting a chart category should leave the target card alone. What should you set for the interaction with that card?",
+            "options": [
+              "Filter",
+              "None",
+              "Highlight",
+              "Drill down"
+            ],
+            "videoRef": "ALnZsmApn-g",
+            "kind": "debugging",
+            "videoTitle": "حلقه 4 -  Interactions - كورس الباور بي اي  (PowerBI  Arabic)"
+          },
+          {
+            "id": "data-analysis-bi.bi-prepare.q08",
+            "text": "To see Sales by region down the left and by month across the top of a matrix, which layout fits?",
+            "options": [
+              "Region in Rows, Month in Columns, Sales in Values",
+              "Month in Rows, Sales in Columns, Region in Values",
+              "Region and Month in Values, Sales in Rows",
+              "Sales in Rows, Region in Columns, Month in Values"
+            ],
+            "videoRef": "Wd3wfQ70RRI",
+            "kind": "practical",
+            "videoTitle": "حلقه 5 -  جدول المصفوفات في باور بي اي -  Power Bi Arabic Matrix Tables"
+          },
+          {
+            "id": "data-analysis-bi.bi-prepare.q09",
+            "text": "What can conditional formatting highlight without changing the reported Sales values?",
+            "options": [
+              "Cells below a chosen threshold",
+              "Only categories with no data columns",
+              "The text of the source file",
+              "Only values permanently removed from the model"
+            ],
+            "videoRef": "iSz-tpUQXIc",
+            "kind": "practical",
+            "videoTitle": "حلقه 6  -  التنسيق الشرطي في باور بي اي  -  Conditional Formatting - PowerBi Arabic"
+          }
+        ]
+      },
+      "project": {
+        "title": "Power BI preparation and interactive visuals",
+        "description": "Create a filtered sales report page."
+      },
+      "optionalVideos": [
+        {
+          "id": "foundation-power-query-missing-values-v1",
+          "title": "17. نتعامل إزاي مع Missing Values؟ | Data Cleaning with Power Query",
+          "youtubeId": "kQNQX9bBgSQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kQNQX9bBgSQ",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1403,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 6,
+          "sharedLessonId": "foundation-power-query-missing-values-v1",
+          "timing": "After initial Power Query setup",
+          "prerequisites": "Power Query basics and equivalent UI; compare the demonstrated missing-value workflow before using it in Power BI."
+        }
+      ]
+    },
+    {
+      "id": "bi-dax",
+      "order": 2,
+      "title": "DAX measures and calculations",
+      "goal": "Build measures and calculated columns using the named DAX functions.",
+      "prerequisiteStageIds": [
+        "bi-prepare"
+      ],
+      "estimatedHours": 5.97,
+      "videos": [
+        {
+          "id": "lesson-nVEX9y7q_-Q",
+          "title": "حلقه 7 -  Measures -   كورس باور بي اي   الداكس -  Power BI Arabic",
+          "youtubeId": "nVEX9y7q_-Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nVEX9y7q_-Q",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 569,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-QufElqodPRw",
+          "title": "حلقه 8  -  باور بي اي - (Calculated Columns  - (PowerBi  Arabic",
+          "youtubeId": "QufElqodPRw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=QufElqodPRw",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 776,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-PoNsSTvbbM4",
+          "title": "حلقه 9  -   باور بي اي -   داكس  معادلة  Power Bi Arabic - Calculate",
+          "youtubeId": "PoNsSTvbbM4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=PoNsSTvbbM4",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 781,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-W9x4Xk7BVUI",
+          "title": "حلقه 10   باور بي اي   داكس معادلة    IF    PowerBI  Arabic  Dax",
+          "youtubeId": "W9x4Xk7BVUI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=W9x4Xk7BVUI",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 1397,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-uy-qgyfkBDQ",
+          "title": "حلقه 11  -  باور بي اي   داكس  معادلة -  PowerBi  (Arabic) - LookupValue",
+          "youtubeId": "uy-qgyfkBDQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uy-qgyfkBDQ",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 611,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-2YCzQWJFhCs",
+          "title": "حلقه 12  -   باور بي اي   داكس  معادلة  PowerBi  Arabic)   SumX,AverageX  )",
+          "youtubeId": "2YCzQWJFhCs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2YCzQWJFhCs",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 934,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-0urIJdA81Is",
+          "title": "حلقه 13    باور بي اي   داكس  معادلة Switch  PowerBi  Arabic",
+          "youtubeId": "0urIJdA81Is",
+          "youtubeUrl": "https://www.youtube.com/watch?v=0urIJdA81Is",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 709,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-uk9pDH_ygqg",
+          "title": "حلقه 14 -  باور بي اي   داكس  المتغيرات -  PowerBi  Arabic -  Dax Variables",
+          "youtubeId": "uk9pDH_ygqg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uk9pDH_ygqg",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 1313,
+          "durationMin": 22,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 14
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-bi.bi-dax.q01",
+            "text": "Why use a measure for a total that should respond to a region slicer?",
+            "options": [
+              "A measure stores a separate value in every source row",
+              "A measure is evaluated in the current filter context",
+              "A measure always ignores slicers",
+              "A measure permanently fixes the refresh-time total"
+            ],
+            "videoRef": "nVEX9y7q_-Q",
+            "kind": "conceptual",
+            "videoTitle": "حلقه 7 -  Measures -   كورس باور بي اي   الداكس -  Power BI Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q02",
+            "text": "Which expression defines a basic total sales measure?",
+            "options": [
+              "COUNTROWS(Sales)",
+              "Sales[Amount] * 2",
+              "SUM(Sales[Amount])",
+              "DISTINCTCOUNT(Sales[Amount])"
+            ],
+            "videoRef": "nVEX9y7q_-Q",
+            "kind": "practical",
+            "videoTitle": "حلقه 7 -  Measures -   كورس باور بي اي   الداكس -  Power BI Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q03",
+            "text": "A row-level label is needed as a categorical field. Which model object fits?",
+            "options": [
+              "A calculated measure alone",
+              "A report-level filter",
+              "A visual title",
+              "A calculated column"
+            ],
+            "videoRef": "QufElqodPRw",
+            "kind": "practical",
+            "videoTitle": "حلقه 8  -  باور بي اي - (Calculated Columns  - (PowerBi  Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q04",
+            "text": "When are imported-model calculated column values generally computed?",
+            "options": [
+              "Only when their visual is exported",
+              "Only after a user clicks a card",
+              "At every mouse movement",
+              "During model processing or refresh"
+            ],
+            "videoRef": "QufElqodPRw",
+            "kind": "conceptual",
+            "videoTitle": "حلقه 8  -  باور بي اي - (Calculated Columns  - (PowerBi  Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q05",
+            "text": "What does CALCULATE([Sales], Store[Region] = \"East\") do?",
+            "options": [
+              "Creates a calculated column called East",
+              "Evaluates the measure with East as the region filter",
+              "Renames the measure East",
+              "Adds every region's Sales twice"
+            ],
+            "videoRef": "PoNsSTvbbM4",
+            "kind": "code-interpretation",
+            "videoTitle": "حلقه 9  -   باور بي اي -   داكس  معادلة  Power Bi Arabic - Calculate"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q06",
+            "text": "What does IF(8 > 10, \"High\", \"Low\") return in DAX?",
+            "options": [
+              "8",
+              "\"High\"",
+              "BLANK()",
+              "\"Low\""
+            ],
+            "videoRef": "W9x4Xk7BVUI",
+            "kind": "code-output",
+            "videoTitle": "حلقه 10   باور بي اي   داكس معادلة    IF    PowerBI  Arabic  Dax"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q07",
+            "text": "Which DAX function can retrieve a category label by matching an exact product code in a lookup table?",
+            "options": [
+              "SUMX",
+              "CALCULATE",
+              "LOOKUPVALUE",
+              "SWITCH"
+            ],
+            "videoRef": "uy-qgyfkBDQ",
+            "kind": "practical",
+            "videoTitle": "حلقه 11  -  باور بي اي   داكس  معادلة -  PowerBi  (Arabic) - LookupValue"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q08",
+            "text": "A LOOKUPVALUE search matches two rows with different category labels and supplies no alternateResult. What issue follows?",
+            "options": [
+              "The result is ambiguous and the evaluation can error",
+              "The labels concatenate by default",
+              "Both labels are returned as a table",
+              "The first label is always returned"
+            ],
+            "videoRef": "uy-qgyfkBDQ",
+            "kind": "debugging",
+            "videoTitle": "حلقه 11  -  باور بي اي   داكس  معادلة -  PowerBi  (Arabic) - LookupValue"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q09",
+            "text": "What does SUMX(Sales, Sales[Qty] * Sales[Price]) compute?",
+            "options": [
+              "Only the first row's value",
+              "The sum of the per-row quantity-price products",
+              "The product of the sums of both columns",
+              "The sum of the two columns without multiplication"
+            ],
+            "videoRef": "2YCzQWJFhCs",
+            "kind": "code-interpretation",
+            "videoTitle": "حلقه 12  -   باور بي اي   داكس  معادلة  PowerBi  Arabic)   SumX,AverageX  )"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q10",
+            "text": "Why choose AVERAGEX when the value to average is an expression such as units times price per row?",
+            "options": [
+              "It sorts rows before adding them",
+              "It returns a total instead of an average",
+              "It evaluates the expression for each row before averaging",
+              "It converts every expression to a column name"
+            ],
+            "videoRef": "2YCzQWJFhCs",
+            "kind": "conceptual",
+            "videoTitle": "حلقه 12  -   باور بي اي   داكس  معادلة  PowerBi  Arabic)   SumX,AverageX  )"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q11",
+            "text": "Which function compactly assigns separate labels for status codes 1, 2, and 3 plus a default?",
+            "options": [
+              "SWITCH",
+              "AVERAGE",
+              "LOOKUPVALUE without a lookup table",
+              "SUM"
+            ],
+            "videoRef": "0urIJdA81Is",
+            "kind": "practical",
+            "videoTitle": "حلقه 13    باور بي اي   داكس  معادلة Switch  PowerBi  Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-dax.q12",
+            "text": "Why store a repeated DAX subexpression in VAR?",
+            "options": [
+              "Give the value a name and reuse it within the expression",
+              "Automatically remove filter context",
+              "Persist it as a source table column",
+              "Allow it to change whenever referenced"
+            ],
+            "videoRef": "uk9pDH_ygqg",
+            "kind": "best-practice",
+            "videoTitle": "حلقه 14 -  باور بي اي   داكس  المتغيرات -  PowerBi  Arabic -  Dax Variables"
+          }
+        ]
+      },
+      "project": {
+        "title": "DAX measures and calculations",
+        "description": "Add sales and category indicators with documented measure logic."
+      },
+      "optionalVideos": [
+        {
+          "id": "foundation-business-kpis-v1",
+          "title": "5. Mindset | كيف تقيس الأداء و النجاح؟ | KPIs vs Metrics Explained",
+          "youtubeId": "Y7rvx8KJ710",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Y7rvx8KJ710",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 932,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 18,
+          "sharedLessonId": "foundation-business-kpis-v1",
+          "timing": "Before building KPI measures",
+          "prerequisites": "Prepare a business goal and dataset; conceptual bridge, independent of Power BI setup."
+        },
+        {
+          "id": "foundation-star-schema-v1",
+          "title": "21. Star Schema في Data Modeling | شرح عملي + Case Study",
+          "youtubeId": "i7UAcGtuOlc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=i7UAcGtuOlc",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 2422,
+          "durationMin": 40,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 2,
+          "sharedLessonId": "foundation-star-schema-v1",
+          "timing": "Before multi-table measures",
+          "prerequisites": "Keys and relationships first; the source uses Power Pivot, so carry concepts over without requiring its interface."
+        }
+      ]
+    },
+    {
+      "id": "bi-report",
+      "order": 3,
+      "title": "Power BI reports and dashboard",
+      "goal": "Combine visuals into a report and follow the dashboard demonstration.",
+      "prerequisiteStageIds": [
+        "bi-dax"
+      ],
+      "estimatedHours": 4.61,
+      "videos": [
+        {
+          "id": "lesson-RNqOXH0wVi0",
+          "title": "حلقه 17 -  باور بي اي -  رسم بياني هرمي  -Power Bi Arabic-  TreeMap Chart",
+          "youtubeId": "RNqOXH0wVi0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RNqOXH0wVi0",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 663,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 17
+        },
+        {
+          "id": "lesson-4c9fxPLbeIw",
+          "title": "حلقه 18   باور بي اي   اعداد التقارير  Reports   Power Bi Arabic",
+          "youtubeId": "4c9fxPLbeIw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4c9fxPLbeIw",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 3678,
+          "durationMin": 61,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 18
+        },
+        {
+          "id": "lesson-ANG3-MaJxF0",
+          "title": "حلقه 19   باور بي اي   لوحة المعلومات  Dashboard  Power Bi Arabic",
+          "youtubeId": "ANG3-MaJxF0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ANG3-MaJxF0",
+          "channel": "Mohamed Al Assaal - اتعلم مع العسال",
+          "channelId": "UCIchWfEE4FevYhRh9HXsSbw",
+          "language": null,
+          "durationSeconds": 1445,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLXlHqMRg9lAZPJ5loaPck60I91kAwMhT3",
+          "sourcePlaylistPosition": 19
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-bi.bi-report.q01",
+            "text": "In a treemap, what typically represents a category's quantitative magnitude?",
+            "options": [
+              "Its displayed name length",
+              "Its alphabetical position",
+              "The border color alone",
+              "The area of its rectangle"
+            ],
+            "videoRef": "RNqOXH0wVi0",
+            "kind": "conceptual",
+            "videoTitle": "حلقه 17 -  باور بي اي -  رسم بياني هرمي  -Power Bi Arabic-  TreeMap Chart"
+          },
+          {
+            "id": "data-analysis-bi.bi-report.q02",
+            "text": "Which comparison is a good use for a treemap?",
+            "options": [
+              "Each department's share of total spending",
+              "Correlation between two continuous measures",
+              "Exact daily changes over a long sequence",
+              "Small differences that must be compared precisely with aligned lengths"
+            ],
+            "videoRef": "RNqOXH0wVi0",
+            "kind": "analytical-reasoning",
+            "videoTitle": "حلقه 17 -  باور بي اي -  رسم بياني هرمي  -Power Bi Arabic-  TreeMap Chart"
+          },
+          {
+            "id": "data-analysis-bi.bi-report.q03",
+            "text": "What should be the first design input for a report about service performance?",
+            "options": [
+              "The report's export page order",
+              "The number of visualization types available",
+              "The decisions the intended audience must make",
+              "A list of the longest column names"
+            ],
+            "videoRef": "4c9fxPLbeIw",
+            "kind": "practical",
+            "videoTitle": "حلقه 18   باور بي اي   اعداد التقارير  Reports   Power Bi Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-report.q04",
+            "text": "What should a percentage KPI label include to aid interpretation?",
+            "options": [
+              "What the percentage measures and its population or period",
+              "A title copied from the project directory",
+              "Every source column name",
+              "Only the number and a color"
+            ],
+            "videoRef": "4c9fxPLbeIw",
+            "kind": "best-practice",
+            "videoTitle": "حلقه 18   باور بي اي   اعداد التقارير  Reports   Power Bi Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-report.q05",
+            "text": "A page has two charts that answer the same question with the same data. Which change improves focus?",
+            "options": [
+              "Remove chart titles to save space",
+              "Combine unrelated axes with no labels",
+              "Keep the clearer chart and use space for a distinct decision need",
+              "Add a duplicate with new colors"
+            ],
+            "videoRef": "4c9fxPLbeIw",
+            "kind": "analytical-reasoning",
+            "videoTitle": "حلقه 18   باور بي اي   اعداد التقارير  Reports   Power Bi Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-report.q06",
+            "text": "A user cannot tell why a headline value changed after a selection. What should the report make visible?",
+            "options": [
+              "The total count of visuals in the page",
+              "The active filtering context",
+              "The hidden source file's timestamp alone",
+              "The database server's port"
+            ],
+            "videoRef": "4c9fxPLbeIw",
+            "kind": "debugging",
+            "videoTitle": "حلقه 18   باور بي اي   اعداد التقارير  Reports   Power Bi Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-report.q07",
+            "text": "In Power BI, which artifact is a one-page canvas with pinned tiles in the service?",
+            "options": [
+              "A Power Query preview",
+              "A dataset table",
+              "A multi-page report",
+              "Dashboard"
+            ],
+            "videoRef": "ANG3-MaJxF0",
+            "kind": "conceptual",
+            "videoTitle": "حلقه 19   باور بي اي   لوحة المعلومات  Dashboard  Power Bi Arabic"
+          },
+          {
+            "id": "data-analysis-bi.bi-report.q08",
+            "text": "How can a dashboard tile give an executive a quick view of a key measure already shown in a report visual?",
+            "options": [
+              "Convert the report into a query transformation",
+              "Pin the appropriate report visual to the dashboard",
+              "Rename the model table dashboards",
+              "Duplicate every report page"
+            ],
+            "videoRef": "ANG3-MaJxF0",
+            "kind": "practical",
+            "videoTitle": "حلقه 19   باور بي اي   لوحة المعلومات  Dashboard  Power Bi Arabic"
+          }
+        ]
+      },
+      "project": {
+        "title": "Power BI reports and dashboard",
+        "description": "Present a management report and assemble its dashboard where tooling allows."
+      }
+    }
+  ]
+}

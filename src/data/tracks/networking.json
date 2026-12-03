@@ -1,0 +1,236 @@
+{
+  "id": "networking",
+  "title": "Networking",
+  "description": "Understand how devices talk: models, addressing, routing, and troubleshooting basics.",
+  "level": "beginner",
+  "stages": [
+    {
+      "id": "net-models",
+      "order": 1,
+      "title": "Network Models",
+      "goal": "Compare OSI and TCP/IP layers and what each is for.",
+      "estimatedHours": 6,
+      "videos": [
+        {
+          "id": "net-models-v1",
+          "title": "OSI Model Explained",
+          "youtubeId": "vv4y_uInXkY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vv4y_uInXkY",
+          "channel": "PowerCert Animated Videos",
+          "language": "en",
+          "durationMin": 15
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "text": "The OSI model has how many layers?",
+            "options": [
+              "4",
+              "5",
+              "7",
+              "9"
+            ],
+            "videoRef": "vv4y_uInXkY"
+          },
+          {
+            "text": "IP addressing sits conceptually near the…",
+            "options": [
+              "Network layer",
+              "Application fonts",
+              "Physical chairs",
+              "Presentation sticky notes"
+            ],
+            "videoRef": "vv4y_uInXkY"
+          },
+          {
+            "text": "Models help because they…",
+            "options": [
+              "Organize responsibilities for troubleshooting",
+              "Replace cables",
+              "Encrypt automatically",
+              "Delete DNS"
+            ],
+            "videoRef": "vv4y_uInXkY"
+          }
+        ]
+      },
+      "project": {
+        "title": "Layer cheat sheet",
+        "description": "One page mapping common tools/protocols to layers."
+      }
+    },
+    {
+      "id": "ip-subnet",
+      "order": 2,
+      "title": "IP & Subnets",
+      "goal": "Read IPv4 addresses and explain why subnets exist.",
+      "estimatedHours": 8,
+      "videos": [
+        {
+          "id": "ip-subnet-v1",
+          "title": "IP Addresses and Subnets",
+          "youtubeId": "s_NAgB6BKuQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=s_NAgB6BKuQ",
+          "channel": "PowerCert Animated Videos",
+          "language": "en",
+          "durationMin": 20
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "text": "An IPv4 address is commonly written as…",
+            "options": [
+              "Four octets dotted decimal",
+              "A CSS color only",
+              "A git SHA",
+              "A JWT"
+            ],
+            "videoRef": "s_NAgB6BKuQ"
+          },
+          {
+            "text": "A subnet mask helps determine…",
+            "options": [
+              "Network vs host portions",
+              "Font weight",
+              "React keys",
+              "Video codecs"
+            ],
+            "videoRef": "s_NAgB6BKuQ"
+          },
+          {
+            "text": "Private addresses are used…",
+            "options": [
+              "Inside local networks (not public internet routing)",
+              "Only by Google DNS",
+              "Instead of MAC forever",
+              "As passwords"
+            ],
+            "videoRef": "s_NAgB6BKuQ"
+          }
+        ]
+      },
+      "project": {
+        "title": "Home LAN map",
+        "description": "Sketch router, devices, and example private IPs."
+      }
+    },
+    {
+      "id": "tcp-dns",
+      "order": 3,
+      "title": "TCP, UDP & DNS",
+      "goal": "Contrast TCP/UDP and explain how DNS resolves names.",
+      "estimatedHours": 7,
+      "videos": [
+        {
+          "id": "tcp-dns-v1",
+          "title": "TCP vs UDP",
+          "youtubeId": "Vdc8TCESJw8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Vdc8TCESJw8",
+          "channel": "PowerCert Animated Videos",
+          "language": "en",
+          "durationMin": 10
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "text": "TCP is connection-oriented and…",
+            "options": [
+              "Provides reliable delivery",
+              "Never retransmits",
+              "Only works offline",
+              "Replaces IP"
+            ],
+            "videoRef": "Vdc8TCESJw8"
+          },
+          {
+            "text": "UDP is often chosen when…",
+            "options": [
+              "Low latency matters more than perfect reliability",
+              "You need strict ordered file transfer always",
+              "You hate packets",
+              "DNS is banned"
+            ],
+            "videoRef": "Vdc8TCESJw8"
+          },
+          {
+            "text": "DNS translates…",
+            "options": [
+              "Names to IP addresses",
+              "CSS to HTML",
+              "JSON to XML only",
+              "Pixels to packets"
+            ],
+            "videoRef": "Vdc8TCESJw8"
+          }
+        ]
+      },
+      "project": {
+        "title": "Resolution lab notes",
+        "description": "Use nslookup/dig on two domains and record A records."
+      }
+    },
+    {
+      "id": "troubleshoot",
+      "order": 4,
+      "title": "Troubleshooting Basics",
+      "goal": "Use ping, traceroute thinking, and layered checks to find faults.",
+      "estimatedHours": 6,
+      "videos": [
+        {
+          "id": "troubleshoot-v1",
+          "title": "Network Troubleshooting",
+          "youtubeId": "0Z0i-FZ7b7g",
+          "youtubeUrl": "https://www.youtube.com/watch?v=0Z0i-FZ7b7g",
+          "channel": "NetworkChuck",
+          "language": "en",
+          "durationMin": 20
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "text": "ping checks…",
+            "options": [
+              "Basic reachability",
+              "CSS specificity",
+              "React re-renders",
+              "Disk encryption"
+            ],
+            "videoRef": "0Z0i-FZ7b7g"
+          },
+          {
+            "text": "Start troubleshooting from…",
+            "options": [
+              "Simple local checks, then move outward",
+              "Rebuilding the internet",
+              "Deleting the router config first always",
+              "Ignoring physical cables"
+            ],
+            "videoRef": "0Z0i-FZ7b7g"
+          },
+          {
+            "text": "A traceroute-style tool helps see…",
+            "options": [
+              "Where the path fails along hops",
+              "Font loading order",
+              "Git blame",
+              "Bundle size"
+            ],
+            "videoRef": "0Z0i-FZ7b7g"
+          }
+        ]
+      },
+      "project": {
+        "title": "Fault tree",
+        "description": "Write a checklist for “can’t reach website” from cable to DNS to server."
+      }
+    }
+  ]
+}

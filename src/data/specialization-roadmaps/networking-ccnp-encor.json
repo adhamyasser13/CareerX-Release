@@ -1,0 +1,1401 @@
+{
+  "id": "networking-ccnp-encor",
+  "title": "CCNP ENCOR",
+  "level": "advanced",
+  "description": "CCNP ENCOR",
+  "prerequisites": "CCNA-level IOS, subnetting, VLANs, STP and OSPF basics recommended.",
+  "coverageNotes": "Enterprise campus forwarding progresses through VLANs, STP and aggregation before multi-area routing. The 350-401 playlist mainly demonstrates switching and routing. Broader architecture, overlays, automation, wireless and security depth remain unverified.",
+  "stages": [
+    {
+      "id": "enterprise-vlans",
+      "order": 1,
+      "title": "Enterprise VLANs and forwarding",
+      "goal": "Validate segmentation and explain switching and forwarding modes",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 5.75,
+      "prerequisites": "CCNA-level IOS, VLANs and subnetting",
+      "coverageNotes": "GNS3 setup is tooling; overlay virtualization and enterprise architecture are not evidenced here",
+      "videos": [
+        {
+          "id": "lesson-idKTowcJSCI",
+          "title": "2- CCNP ENCOR 350-401 | VLANs and Trunking Protocols",
+          "youtubeId": "idKTowcJSCI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=idKTowcJSCI",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 5754,
+          "durationMin": 96,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-dTDM1qSpa1o",
+          "title": "3- CCNP ENCOR 350-401 | Inter VLAN Routing",
+          "youtubeId": "dTDM1qSpa1o",
+          "youtubeUrl": "https://www.youtube.com/watch?v=dTDM1qSpa1o",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1792,
+          "durationMin": 30,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-fKV-r5zcp7A",
+          "title": "4- CCNP ENCOR 350-401 | Router Switching Modes",
+          "youtubeId": "fKV-r5zcp7A",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fKV-r5zcp7A",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2682,
+          "durationMin": 45,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 5
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q01",
+            "text": "A lab IOS trunk shows VLAN 21 allowed but absent from the active VLAN list. Which condition explains that difference?",
+            "options": [
+              "The native VLAN always hides it",
+              "Its SVI uses an IPv4 mask",
+              "Its access port learned a MAC",
+              "VLAN 21 is not locally active"
+            ],
+            "videoRef": "idKTowcJSCI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q02",
+            "text": "An 802.1Q link has mismatched native VLANs with native tagging disabled. What happens to untagged traffic?",
+            "options": [
+              "Each receiver assigns it to its own native VLAN",
+              "Both endpoints discard it by definition",
+              "Both endpoints assign it to VLAN 1 regardless of settings",
+              "The sender advertises its native ID in every untagged frame"
+            ],
+            "videoRef": "idKTowcJSCI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q03",
+            "text": "Which IOS command displays operational trunk VLAN lists?",
+            "options": [
+              "show interfaces trunk",
+              "show ip route",
+              "show controllers serial",
+              "show ip protocols"
+            ],
+            "videoRef": "idKTowcJSCI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q04",
+            "text": "Both ends are forced to IOS access mode. What would enable them to carry multiple ordinary VLANs?",
+            "options": [
+              "Apply the same endpoint IP address",
+              "Configure compatible trunk operation",
+              "Disable every VLAN except one",
+              "Move both access ports into different VLANs"
+            ],
+            "videoRef": "idKTowcJSCI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q05",
+            "text": "An SVI has no active forwarding port for its VLAN under ordinary IOS autostate. What is the expected impact?",
+            "options": [
+              "The SVI protocol can stay down",
+              "The SVI automatically becomes a trunk",
+              "The SVI forwards only to remote VLANs",
+              "The switch creates a replacement VLAN"
+            ],
+            "videoRef": "dTDM1qSpa1o"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q06",
+            "text": "What should be checked if VLAN 15 users can reach their SVI but not other connected SVIs on a multilayer IOS switch?",
+            "options": [
+              "The speed of the serial console",
+              "IPv4 routing enablement and policy",
+              "The DNS suffix on every switch",
+              "The MAC vendor OUI"
+            ],
+            "videoRef": "dTDM1qSpa1o"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q07",
+            "text": "A router subinterface has the correct IP but an 802.1Q tag for VLAN 30 instead of VLAN 20. What fault follows?",
+            "options": [
+              "It forwards solely by the IP mask and ignores the tag",
+              "It issues DHCP for both VLANs by definition",
+              "It classifies the wrong VLAN for that gateway",
+              "It removes the VLAN from every switch"
+            ],
+            "videoRef": "dTDM1qSpa1o"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q08",
+            "text": "Two VLANs share a router trunk but use distinct subnets. Where is the TTL decremented for an IPv4 packet between them?",
+            "options": [
+              "At each Layer 2 trunk port",
+              "At the routed hop",
+              "Only at the receiving client",
+              "At every MAC learning event"
+            ],
+            "videoRef": "dTDM1qSpa1o"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q09",
+            "text": "Which IOS forwarding design uses both a Forwarding Information Base and an adjacency table?",
+            "options": [
+              "Traditional process switching only",
+              "Cisco Express Forwarding",
+              "DNS caching",
+              "STP root processing"
+            ],
+            "videoRef": "fKV-r5zcp7A"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q10",
+            "text": "What does a CEF adjacency usually provide for a resolved Ethernet next hop?",
+            "options": [
+              "The complete OSPF area database",
+              "An STP root priority",
+              "Link-layer rewrite information",
+              "The original HTTP request"
+            ],
+            "videoRef": "fKV-r5zcp7A"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q11",
+            "text": "What distinguishes the FIB from the routing protocol's topology database?",
+            "options": [
+              "The FIB is a list of authentication secrets",
+              "The FIB is organized for forwarding lookups",
+              "The FIB stores EtherChannel hashes only",
+              "The FIB replaces neighbor exchanges"
+            ],
+            "videoRef": "fKV-r5zcp7A"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-vlans.q12",
+            "text": "An installed prefix points to an Ethernet next hop whose adjacency is unresolved. What information is missing?",
+            "options": [
+              "The usable outgoing link-layer next-hop mapping",
+              "A destination hostname",
+              "A larger VLAN ID",
+              "An additional TCP acknowledgment"
+            ],
+            "videoRef": "fKV-r5zcp7A"
+          }
+        ]
+      },
+      "project": {
+        "title": "Enterprise VLANs and forwarding lab",
+        "description": "Build a private campus VLAN and compare inter-VLAN forwarding. Objective. Validate segmentation and explain switching and forwarding modes. Expected deliverables. Trunk status, route evidence and forwarding diagram. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. CCNA-level IOS, VLANs and subnetting. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "enterprise-spanning-tree",
+      "order": 2,
+      "title": "Spanning tree design and protection",
+      "goal": "Compare STP modes and validate defensive port protections",
+      "prerequisiteStageIds": [
+        "enterprise-vlans"
+      ],
+      "estimatedHours": 7.25,
+      "prerequisites": "Enterprise VLANs and switching",
+      "coverageNotes": "Legacy UplinkFast and BackboneFast only provide context",
+      "videos": [
+        {
+          "id": "lesson-MWGGW54RbBo",
+          "title": "9- CCNP ENCOR 350-401 | STP (Spanning Tree protocol)",
+          "youtubeId": "MWGGW54RbBo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=MWGGW54RbBo",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2960,
+          "durationMin": 49,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-Ak465MgnbMY",
+          "title": "10- CCNP ENCOR 350-401 | PVST+ (Per-VLAN Spanning Tree Protocol)",
+          "youtubeId": "Ak465MgnbMY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Ak465MgnbMY",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1718,
+          "durationMin": 29,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-ydfu3H1FW0M",
+          "title": "11- CCNP ENCOR 350-401 | STP Optimization (PortFast)",
+          "youtubeId": "ydfu3H1FW0M",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ydfu3H1FW0M",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2131,
+          "durationMin": 36,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-zb9-7UlHlDY",
+          "title": "13- CCNP ENCOR 350-401 | BPDUfilter+BPDUguard+rootguard",
+          "youtubeId": "zb9-7UlHlDY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=zb9-7UlHlDY",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1627,
+          "durationMin": 27,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-kLlRJd2RMuE",
+          "title": "14- CCNP ENCOR 350-401 | Rapid STP (RSTP)",
+          "youtubeId": "kLlRJd2RMuE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kLlRJd2RMuE",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1100,
+          "durationMin": 18,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-FYEY5iOaoQE",
+          "title": "15- CCNP ENCOR 350-401 | LoopGuard+UDLD+Flex Link",
+          "youtubeId": "FYEY5iOaoQE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=FYEY5iOaoQE",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1547,
+          "durationMin": 26,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-nLbjeQXON6o",
+          "title": "16- CCNP ENCOR 350-401 | MST (Multiple Spanning Protocol)",
+          "youtubeId": "nLbjeQXON6o",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nLbjeQXON6o",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2805,
+          "durationMin": 47,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 17
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q01",
+            "text": "What comparison follows root path cost when selecting between equivalent received STP paths from different upstream bridges?",
+            "options": [
+              "Upstream bridge ID",
+              "Peak application rate",
+              "Gateway IP mask",
+              "Native VLAN name"
+            ],
+            "videoRef": "MWGGW54RbBo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q02",
+            "text": "What identifies the designated port on a shared LAN segment?",
+            "options": [
+              "It is always the highest-numbered port",
+              "It always faces the current default gateway",
+              "It has the most learned MACs",
+              "It advertises the best path toward the root for that segment"
+            ],
+            "videoRef": "MWGGW54RbBo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q03",
+            "text": "How can VLAN 10 and VLAN 20 favor separate uplinks using PVST+?",
+            "options": [
+              "Use a shared root priority across all switches and VLANs",
+              "Set both VLANs to a routed port only",
+              "Set intended roots independently for the two VLAN instances",
+              "Disable STP on one uplink"
+            ],
+            "videoRef": "Ak465MgnbMY"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q04",
+            "text": "Which IOS output limits a spanning-tree diagnostic to VLAN 20?",
+            "options": [
+              "show interfaces trunk",
+              "show vlan brief",
+              "show ip route 20.0.0.0",
+              "show spanning-tree vlan 20"
+            ],
+            "videoRef": "Ak465MgnbMY"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q05",
+            "text": "What changes when IOS PortFast is active on an edge link?",
+            "options": [
+              "BPDUs must always be discarded",
+              "The link is no longer Ethernet",
+              "Initial transition to forwarding is accelerated",
+              "The switch loses its root bridge ID"
+            ],
+            "videoRef": "ydfu3H1FW0M"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q06",
+            "text": "Which addition helps contain a switch accidentally added to a PortFast endpoint port?",
+            "options": [
+              "Default routing",
+              "BPDU Guard",
+              "An IPv6 neighbor entry",
+              "A DHCP client lease"
+            ],
+            "videoRef": "ydfu3H1FW0M"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q07",
+            "text": "A Root Guard port reports root-inconsistent. Which event explains it?",
+            "options": [
+              "DHCP release",
+              "Receipt of a superior BPDU",
+              "An ARP cache timeout",
+              "A failed SSH password"
+            ],
+            "videoRef": "zb9-7UlHlDY"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q08",
+            "text": "How does filtering BPDUs on a redundant switch link threaten stability?",
+            "options": [
+              "The routing metric always increases",
+              "The switch changes its SVI subnet",
+              "The link speed drops by half",
+              "The peers may lose visibility of a Layer 2 loop"
+            ],
+            "videoRef": "zb9-7UlHlDY"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q09",
+            "text": "An RSTP port offers an alternate path under the current topology. When is it relevant?",
+            "options": [
+              "When a DHCP lease renews",
+              "When the edge port sends HTTP",
+              "When an access VLAN is renamed",
+              "When the current root path becomes unavailable"
+            ],
+            "videoRef": "kLlRJd2RMuE"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q10",
+            "text": "What is RSTP's learning state allowed to do before forwarding ordinary frames?",
+            "options": [
+              "Learn source MAC entries",
+              "Forward all unicast frames",
+              "Forward every multicast frame",
+              "Disable BPDU processing"
+            ],
+            "videoRef": "kLlRJd2RMuE"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q11",
+            "text": "Why distinguish Loop Guard from UDLD in a lab fault record?",
+            "options": [
+              "Both assign default gateway addresses",
+              "Both operate only on DHCP servers",
+              "They address missing BPDUs and unidirectional links respectively",
+              "They provide identical detection at every layer"
+            ],
+            "videoRef": "FYEY5iOaoQE"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q12",
+            "text": "What evidence supports a suspected one-way fiber fault rather than root election alone?",
+            "options": [
+              "Both bridges learn identical routes",
+              "An edge client reaches its own resolver",
+              "One side's expected link-level neighbor messages do not return",
+              "The bridge IDs have unequal priorities"
+            ],
+            "videoRef": "FYEY5iOaoQE"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q13",
+            "text": "How can MST reduce the number of active spanning-tree calculations?",
+            "options": [
+              "Map multiple VLANs into one spanning-tree instance",
+              "Allocate one instance to every endpoint",
+              "Remove instance-to-VLAN mappings",
+              "Turn all trunks into routed ports"
+            ],
+            "videoRef": "nLbjeQXON6o"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-spanning-tree.q14",
+            "text": "Which attributes must agree for switches to share an MST region?",
+            "options": [
+              "Only switch hostnames",
+              "Only root bridge MAC address",
+              "Only management IP and subnet mask",
+              "Region name, revision and VLAN-to-instance mapping"
+            ],
+            "videoRef": "nLbjeQXON6o"
+          }
+        ]
+      },
+      "project": {
+        "title": "Spanning tree design and protection lab",
+        "description": "Check topology changes during an ordinary link outage and verify guard settings. Objective. Compare STP modes and validate defensive port protections. Expected deliverables. STP root and port-role outputs plus annotated events. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. Enterprise VLANs and switching. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "enterprise-aggregation-static",
+      "order": 3,
+      "title": "Link aggregation and routed paths",
+      "goal": "Validate aggregated links and static route selection",
+      "prerequisiteStageIds": [
+        "enterprise-spanning-tree"
+      ],
+      "estimatedHours": 5.75,
+      "prerequisites": "VLAN, STP and routing table basics",
+      "coverageNotes": "RIP is comparative context; automation and telemetry not evidenced",
+      "videos": [
+        {
+          "id": "lesson-7cXvuzWqYuQ",
+          "title": "17- CCNP ENCOR 350-401 | L2 EtherChannel",
+          "youtubeId": "7cXvuzWqYuQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7cXvuzWqYuQ",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2541,
+          "durationMin": 42,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 18
+        },
+        {
+          "id": "lesson-NbmZ2tvjZaI",
+          "title": "18- CCNP ENCOR 350-401 | L3 EtherChannel",
+          "youtubeId": "NbmZ2tvjZaI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=NbmZ2tvjZaI",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1382,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-XoKn9kLE9sk",
+          "title": "19- CCNP ENCOR 350-401 | EtherChannel Misconfig Guard",
+          "youtubeId": "XoKn9kLE9sk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XoKn9kLE9sk",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 670,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 20
+        },
+        {
+          "id": "lesson-LkPOyYNEYkM",
+          "title": "20- CCNP ENCOR 350-401 | Static Routing",
+          "youtubeId": "LkPOyYNEYkM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=LkPOyYNEYkM",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 5230,
+          "durationMin": 87,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 21
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q01",
+            "text": "Which Cisco LACP mode pairing can form a bundle when all other requirements match?",
+            "options": [
+              "Passive and passive",
+              "Active and passive",
+              "Passive and static on",
+              "Neither side configured"
+            ],
+            "videoRef": "7cXvuzWqYuQ"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q02",
+            "text": "How should a switched port-channel carry a VLAN between switches?",
+            "options": [
+              "Route one member and switch the other",
+              "Assign a different allowed VLAN set per member",
+              "Configure matching trunk behavior on the logical channel",
+              "Place an IP next hop on each access member"
+            ],
+            "videoRef": "7cXvuzWqYuQ"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q03",
+            "text": "A two-link bundle uses a stable per-flow hash. Why may one flow not use both links?",
+            "options": [
+              "Negotiation supplies an IP subnet per packet",
+              "STP randomly reroutes every packet",
+              "The unused link always drops traffic",
+              "A flow maps to one selected member"
+            ],
+            "videoRef": "7cXvuzWqYuQ"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q04",
+            "text": "On an IOS Layer 3 EtherChannel, where should a shared point-to-point IP address be placed?",
+            "options": [
+              "On the routed Port-channel interface",
+              "On every physical member identically",
+              "On a VLAN access port elsewhere",
+              "On the console line"
+            ],
+            "videoRef": "NbmZ2tvjZaI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q05",
+            "text": "What Cisco interface setting distinguishes a routed physical member from a switchport in an L3 bundle?",
+            "options": [
+              "switchport mode trunk",
+              "no switchport",
+              "spanning-tree portfast",
+              "switchport access vlan"
+            ],
+            "videoRef": "NbmZ2tvjZaI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q06",
+            "text": "A lab switch disables ports after detecting incompatible EtherChannel treatment by its peer. Which action addresses the underlying problem?",
+            "options": [
+              "Align the members' channel configuration on both ends",
+              "Disable all port-channel auditing",
+              "Move the management subnet",
+              "Change only the SNMP collector"
+            ],
+            "videoRef": "XoKn9kLE9sk"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q07",
+            "text": "What should a technician verify before re-enabling err-disabled channel members after a lab repair?",
+            "options": [
+              "That the VLAN names have equal length",
+              "That the client ARP cache is empty",
+              "Consistent channel membership and settings at both ends",
+              "That DNS has only A records"
+            ],
+            "videoRef": "XoKn9kLE9sk"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q08",
+            "text": "A static /24 and a connected /25 both match the same destination. Which wins forwarding?",
+            "options": [
+              "The static /24 solely because it is manual",
+              "Both share load regardless of prefix",
+              "Whichever route was configured first",
+              "The connected /25 by longer prefix"
+            ],
+            "videoRef": "LkPOyYNEYkM"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q09",
+            "text": "What is the role of an elevated administrative distance on a floating static route?",
+            "options": [
+              "Keep it as backup to a preferred exact-prefix route",
+              "Advertise it as an OSPF external route",
+              "Turn it into a direct connection",
+              "Force it to win even while the preferred route exists"
+            ],
+            "videoRef": "LkPOyYNEYkM"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q10",
+            "text": "A configured next hop recursively resolves through another prefix. What must that chain ultimately provide?",
+            "options": [
+              "A different routing table on the client",
+              "An additional VLAN tag on every packet",
+              "A usable exit interface and next hop",
+              "A valid hostname for each route"
+            ],
+            "videoRef": "LkPOyYNEYkM"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q11",
+            "text": "Which IOS route-table detail determines whether a static /32 overrides an aggregate /24 for one host?",
+            "options": [
+              "The number of digits in the hostname",
+              "Prefix length of the matching entries",
+              "The source application's port",
+              "The MAC aging timer"
+            ],
+            "videoRef": "LkPOyYNEYkM"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-aggregation-static.q12",
+            "text": "Which configuration is most useful when a static Ethernet route should explicitly bind both an outgoing interface and a next-hop address?",
+            "options": [
+              "A directly connected prefix on a console line",
+              "A host DNS override",
+              "An STP alternate port",
+              "A fully specified static route"
+            ],
+            "videoRef": "LkPOyYNEYkM"
+          }
+        ]
+      },
+      "project": {
+        "title": "Link aggregation and routed paths lab",
+        "description": "Build a bundle and repair a benign aggregation or routing mismatch. Objective. Validate aggregated links and static route selection. Expected deliverables. Bundle status, routing table and test results. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. VLAN, STP and routing table basics. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "enterprise-ospf",
+      "order": 4,
+      "title": "OSPF fundamentals and configuration",
+      "goal": "Configure and validate OSPF neighbors and routes",
+      "prerequisiteStageIds": [
+        "enterprise-aggregation-static"
+      ],
+      "estimatedHours": 6.5,
+      "prerequisites": "Static routing, basic OSPF knowledge and subnetting",
+      "coverageNotes": "Exact initial topology and IP families require review",
+      "videos": [
+        {
+          "id": "lesson-jAse8U6BRAc",
+          "title": "22- CCNP ENCOR 350-401 | OSPF Protocol",
+          "youtubeId": "jAse8U6BRAc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jAse8U6BRAc",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 4931,
+          "durationMin": 82,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 23
+        },
+        {
+          "id": "lesson-Cj8KEJQGLjQ",
+          "title": "23- CCNP ENCOR 350-401 | OSPF Configuration Part 1",
+          "youtubeId": "Cj8KEJQGLjQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Cj8KEJQGLjQ",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 4650,
+          "durationMin": 78,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 24
+        },
+        {
+          "id": "lesson-leiIfa05Kn4",
+          "title": "24- CCNP ENCOR 350-401 | OSPF Configuration Part 2",
+          "youtubeId": "leiIfa05Kn4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=leiIfa05Kn4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2465,
+          "durationMin": 41,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 25
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q01",
+            "text": "Why elect DR and BDR on an OSPF broadcast segment?",
+            "options": [
+              "Ensure all routers retain different area IDs",
+              "Reduce the number of full adjacencies needed for synchronization",
+              "Replace LSAs with TCP sessions",
+              "Configure an IPv4 default gateway for hosts"
+            ],
+            "videoRef": "jAse8U6BRAc"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q02",
+            "text": "Two DROTHERs on a stable broadcast segment show 2-WAY with each other. What is the appropriate interpretation?",
+            "options": [
+              "Both routers must reset their IDs",
+              "A duplex mismatch is proven",
+              "That can be normal if DR and BDR adjacencies are full",
+              "All LSAs are necessarily lost"
+            ],
+            "videoRef": "jAse8U6BRAc"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q03",
+            "text": "What do OSPF routers use the link-state database for?",
+            "options": [
+              "Run the shortest-path calculation",
+              "Determine endpoint DHCP leases",
+              "Store firewall application events",
+              "Build Ethernet MAC entries"
+            ],
+            "videoRef": "jAse8U6BRAc"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q04",
+            "text": "What makes a router identifier safe to use on an OSPF domain?",
+            "options": [
+              "It is unique and stable",
+              "It matches the peer's router ID",
+              "It changes per hello",
+              "It is the same across an entire area"
+            ],
+            "videoRef": "jAse8U6BRAc"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q05",
+            "text": "Which IOS process command selects interfaces in 192.0.2.0/24 for area 0 using a wildcard?",
+            "options": [
+              "network 192.0.2.0 255.255.255.0 area 0",
+              "network 192.0.2.0 0.0.0.255 area 0",
+              "ip route 192.0.2.0 0.0.0.255 area 0",
+              "area 0 network 192.0.2.0 255.255.255.0"
+            ],
+            "videoRef": "Cj8KEJQGLjQ"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q06",
+            "text": "What is true of IOS OSPF process IDs on adjacent routers?",
+            "options": [
+              "They may differ because they are locally significant",
+              "They must match for adjacency",
+              "They are derived from the VLAN ID",
+              "They are exchanged as the area ID"
+            ],
+            "videoRef": "Cj8KEJQGLjQ"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q07",
+            "text": "Which operational view should be used to read OSPF hello and dead timers on a Cisco interface?",
+            "options": [
+              "show ip arp",
+              "show cdp entry",
+              "show ip ospf interface",
+              "show ip nat statistics"
+            ],
+            "videoRef": "Cj8KEJQGLjQ"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q08",
+            "text": "One OSPF interface is passive. What does that mean for a downstream neighbor on the link?",
+            "options": [
+              "The adjacency is automatically forced full",
+              "Only the DR role changes",
+              "The IP subnet must be removed from the process",
+              "No hellos are sent there to form an adjacency"
+            ],
+            "videoRef": "Cj8KEJQGLjQ"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q09",
+            "text": "Neighbors stall in EXSTART after otherwise compatible hellos. Which discrepancy merits checking first among these choices?",
+            "options": [
+              "Different local process IDs alone",
+              "Interface MTU mismatch",
+              "Different hostnames alone",
+              "Different Ethernet vendor prefixes"
+            ],
+            "videoRef": "leiIfa05Kn4"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q10",
+            "text": "Which IOS output distinguishes a neighbor problem from failure to install a specific OSPF route?",
+            "options": [
+              "Compare neighbor state with the routing table",
+              "Read the DHCP lease file only",
+              "Read the access banner only",
+              "Compare clock timezone names only"
+            ],
+            "videoRef": "leiIfa05Kn4"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q11",
+            "text": "Two otherwise matched OSPF routers on a local link have different hello/dead timer pairs. What directly resolves that inconsistency?",
+            "options": [
+              "Change each OSPF process ID to the VLAN",
+              "Assign the same router ID",
+              "Set compatible timers on the two interfaces",
+              "Change only both hostnames"
+            ],
+            "videoRef": "leiIfa05Kn4"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf.q12",
+            "text": "A backup link restores forwarding after the primary is disabled. What confirms OSPF changed the path?",
+            "options": [
+              "The enabled interface retains its old description",
+              "The route shows the alternate next hop after reconvergence",
+              "The switch has the same MAC address",
+              "The admin's console stayed connected"
+            ],
+            "videoRef": "leiIfa05Kn4"
+          }
+        ]
+      },
+      "project": {
+        "title": "OSPF fundamentals and configuration lab",
+        "description": "Diagnose a benign adjacency configuration mismatch. Objective. Configure and validate OSPF neighbors and routes. Expected deliverables. Topology, neighbor table and fault notes. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. Static routing, basic OSPF knowledge and subnetting. Isolated authorized lab using disposable assets and benign test traffic."
+      },
+      "optionalVideos": [
+        {
+          "id": "optional--sEe7tWmRmU",
+          "title": "28- CCNA 200-301 | OSPF Lab1",
+          "youtubeId": "-sEe7tWmRmU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-sEe7tWmRmU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 4452,
+          "durationMin": 74,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 29,
+          "sharedLessonId": "foundation-networking-ospf-lab-v1",
+          "timing": "Before ENCOR position 23",
+          "prerequisites": "Basic IOS and OSPF adjacency concepts"
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ospf-areas",
+      "order": 5,
+      "title": "OSPF area design and safeguards",
+      "goal": "Explain area design and link authentication",
+      "prerequisiteStageIds": [
+        "enterprise-ospf"
+      ],
+      "estimatedHours": 4.75,
+      "prerequisites": "OSPF adjacency and routing table interpretation",
+      "coverageNotes": "IS-IS is enrichment; route policy and BGP coverage not evidenced",
+      "videos": [
+        {
+          "id": "lesson-O8LebvGMFFk",
+          "title": "25- CCNP ENCOR 350-401 | OSPF Area Types",
+          "youtubeId": "O8LebvGMFFk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=O8LebvGMFFk",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3054,
+          "durationMin": 51,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 26
+        },
+        {
+          "id": "lesson-os3EVyiIqmo",
+          "title": "26- CCNP ENCOR 350-401 | OSPF Authentication and Virtual Link",
+          "youtubeId": "os3EVyiIqmo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=os3EVyiIqmo",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 4464,
+          "durationMin": 74,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 27
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q01",
+            "text": "Which OSPF area provides the inter-area backbone?",
+            "options": [
+              "Area 1",
+              "Any isolated stub area",
+              "Every area independently",
+              "Area 0"
+            ],
+            "videoRef": "O8LebvGMFFk"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q02",
+            "text": "What is an OSPF ABR's defining role?",
+            "options": [
+              "Convert Ethernet frames to copper signaling",
+              "Connect an area to the backbone in a conventional area design",
+              "Assign DHCP leases to area hosts",
+              "Serve as the DR on every LAN"
+            ],
+            "videoRef": "O8LebvGMFFk"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q03",
+            "text": "Which LSA type carries conventional inter-area prefix summary information?",
+            "options": [
+              "Type 1",
+              "Type 2",
+              "Type 3",
+              "Type 5"
+            ],
+            "videoRef": "O8LebvGMFFk"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q04",
+            "text": "What does a normal OSPF stub area suppress?",
+            "options": [
+              "Every Type 1 router LSA",
+              "Type 5 external LSAs",
+              "All neighbor hello packets",
+              "All Type 3 summary LSAs"
+            ],
+            "videoRef": "O8LebvGMFFk"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q05",
+            "text": "Which area type can originate Type 7 LSAs?",
+            "options": [
+              "Ordinary stub with no redistribution",
+              "NSSA",
+              "Backbone by definition",
+              "Every transit Ethernet segment"
+            ],
+            "videoRef": "O8LebvGMFFk"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q06",
+            "text": "On IOS, which route-code suffix indicates an inter-area OSPF route?",
+            "options": [
+              "E1",
+              "N2",
+              "IA",
+              "EX"
+            ],
+            "videoRef": "O8LebvGMFFk"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q07",
+            "text": "Which settings should be checked when otherwise compatible OSPF neighbors stop forming after an authentication change?",
+            "options": [
+              "DNS search order",
+              "Host route masks only",
+              "Authentication mode and key agreement on the link",
+              "The interface descriptions"
+            ],
+            "videoRef": "os3EVyiIqmo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q08",
+            "text": "What purpose does OSPF packet authentication serve?",
+            "options": [
+              "Validate OSPF message authenticity among peers",
+              "Encrypt all carried user traffic",
+              "Assign VLAN names",
+              "Synchronize router clocks automatically"
+            ],
+            "videoRef": "os3EVyiIqmo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q09",
+            "text": "Why use an OSPF virtual link in a constrained legacy design?",
+            "options": [
+              "Provide logical backbone connectivity through a transit area",
+              "Make every edge port root",
+              "Transport out-of-band console access",
+              "Replace host subnetting"
+            ],
+            "videoRef": "os3EVyiIqmo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q10",
+            "text": "What must the routers terminating an OSPF virtual link share?",
+            "options": [
+              "A common router ID",
+              "A suitable common transit area",
+              "The same local process number",
+              "A single loopback address"
+            ],
+            "videoRef": "os3EVyiIqmo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q11",
+            "text": "In IOS virtual-link configuration, what identifies the remote endpoint?",
+            "options": [
+              "Its interface MAC",
+              "Its local process ID",
+              "Its hostname string",
+              "Its OSPF router ID"
+            ],
+            "videoRef": "os3EVyiIqmo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ospf-areas.q12",
+            "text": "Why use separate OSPF areas instead of one very large area where suitable?",
+            "options": [
+              "Eliminate all LSAs",
+              "Eliminate the need for routing",
+              "Require every router to be a DR",
+              "Limit some topology flooding and SPF scope"
+            ],
+            "videoRef": "O8LebvGMFFk"
+          }
+        ]
+      },
+      "project": {
+        "title": "OSPF area design and safeguards lab",
+        "description": "Validate a small multi-area topology with matching authentication settings. Objective. Explain area design and link authentication. Expected deliverables. Area map, adjacency evidence and authentication checklist. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. OSPF adjacency and routing table interpretation. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "enterprise-eigrp",
+      "order": 6,
+      "title": "Classic and named EIGRP",
+      "goal": "Compare classic and named EIGRP and interpret learned routes",
+      "prerequisiteStageIds": [
+        "enterprise-ospf-areas"
+      ],
+      "estimatedHours": 7.25,
+      "prerequisites": "IP routing and IOS configuration",
+      "coverageNotes": "Redistribution and policy depth unclear",
+      "videos": [
+        {
+          "id": "lesson-va-q8lD5FWI",
+          "title": "28- CCNP ENCOR 350-401 | EIGRP Protocol",
+          "youtubeId": "va-q8lD5FWI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=va-q8lD5FWI",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 4019,
+          "durationMin": 67,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 29
+        },
+        {
+          "id": "lesson-rAXk4BlHsAs",
+          "title": "29- CCNP ENCOR 350-401 | Classic EIGRP (Lab 1)",
+          "youtubeId": "rAXk4BlHsAs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rAXk4BlHsAs",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 4750,
+          "durationMin": 79,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 30
+        },
+        {
+          "id": "lesson-rdHO6zIuQnE",
+          "title": "30- CCNP ENCOR 350-401 | Classic EIGRP (Lab 2)",
+          "youtubeId": "rdHO6zIuQnE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rdHO6zIuQnE",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3234,
+          "durationMin": 54,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 31
+        },
+        {
+          "id": "lesson-DtmSgeEQCow",
+          "title": "31- CCNP ENCOR 350-401 | Named EIGRP",
+          "youtubeId": "DtmSgeEQCow",
+          "youtubeUrl": "https://www.youtube.com/watch?v=DtmSgeEQCow",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2224,
+          "durationMin": 37,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 32
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q01",
+            "text": "What makes an EIGRP neighbor a feasible successor under the feasibility condition?",
+            "options": [
+              "Its reported distance is larger than every backup",
+              "Its reported distance is less than the local feasible distance",
+              "It has the same router ID",
+              "Its LAN has the most hosts"
+            ],
+            "videoRef": "va-q8lD5FWI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q02",
+            "text": "What is the usual role of the EIGRP successor?",
+            "options": [
+              "Clock source for all neighbors",
+              "Preferred next hop for the destination",
+              "Owner of the shared VLAN name",
+              "Next hop used only after every neighbor fails"
+            ],
+            "videoRef": "va-q8lD5FWI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q03",
+            "text": "What does an active EIGRP route mean in DUAL?",
+            "options": [
+              "A diffusing computation is searching for a usable path",
+              "The route is stable and requires no recomputation",
+              "A user has logged into the router",
+              "The interface is in access mode"
+            ],
+            "videoRef": "va-q8lD5FWI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q04",
+            "text": "Which values chiefly form the default EIGRP composite metric?",
+            "options": [
+              "MTU and reliability only",
+              "VLAN ID and SVI count",
+              "Bandwidth and delay",
+              "TTL and DNS delay"
+            ],
+            "videoRef": "va-q8lD5FWI"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q05",
+            "text": "Which classic IOS command lists EIGRP neighbors?",
+            "options": [
+              "show ip ospf database",
+              "show ip arp",
+              "show ip eigrp neighbors",
+              "show interfaces trunk"
+            ],
+            "videoRef": "rAXk4BlHsAs"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q06",
+            "text": "Adjacent classic IPv4 EIGRP routers use different AS numbers and see no peers. What should be corrected?",
+            "options": [
+              "Set identical router IDs",
+              "Set different IPv4 subnets on the link",
+              "Use the intended common EIGRP AS on the link",
+              "Change their terminal passwords"
+            ],
+            "videoRef": "rAXk4BlHsAs"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q07",
+            "text": "Which IOS output includes feasible alternates that may be absent from the installed route table?",
+            "options": [
+              "show ip interface brief",
+              "show ip eigrp topology",
+              "show ip dhcp conflict",
+              "show mac address-table"
+            ],
+            "videoRef": "rdHO6zIuQnE"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q08",
+            "text": "What can a compatible EIGRP feasible successor allow after the successor fails?",
+            "options": [
+              "Permanent removal of every alternate route",
+              "Local switchover without a diffusing query for that route",
+              "IP renumbering of both endpoints",
+              "Replacement of routing by ARP"
+            ],
+            "videoRef": "rdHO6zIuQnE"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q09",
+            "text": "Which IOS routing code marks an internal EIGRP route?",
+            "options": [
+              "O",
+              "S",
+              "L",
+              "D"
+            ],
+            "videoRef": "rdHO6zIuQnE"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q10",
+            "text": "In IOS named EIGRP, which submode identifies the protocol family and routing instance?",
+            "options": [
+              "Address-family",
+              "VLAN database",
+              "Console line",
+              "Port-channel member"
+            ],
+            "videoRef": "DtmSgeEQCow"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q11",
+            "text": "Can named EIGRP and classic EIGRP form an IPv4 adjacency using compatible on-wire parameters?",
+            "options": [
+              "Yes, configuration style alone does not prevent it",
+              "No, the names must be identical",
+              "Only if both devices are OSPF ABRs",
+              "Only if IPv4 is disabled"
+            ],
+            "videoRef": "DtmSgeEQCow"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-eigrp.q12",
+            "text": "What can named EIGRP group under one named process on supported IOS versions?",
+            "options": [
+              "Unrelated physical cable modes",
+              "All devices in the same STP root election",
+              "Separate address families",
+              "Client TLS certificate chains"
+            ],
+            "videoRef": "DtmSgeEQCow"
+          }
+        ]
+      },
+      "project": {
+        "title": "Classic and named EIGRP lab",
+        "description": "Check a lab EIGRP adjacency and document selected routes. Objective. Compare classic and named EIGRP and interpret learned routes. Expected deliverables. Topology and route-selection comparison. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. IP routing and IOS configuration. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "enterprise-ipv6",
+      "order": 7,
+      "title": "IPv6 routing",
+      "goal": "Validate routes and reachability in an IPv6 topology",
+      "prerequisiteStageIds": [
+        "enterprise-eigrp"
+      ],
+      "estimatedHours": 3.25,
+      "prerequisites": "IPv6 addressing and dynamic routing basics",
+      "coverageNotes": "Specific IPv6 routing protocols unverified",
+      "videos": [
+        {
+          "id": "lesson-bCwHU4b7Hvo",
+          "title": "32- CCNP ENCOR 350-401 | IPv6 Routing",
+          "youtubeId": "bCwHU4b7Hvo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bCwHU4b7Hvo",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3412,
+          "durationMin": 57,
+          "sourcePlaylistId": "PLped9VG7STA_ocn1WOs3eqt-TtxDbh7CP",
+          "sourcePlaylistPosition": 33
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-encor.enterprise-ipv6.q01",
+            "text": "For 2001:db8:10:20::7, which matching route is most specific?",
+            "options": [
+              "2001:db8:10::/48",
+              "2001:db8:10:20::/64",
+              "2001:db8::/32",
+              "::/0"
+            ],
+            "videoRef": "bCwHU4b7Hvo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ipv6.q02",
+            "text": "Why does an IOS IPv6 static route using a link-local next hop also need the outgoing interface?",
+            "options": [
+              "A link-local address is always a public route",
+              "Routes use no next hop when link-local",
+              "The interface converts the address to IPv4",
+              "The same link-local address can occur on multiple links"
+            ],
+            "videoRef": "bCwHU4b7Hvo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ipv6.q03",
+            "text": "Which IOS verification output shows whether a particular IPv6 prefix has an installed route?",
+            "options": [
+              "show ipv6 route with the target prefix",
+              "show vlan brief",
+              "show cdp neighbors",
+              "show ip nat translations"
+            ],
+            "videoRef": "bCwHU4b7Hvo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ipv6.q04",
+            "text": "An IPv6 transit router has both connected prefixes but forwarding is disabled. What capability is missing?",
+            "options": [
+              "VLAN naming",
+              "IPv4 PAT",
+              "DHCPv4 snooping",
+              "IPv6 unicast routing"
+            ],
+            "videoRef": "bCwHU4b7Hvo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ipv6.q05",
+            "text": "Remote IPv6 traffic reaches its target but echo responses cannot find a route to the source prefix. Which change is relevant?",
+            "options": [
+              "Add an IPv4 broadcast address",
+              "Change only the DNS suffix",
+              "Add or learn the appropriate return IPv6 route",
+              "Set both hosts to the same link-local address"
+            ],
+            "videoRef": "bCwHU4b7Hvo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ipv6.q06",
+            "text": "A router has ::/0 plus a valid route to 2001:db8:55::/48. Which handles 2001:db8:55:1::a?",
+            "options": [
+              "The default route",
+              "Both always",
+              "Neither unless DNS resolves",
+              "The /48 route"
+            ],
+            "videoRef": "bCwHU4b7Hvo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ipv6.q07",
+            "text": "Which evidence tests routed IPv6 beyond a directly connected neighbor?",
+            "options": [
+              "Only a ping to the local loopback",
+              "An IPv6 ping to a destination on the remote subnet from the intended source",
+              "An IPv4 ping across a separate path",
+              "A check of a local interface label"
+            ],
+            "videoRef": "bCwHU4b7Hvo"
+          },
+          {
+            "id": "networking-ccnp-encor.enterprise-ipv6.q08",
+            "text": "Which IPv6 prefix length identifies one exact host address in the route table?",
+            "options": [
+              "/64",
+              "/128",
+              "/48",
+              "/0"
+            ],
+            "videoRef": "bCwHU4b7Hvo"
+          }
+        ]
+      },
+      "project": {
+        "title": "IPv6 routing lab",
+        "description": "Diagnose a missing IPv6 route in a private lab. Objective. Validate routes and reachability in an IPv6 topology. Expected deliverables. IPv6 route table and before/after test results. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. IPv6 addressing and dynamic routing basics. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    }
+  ]
+}

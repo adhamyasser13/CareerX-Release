@@ -1,0 +1,15 @@
+{
+  "title": "Tracks",
+  "intro": "Explore {{count}} career tracks and find a roadmap or specialization.",
+  "progress": "Your progress",
+  "view": "View specializations",
+  "continue": "Continue",
+  "open": "Open roadmap",
+  "unavailable": "Progress unavailable",
+  "loadError": "Could not load your track progress.",
+  "legacy": "Open legacy roadmap",
+  "heading": "Specializations",
+  "soon": "Coming soon",
+  "inactive": "This specialization is not available for learning yet.",
+  "back": "Back to specializations"
+}

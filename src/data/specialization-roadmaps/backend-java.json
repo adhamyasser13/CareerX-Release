@@ -1,0 +1,1496 @@
+{
+  "id": "backend-java",
+  "title": "Java / Spring Boot",
+  "level": "beginner",
+  "description": "Java / Spring Boot",
+  "prerequisites": "Basic programming familiarity helpful; basic SQL before JPA and an available JDK, MySQL and Postman setup.",
+  "coverageNotes": "Java, Spring MVC, DI, JPA, REST CRUD and security/JWT are explicitly titled. Microservices are bundled with the security sequence; independent implementation depth, build-tool specifics, testing and production deployment remain unverified.",
+  "stages": [
+    {
+      "id": "java-fundamentals",
+      "order": 1,
+      "title": "Java fundamentals and control flow",
+      "goal": "Use Java values, branching, loops, arrays and strings.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 8.74,
+      "videos": [
+        {
+          "id": "lesson-jDrPmSUeYqk",
+          "title": "2# Java & Spring / Spring Boot Course - Variables (بالعربي)",
+          "youtubeId": "jDrPmSUeYqk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jDrPmSUeYqk",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1660,
+          "durationMin": 28,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-gChQNdqMVbc",
+          "title": "3# Java & Spring - Spring Boot Course - Data types & Operators (بالعربي)",
+          "youtubeId": "gChQNdqMVbc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=gChQNdqMVbc",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1769,
+          "durationMin": 29,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-7rxw3bcQpWY",
+          "title": "4# Java & Spring - Spring Boot Course - Operators, Boolean, & Char (بالعربي)",
+          "youtubeId": "7rxw3bcQpWY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7rxw3bcQpWY",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1680,
+          "durationMin": 28,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-TEAw-pYjq9k",
+          "title": "5# Java & Spring - Spring Boot Course - User Input / Scanner (بالعربي)",
+          "youtubeId": "TEAw-pYjq9k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TEAw-pYjq9k",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1298,
+          "durationMin": 22,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-HcdJgoxqHzQ",
+          "title": "6# Java & Spring - Spring Boot Course - if else, AND OR NOT (بالعربي)",
+          "youtubeId": "HcdJgoxqHzQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=HcdJgoxqHzQ",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1910,
+          "durationMin": 32,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-j9wGKlYqYwc",
+          "title": "7# Java & Spring - Spring Boot Course - Ternary Operators, Switch Case (بالعربي)",
+          "youtubeId": "j9wGKlYqYwc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=j9wGKlYqYwc",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1372,
+          "durationMin": 23,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-EYj9WRA4KYs",
+          "title": "8# Java & Spring - Spring Boot Course - While, Do While, For, Nested Loops (بالعربي)",
+          "youtubeId": "EYj9WRA4KYs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=EYj9WRA4KYs",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1612,
+          "durationMin": 27,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-kaBlRepjwOk",
+          "title": "9# Java & Spring - Spring Boot Course - Arrays (بالعربي)",
+          "youtubeId": "kaBlRepjwOk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kaBlRepjwOk",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 3980,
+          "durationMin": 66,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson--eCaZaJUbJQ",
+          "title": "10# Java & Spring - Spring Boot Course -  String Methods (بالعربي)",
+          "youtubeId": "-eCaZaJUbJQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-eCaZaJUbJQ",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1776,
+          "durationMin": 30,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 9
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-java.java-fundamentals.q01",
+            "text": "Which declaration creates an int variable named count initialized to 4?",
+            "options": [
+              "int = count 4;",
+              "count int = 4;",
+              "int count = 4;",
+              "String count = 4;"
+            ],
+            "videoRef": "jDrPmSUeYqk",
+            "kind": "conceptual",
+            "videoTitle": "2# Java & Spring / Spring Boot Course - Variables (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q02",
+            "text": "What value does Java compute for the int expression 7 / 2?",
+            "options": [
+              "3.5",
+              "3",
+              "4",
+              "1"
+            ],
+            "videoRef": "gChQNdqMVbc",
+            "kind": "code-output",
+            "videoTitle": "3# Java & Spring - Spring Boot Course - Data types & Operators (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q03",
+            "text": "What is the value of 2 + 3 * 4 in Java?",
+            "options": [
+              "14",
+              "20",
+              "24",
+              "11"
+            ],
+            "videoRef": "gChQNdqMVbc",
+            "kind": "code-output",
+            "videoTitle": "3# Java & Spring - Spring Boot Course - Data types & Operators (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q04",
+            "text": "Which literal has the Java char type?",
+            "options": [
+              "\"A\"",
+              "'A'",
+              "65",
+              "true"
+            ],
+            "videoRef": "7rxw3bcQpWY",
+            "kind": "conceptual",
+            "videoTitle": "4# Java & Spring - Spring Boot Course - Operators, Boolean, & Char (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q05",
+            "text": "Which Scanner method reads the next integer token?",
+            "options": [
+              "nextBoolean()",
+              "hasNextInt()",
+              "nextInt()",
+              "nextLine()"
+            ],
+            "videoRef": "TEAw-pYjq9k",
+            "kind": "practical",
+            "videoTitle": "5# Java & Spring - Spring Boot Course - User Input / Scanner (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q06",
+            "text": "If ready is false in ready && check(), does Java call check()?",
+            "options": [
+              "Yes, before checking ready",
+              "Yes, because both operands must run",
+              "Only if ready was declared final",
+              "No, because && short-circuits"
+            ],
+            "videoRef": "HcdJgoxqHzQ",
+            "kind": "code-interpretation",
+            "videoTitle": "6# Java & Spring - Spring Boot Course - if else, AND OR NOT (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q07",
+            "text": "What is the value of count > 0 ? \"open\" : \"empty\" when count is 0?",
+            "options": [
+              "0",
+              "false",
+              "open",
+              "empty"
+            ],
+            "videoRef": "j9wGKlYqYwc",
+            "kind": "code-output",
+            "videoTitle": "7# Java & Spring - Spring Boot Course - Ternary Operators, Switch Case (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q08",
+            "text": "In a classic colon-label switch, why might statements under the next case also execute?",
+            "options": [
+              "A default label exists",
+              "The case constant is smaller",
+              "The selector is an int",
+              "The first case lacks a break"
+            ],
+            "videoRef": "j9wGKlYqYwc",
+            "kind": "debugging",
+            "videoTitle": "7# Java & Spring - Spring Boot Course - Ternary Operators, Switch Case (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q09",
+            "text": "How many times does the body run in for (int i = 0; i < 3; i++)?",
+            "options": [
+              "3",
+              "4",
+              "2",
+              "0"
+            ],
+            "videoRef": "EYj9WRA4KYs",
+            "kind": "code-output",
+            "videoTitle": "8# Java & Spring - Spring Boot Course - While, Do While, For, Nested Loops (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q10",
+            "text": "An array has length 4. Which index causes an out-of-bounds access?",
+            "options": [
+              "0",
+              "4",
+              "2",
+              "3"
+            ],
+            "videoRef": "kaBlRepjwOk",
+            "kind": "debugging",
+            "videoTitle": "9# Java & Spring - Spring Boot Course - Arrays (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q11",
+            "text": "Which expression compares the text in two non-null Java strings a and b?",
+            "options": [
+              "a.length() == b.length()",
+              "a == b",
+              "a.equals(b)",
+              "a.compareTo(b) > 0"
+            ],
+            "videoRef": "-eCaZaJUbJQ",
+            "kind": "best-practice",
+            "videoTitle": "10# Java & Spring - Spring Boot Course -  String Methods (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-fundamentals.q12",
+            "text": "What is \"spring\".substring(0, 3)?",
+            "options": [
+              "spr",
+              "ring",
+              "pri",
+              "spri"
+            ],
+            "videoRef": "-eCaZaJUbJQ",
+            "kind": "code-output",
+            "videoTitle": "10# Java & Spring - Spring Boot Course -  String Methods (بالعربي)"
+          }
+        ]
+      },
+      "project": {
+        "title": "Java fundamentals and control flow",
+        "description": "Build a CLI grade summary with validation."
+      }
+    },
+    {
+      "id": "java-oop",
+      "order": 2,
+      "title": "Java OOP, exceptions and collections",
+      "goal": "Model entities with interfaces, generics, collections and exception handling.",
+      "prerequisiteStageIds": [
+        "java-fundamentals"
+      ],
+      "estimatedHours": 10.18,
+      "videos": [
+        {
+          "id": "lesson-qsd0dhdikks",
+          "title": "11# Java & Spring Boot Course - OOP [1] Classes, Objects & Methods (بالعربي)",
+          "youtubeId": "qsd0dhdikks",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qsd0dhdikks",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1834,
+          "durationMin": 31,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-wq38sLkcEnM",
+          "title": "12# Java & Spring Boot Course - OOP [2]  Method Overload, Constructor, Access Modifiers (بالعربي)",
+          "youtubeId": "wq38sLkcEnM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wq38sLkcEnM",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1357,
+          "durationMin": 23,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-nycUENyAecU",
+          "title": "13# Java & Spring Boot Course - OOP [3]  this Keyword,  Static Modifier  (بالعربي)",
+          "youtubeId": "nycUENyAecU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nycUENyAecU",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1873,
+          "durationMin": 31,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-kKYRoyuBuUQ",
+          "title": "14# Java & Spring Boot Course - OOP [4]  Inheritance, Protected Access Modifier (بالعربي)",
+          "youtubeId": "kKYRoyuBuUQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kKYRoyuBuUQ",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 2125,
+          "durationMin": 35,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-oOAyPpoJSx4",
+          "title": "15# Java & Spring Boot Course - OOP [5]  Final & Sealed Keywords, Encapsulation  (بالعربي)",
+          "youtubeId": "oOAyPpoJSx4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=oOAyPpoJSx4",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1612,
+          "durationMin": 27,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-GhX6xTyK3EU",
+          "title": "16# Java & Spring Boot Course - OOP [6]  Abstract, Interface (بالعربي)",
+          "youtubeId": "GhX6xTyK3EU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GhX6xTyK3EU",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 749,
+          "durationMin": 12,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-Qw2hXR-SOsA",
+          "title": "17# Java & Spring Boot Course - Exception Handling, Enumerations (بالعربي)",
+          "youtubeId": "Qw2hXR-SOsA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Qw2hXR-SOsA",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1346,
+          "durationMin": 22,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 17
+        },
+        {
+          "id": "lesson-a5Sbot7bGqk",
+          "title": "18# Java & Spring Boot Course - Lambda Expressions (بالعربي)",
+          "youtubeId": "a5Sbot7bGqk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=a5Sbot7bGqk",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1256,
+          "durationMin": 21,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 18
+        },
+        {
+          "id": "lesson-HozV8Ms7PB8",
+          "title": "19# Java & Spring Boot Course - Generics (بالعربي)",
+          "youtubeId": "HozV8Ms7PB8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=HozV8Ms7PB8",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 2257,
+          "durationMin": 38,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-Bk4ALdBSSOo",
+          "title": "20# Java & Spring Boot Course - Collections :- ArrayList (بالعربي)",
+          "youtubeId": "Bk4ALdBSSOo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Bk4ALdBSSOo",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1019,
+          "durationMin": 17,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 20
+        },
+        {
+          "id": "lesson-pGDmLUMUrj4",
+          "title": "21# Java & Spring Boot Course - Collections :-  LinkedList, HashMap, HashSet (بالعربي)",
+          "youtubeId": "pGDmLUMUrj4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pGDmLUMUrj4",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1066,
+          "durationMin": 18,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 21
+        },
+        {
+          "id": "lesson-_u2M9tD3Oz8",
+          "title": "22# Java & Spring Boot Course - Files (بالعربي)",
+          "youtubeId": "_u2M9tD3Oz8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_u2M9tD3Oz8",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1482,
+          "durationMin": 25,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 22
+        },
+        {
+          "id": "lesson-KwRfRC0qADU",
+          "title": "23# Java & Spring Boot Course -  Date, Time (بالعربي)",
+          "youtubeId": "KwRfRC0qADU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KwRfRC0qADU",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 678,
+          "durationMin": 11,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 23
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-java.java-oop.q01",
+            "text": "In Book b = new Book();, what is b?",
+            "options": [
+              "A static field of Book",
+              "The Book class declaration",
+              "The constructor's name",
+              "A reference to a Book object"
+            ],
+            "videoRef": "qsd0dhdikks",
+            "kind": "conceptual",
+            "videoTitle": "11# Java & Spring Boot Course - OOP [1] Classes, Objects & Methods (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q02",
+            "text": "Which pair overloads save within the same Java class?",
+            "options": [
+              "save(int id) and save(String title)",
+              "public save(int id) and private save(int id)",
+              "int save(int id) and boolean save(int id)",
+              "save(int id) and save(int key)"
+            ],
+            "videoRef": "wq38sLkcEnM",
+            "kind": "code-interpretation",
+            "videoTitle": "12# Java & Spring Boot Course - OOP [2]  Method Overload, Constructor, Access Modifiers (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q03",
+            "text": "What distinguishes a Java constructor declaration?",
+            "options": [
+              "It always declares void",
+              "It must declare static",
+              "Its name matches the class and it has no return type",
+              "Its name starts with new"
+            ],
+            "videoRef": "wq38sLkcEnM",
+            "kind": "conceptual",
+            "videoTitle": "12# Java & Spring Boot Course - OOP [2]  Method Overload, Constructor, Access Modifiers (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q04",
+            "text": "In this.name = name;, which name refers to the field?",
+            "options": [
+              "Both always refer to the parameter",
+              "Neither refers to the field",
+              "this.name",
+              "The right-hand name"
+            ],
+            "videoRef": "nycUENyAecU",
+            "kind": "code-interpretation",
+            "videoTitle": "13# Java & Spring Boot Course - OOP [3]  this Keyword,  Static Modifier  (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q05",
+            "text": "A counter should be shared by all objects of a class. Which modifier fits the field?",
+            "options": [
+              "abstract",
+              "static",
+              "protected",
+              "transient"
+            ],
+            "videoRef": "nycUENyAecU",
+            "kind": "conceptual",
+            "videoTitle": "13# Java & Spring Boot Course - OOP [3]  this Keyword,  Static Modifier  (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q06",
+            "text": "Which declaration expresses that Car is a subclass of Vehicle?",
+            "options": [
+              "class Car imports Vehicle",
+              "class Car implements Vehicle",
+              "class Car extends Vehicle",
+              "class Vehicle extends Car"
+            ],
+            "videoRef": "kKYRoyuBuUQ",
+            "kind": "conceptual",
+            "videoTitle": "14# Java & Spring Boot Course - OOP [4]  Inheritance, Protected Access Modifier (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q07",
+            "text": "Which design best protects a balance field from arbitrary assignments by callers?",
+            "options": [
+              "Expose it as public static",
+              "Use a private field and controlled update methods",
+              "Make the field public and document a convention",
+              "Pass it through a public mutable holder"
+            ],
+            "videoRef": "oOAyPpoJSx4",
+            "kind": "best-practice",
+            "videoTitle": "15# Java & Spring Boot Course - OOP [5]  Final & Sealed Keywords, Encapsulation  (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q08",
+            "text": "Which keyword connects a Java class to an interface it agrees to implement?",
+            "options": [
+              "extends",
+              "super",
+              "import",
+              "implements"
+            ],
+            "videoRef": "GhX6xTyK3EU",
+            "kind": "practical",
+            "videoTitle": "16# Java & Spring Boot Course - OOP [6]  Abstract, Interface (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q09",
+            "text": "Which exception commonly arises when Integer.parseInt receives \"ten\"?",
+            "options": [
+              "NumberFormatException",
+              "IndexOutOfBoundsException",
+              "NullPointerException",
+              "IOException"
+            ],
+            "videoRef": "Qw2hXR-SOsA",
+            "kind": "debugging",
+            "videoTitle": "17# Java & Spring Boot Course - Exception Handling, Enumerations (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q10",
+            "text": "A status has only OPEN, CLOSED and PENDING. Which declaration restricts names to those constants?",
+            "options": [
+              "interface Status with a String method",
+              "String[] status",
+              "enum Status",
+              "class Status with a public String"
+            ],
+            "videoRef": "Qw2hXR-SOsA",
+            "kind": "practical",
+            "videoTitle": "17# Java & Spring Boot Course - Exception Handling, Enumerations (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q11",
+            "text": "Which lambda maps a string s to its length?",
+            "options": [
+              "s -> length.s()",
+              "s -> s.length",
+              "s => s.length()",
+              "s -> s.length()"
+            ],
+            "videoRef": "a5Sbot7bGqk",
+            "kind": "code-interpretation",
+            "videoTitle": "18# Java & Spring Boot Course - Lambda Expressions (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q12",
+            "text": "What does List<String> provide at compile time?",
+            "options": [
+              "Checks that inserted values are strings",
+              "Forces every string to be distinct",
+              "Sorts strings alphabetically",
+              "Converts all inserted objects to text automatically"
+            ],
+            "videoRef": "HozV8Ms7PB8",
+            "kind": "conceptual",
+            "videoTitle": "19# Java & Spring Boot Course - Generics (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q13",
+            "text": "After list.add(\"a\"); list.add(\"b\"); on a new ArrayList, what is list.get(1)?",
+            "options": [
+              "b",
+              "a",
+              "1",
+              "An exception"
+            ],
+            "videoRef": "Bk4ALdBSSOo",
+            "kind": "code-output",
+            "videoTitle": "20# Java & Spring Boot Course - Collections :- ArrayList (بالعربي)"
+          },
+          {
+            "id": "backend-java.java-oop.q14",
+            "text": "Which collection model fits an unordered set of unique tags?",
+            "options": [
+              "ArrayList",
+              "HashSet",
+              "HashMap",
+              "LinkedList"
+            ],
+            "videoRef": "pGDmLUMUrj4",
+            "kind": "practical",
+            "videoTitle": "21# Java & Spring Boot Course - Collections :-  LinkedList, HashMap, HashSet (بالعربي)"
+          }
+        ]
+      },
+      "project": {
+        "title": "Java OOP, exceptions and collections",
+        "description": "Turn the CLI into a course roster with file export."
+      }
+    },
+    {
+      "id": "spring-mvc",
+      "order": 3,
+      "title": "Spring HTTP, MVC and validation",
+      "goal": "Handle HTTP requests, MVC flow and validation.",
+      "prerequisiteStageIds": [
+        "java-oop"
+      ],
+      "estimatedHours": 7.44,
+      "videos": [
+        {
+          "id": "lesson-Fzv8FjUOuZo",
+          "title": "1# Spring Boot Course - مقدمة",
+          "youtubeId": "Fzv8FjUOuZo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Fzv8FjUOuZo",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 814,
+          "durationMin": 14,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 24
+        },
+        {
+          "id": "lesson-CsVRmpGlAgs",
+          "title": "2# Spring Boot Course - [2] مقدمة",
+          "youtubeId": "CsVRmpGlAgs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CsVRmpGlAgs",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 922,
+          "durationMin": 15,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 25
+        },
+        {
+          "id": "lesson-THjgYP_japo",
+          "title": "3# Spring Boot Course - HTTP Server (بالعربي)",
+          "youtubeId": "THjgYP_japo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=THjgYP_japo",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1209,
+          "durationMin": 20,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 26
+        },
+        {
+          "id": "lesson-RFucahyuE24",
+          "title": "4# Spring Boot Course - MVC [1]",
+          "youtubeId": "RFucahyuE24",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RFucahyuE24",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1388,
+          "durationMin": 23,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 27
+        },
+        {
+          "id": "lesson-b7wtcbfo3YE",
+          "title": "5# Spring Boot Course - MVC [2]",
+          "youtubeId": "b7wtcbfo3YE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=b7wtcbfo3YE",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1383,
+          "durationMin": 23,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 28
+        },
+        {
+          "id": "lesson-6tAxQkcK31o",
+          "title": "6# Spring Boot Course - MVC [3]",
+          "youtubeId": "6tAxQkcK31o",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6tAxQkcK31o",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1567,
+          "durationMin": 26,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 29
+        },
+        {
+          "id": "lesson-KyJsMMBqDOY",
+          "title": "7# Spring Boot Course - MVC [4]",
+          "youtubeId": "KyJsMMBqDOY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KyJsMMBqDOY",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1313,
+          "durationMin": 22,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 30
+        },
+        {
+          "id": "lesson-e0N5EXG1AN0",
+          "title": "8# Spring Boot Course - MVC [5]",
+          "youtubeId": "e0N5EXG1AN0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=e0N5EXG1AN0",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 2031,
+          "durationMin": 34,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 31
+        },
+        {
+          "id": "lesson-5tHFsJvsof8",
+          "title": "9# Spring Boot Course - Validation",
+          "youtubeId": "5tHFsJvsof8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5tHFsJvsof8",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1752,
+          "durationMin": 29,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 32
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-java.spring-mvc.q01",
+            "text": "What does Spring Boot commonly provide for a basic self-contained web app?",
+            "options": [
+              "An API that replaces Java syntax",
+              "Starter dependencies and auto-configuration",
+              "A requirement to install a separate database server for every app",
+              "A template engine that always replaces controllers"
+            ],
+            "videoRef": "Fzv8FjUOuZo",
+            "kind": "conceptual",
+            "videoTitle": "1# Spring Boot Course - مقدمة"
+          },
+          {
+            "id": "backend-java.spring-mvc.q02",
+            "text": "Why use a web starter dependency in a Spring Boot project?",
+            "options": [
+              "To create all URLs from the application name",
+              "To store request bodies in browser storage",
+              "To bring together related web dependencies",
+              "To generate a database schema by itself"
+            ],
+            "videoRef": "CsVRmpGlAgs",
+            "kind": "conceptual",
+            "videoTitle": "2# Spring Boot Course - [2] مقدمة"
+          },
+          {
+            "id": "backend-java.spring-mvc.q03",
+            "text": "What does HTTP status 404 tell the client?",
+            "options": [
+              "The requested resource was not found",
+              "The request completed with content",
+              "The client was redirected temporarily",
+              "The server created a resource"
+            ],
+            "videoRef": "THjgYP_japo",
+            "kind": "conceptual",
+            "videoTitle": "3# Spring Boot Course - HTTP Server (بالعربي)"
+          },
+          {
+            "id": "backend-java.spring-mvc.q04",
+            "text": "Which HTTP method best fits reading a product page without changing its data?",
+            "options": [
+              "DELETE",
+              "GET",
+              "PATCH",
+              "POST"
+            ],
+            "videoRef": "THjgYP_japo",
+            "kind": "practical",
+            "videoTitle": "3# Spring Boot Course - HTTP Server (بالعربي)"
+          },
+          {
+            "id": "backend-java.spring-mvc.q05",
+            "text": "In server-rendered MVC, what is the controller's responsibility?",
+            "options": [
+              "Store every application record permanently",
+              "Handle the routed request and choose the response or view",
+              "Render HTML directly in the browser",
+              "Manage the browser's CSS rules"
+            ],
+            "videoRef": "RFucahyuE24",
+            "kind": "conceptual",
+            "videoTitle": "4# Spring Boot Course - MVC [1]"
+          },
+          {
+            "id": "backend-java.spring-mvc.q06",
+            "text": "What role does the model play when a controller returns a template name?",
+            "options": [
+              "It supplies named values for the view",
+              "It replaces the request mapping",
+              "It specifies the HTTP client library",
+              "It sets the application's listening port"
+            ],
+            "videoRef": "b7wtcbfo3YE",
+            "kind": "conceptual",
+            "videoTitle": "5# Spring Boot Course - MVC [2]"
+          },
+          {
+            "id": "backend-java.spring-mvc.q07",
+            "text": "What does @GetMapping(\"/products\") on a handler select?",
+            "options": [
+              "GET requests matching /products",
+              "All requests regardless of path",
+              "Only database reads using the word products",
+              "POST requests matching /products"
+            ],
+            "videoRef": "6tAxQkcK31o",
+            "kind": "code-interpretation",
+            "videoTitle": "6# Spring Boot Course - MVC [3]"
+          },
+          {
+            "id": "backend-java.spring-mvc.q08",
+            "text": "A request to /item?id=4 should bind id from the query string. Which annotation fits a handler argument?",
+            "options": [
+              "@PathVariable",
+              "@RequestBody",
+              "@RequestParam",
+              "@ResponseBody"
+            ],
+            "videoRef": "KyJsMMBqDOY",
+            "kind": "practical",
+            "videoTitle": "7# Spring Boot Course - MVC [4]"
+          },
+          {
+            "id": "backend-java.spring-mvc.q09",
+            "text": "For a mapping /items/{id}, which annotation binds the placeholder?",
+            "options": [
+              "@ModelAttribute",
+              "@RequestParam",
+              "@ResponseBody",
+              "@PathVariable"
+            ],
+            "videoRef": "KyJsMMBqDOY",
+            "kind": "practical",
+            "videoTitle": "7# Spring Boot Course - MVC [4]"
+          },
+          {
+            "id": "backend-java.spring-mvc.q10",
+            "text": "In a normal @Controller, a handler returning \"catalog\" without @ResponseBody typically returns what?",
+            "options": [
+              "A JSON string response body",
+              "A database table name",
+              "An HTTP status phrase",
+              "A logical view name"
+            ],
+            "videoRef": "e0N5EXG1AN0",
+            "kind": "code-interpretation",
+            "videoTitle": "8# Spring Boot Course - MVC [5]"
+          },
+          {
+            "id": "backend-java.spring-mvc.q11",
+            "text": "A form with an invalid value should return to the form page. What should the handler inspect after binding and validation?",
+            "options": [
+              "The server's listening port",
+              "The view's static URL",
+              "BindingResult errors",
+              "The controller bean name"
+            ],
+            "videoRef": "5tHFsJvsof8",
+            "kind": "debugging",
+            "videoTitle": "9# Spring Boot Course - Validation"
+          },
+          {
+            "id": "backend-java.spring-mvc.q12",
+            "text": "Which constraint rejects a null or whitespace-only text field?",
+            "options": [
+              "@Size(min = 1)",
+              "@NotNull",
+              "@Positive",
+              "@NotBlank"
+            ],
+            "videoRef": "5tHFsJvsof8",
+            "kind": "practical",
+            "videoTitle": "9# Spring Boot Course - Validation"
+          }
+        ]
+      },
+      "project": {
+        "title": "Spring HTTP, MVC and validation",
+        "description": "Create validated roster entry and list pages."
+      }
+    },
+    {
+      "id": "spring-jpa-rest",
+      "order": 4,
+      "title": "Spring layers, JPA and REST CRUD",
+      "goal": "Separate dependencies and data access, then expose REST CRUD endpoints.",
+      "prerequisiteStageIds": [
+        "spring-mvc"
+      ],
+      "estimatedHours": 7.57,
+      "videos": [
+        {
+          "id": "lesson-zYV89Rmh-D0",
+          "title": "10# Spring Boot Course - 3 Layer Architecture",
+          "youtubeId": "zYV89Rmh-D0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=zYV89Rmh-D0",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 2609,
+          "durationMin": 43,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 33
+        },
+        {
+          "id": "lesson-Z4kagAoUl-8",
+          "title": "11#  Spring Boot Course - Beans & Dependency Injection ج 1",
+          "youtubeId": "Z4kagAoUl-8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Z4kagAoUl-8",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 776,
+          "durationMin": 13,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 34
+        },
+        {
+          "id": "lesson-cw9I2qkPX_M",
+          "title": "12# Spring Boot Course - Beans & Dependency Injection Part 2",
+          "youtubeId": "cw9I2qkPX_M",
+          "youtubeUrl": "https://www.youtube.com/watch?v=cw9I2qkPX_M",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 251,
+          "durationMin": 4,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 35
+        },
+        {
+          "id": "lesson-iMQH4kumadw",
+          "title": "13# Spring Boot Course  -  Install MySQL, Postman, Spring Tools for Eclipse IDE",
+          "youtubeId": "iMQH4kumadw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=iMQH4kumadw",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 925,
+          "durationMin": 15,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 36
+        },
+        {
+          "id": "lesson-gatxWRFv13E",
+          "title": "14# Spring Boot Course - Spring Data JPA مقدمة",
+          "youtubeId": "gatxWRFv13E",
+          "youtubeUrl": "https://www.youtube.com/watch?v=gatxWRFv13E",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1390,
+          "durationMin": 23,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 37
+        },
+        {
+          "id": "lesson-OAYIpd6zkMQ",
+          "title": "15# Spring Boot Course - REST CRUD API (الجزء الأول)",
+          "youtubeId": "OAYIpd6zkMQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OAYIpd6zkMQ",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1504,
+          "durationMin": 25,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 38
+        },
+        {
+          "id": "lesson-cZ6KXuYqaCQ",
+          "title": "16# Spring Boot Course - REST CRUD API (الجزء الثاني)",
+          "youtubeId": "cZ6KXuYqaCQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=cZ6KXuYqaCQ",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 638,
+          "durationMin": 11,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 39
+        },
+        {
+          "id": "lesson-70b6sw8VSRk",
+          "title": "17# Spring Boot Course - REST CRUD API (الجزء الثالث)",
+          "youtubeId": "70b6sw8VSRk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=70b6sw8VSRk",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1146,
+          "durationMin": 19,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 40
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-java.spring-jpa-rest.q01",
+            "text": "Which layer normally holds reusable business rules in a three-layer web app?",
+            "options": [
+              "View template",
+              "Controller",
+              "Repository",
+              "Service"
+            ],
+            "videoRef": "zYV89Rmh-D0",
+            "kind": "conceptual",
+            "videoTitle": "10# Spring Boot Course - 3 Layer Architecture"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q02",
+            "text": "A rule checks available stock before creating an order. Where can both web and batch entry points reuse it?",
+            "options": [
+              "A route annotation",
+              "A repository table name",
+              "A service method",
+              "A Postman collection"
+            ],
+            "videoRef": "zYV89Rmh-D0",
+            "kind": "practical",
+            "videoTitle": "10# Spring Boot Course - 3 Layer Architecture"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q03",
+            "text": "What is a Spring bean?",
+            "options": [
+              "An object managed by the Spring container",
+              "An HTTP request parameter",
+              "Any row in a JPA table",
+              "A Java primitive literal"
+            ],
+            "videoRef": "Z4kagAoUl-8",
+            "kind": "conceptual",
+            "videoTitle": "11#  Spring Boot Course - Beans & Dependency Injection ج 1"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q04",
+            "text": "Why use constructor injection for a mandatory repository?",
+            "options": [
+              "It converts the repository to a static class",
+              "It removes the need for configuration in every context",
+              "It makes the repository a global variable",
+              "The dependency is required when the service is created"
+            ],
+            "videoRef": "cw9I2qkPX_M",
+            "kind": "best-practice",
+            "videoTitle": "12# Spring Boot Course - Beans & Dependency Injection Part 2"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q05",
+            "text": "The app tries to connect to the wrong database host. Which part of the configuration should you inspect first?",
+            "options": [
+              "The view resolver prefix",
+              "The datasource connection URL",
+              "The Postman response viewer",
+              "The controller mapping"
+            ],
+            "videoRef": "iMQH4kumadw",
+            "kind": "debugging",
+            "videoTitle": "13# Spring Boot Course  -  Install MySQL, Postman, Spring Tools for Eclipse IDE"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q06",
+            "text": "What does @Id designate on a JPA entity field?",
+            "options": [
+              "A computed total",
+              "The HTTP route name",
+              "The optional sort order",
+              "The entity's identifier"
+            ],
+            "videoRef": "gatxWRFv13E",
+            "kind": "conceptual",
+            "videoTitle": "14# Spring Boot Course - Spring Data JPA مقدمة"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q07",
+            "text": "What does a Spring Data repository's findById normally return for a missing row?",
+            "options": [
+              "A list with one null element",
+              "An empty Optional",
+              "An HTTP response automatically",
+              "A default entity with ID zero"
+            ],
+            "videoRef": "gatxWRFv13E",
+            "kind": "code-interpretation",
+            "videoTitle": "14# Spring Boot Course - Spring Data JPA مقدمة"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q08",
+            "text": "Which repository call persists a newly created entity in a standard Spring Data JPA workflow?",
+            "options": [
+              "findById(entity.getId())",
+              "delete(entity)",
+              "count()",
+              "save(entity)"
+            ],
+            "videoRef": "gatxWRFv13E",
+            "kind": "practical",
+            "videoTitle": "14# Spring Boot Course - Spring Data JPA مقدمة"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q09",
+            "text": "Which HTTP method normally creates a new resource in a collection at /books?",
+            "options": [
+              "DELETE",
+              "POST",
+              "GET",
+              "HEAD"
+            ],
+            "videoRef": "OAYIpd6zkMQ",
+            "kind": "practical",
+            "videoTitle": "15# Spring Boot Course - REST CRUD API (الجزء الأول)"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q10",
+            "text": "A REST create handler succeeded. Which status specifically communicates resource creation?",
+            "options": [
+              "201",
+              "200",
+              "302",
+              "204"
+            ],
+            "videoRef": "OAYIpd6zkMQ",
+            "kind": "practical",
+            "videoTitle": "15# Spring Boot Course - REST CRUD API (الجزء الأول)"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q11",
+            "text": "The repository finds no item for a valid requested ID. Which REST result communicates that accurately?",
+            "options": [
+              "400 Bad Request",
+              "404 Not Found",
+              "201 Created",
+              "503 Service Unavailable"
+            ],
+            "videoRef": "cZ6KXuYqaCQ",
+            "kind": "debugging",
+            "videoTitle": "16# Spring Boot Course - REST CRUD API (الجزء الثاني)"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q12",
+            "text": "What does @RequestBody do on a handler parameter receiving JSON?",
+            "options": [
+              "Makes the parameter a managed Spring bean",
+              "Extracts an ID from the route name",
+              "Binds the request body to the parameter using a message converter",
+              "Reads a query parameter by name"
+            ],
+            "videoRef": "cZ6KXuYqaCQ",
+            "kind": "conceptual",
+            "videoTitle": "16# Spring Boot Course - REST CRUD API (الجزء الثاني)"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q13",
+            "text": "Which request best describes replacing the known resource at /books/8?",
+            "options": [
+              "POST /books",
+              "DELETE /books/8",
+              "PUT /books/8",
+              "GET /books/8"
+            ],
+            "videoRef": "70b6sw8VSRk",
+            "kind": "practical",
+            "videoTitle": "17# Spring Boot Course - REST CRUD API (الجزء الثالث)"
+          },
+          {
+            "id": "backend-java.spring-jpa-rest.q14",
+            "text": "Which status fits a successful DELETE with no response body?",
+            "options": [
+              "204",
+              "301",
+              "409",
+              "201"
+            ],
+            "videoRef": "70b6sw8VSRk",
+            "kind": "conceptual",
+            "videoTitle": "17# Spring Boot Course - REST CRUD API (الجزء الثالث)"
+          }
+        ]
+      },
+      "project": {
+        "title": "Spring layers, JPA and REST CRUD",
+        "description": "Build and manually exercise a roster REST API in Postman."
+      },
+      "optionalVideos": [
+        {
+          "id": "foundation-sql-joins-mvc-v1",
+          "title": "47. SQL Join بالعربي",
+          "youtubeId": "vIjI9cpACeo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vIjI9cpACeo",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 347,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 48,
+          "sharedLessonId": "foundation-sql-joins-mvc-v1",
+          "timing": "Before mapping related tables",
+          "prerequisites": "SQL SELECT, table keys and joins; translate SQL Server-specific tooling or syntax to the Java course’s MySQL setup."
+        }
+      ]
+    },
+    {
+      "id": "spring-security",
+      "order": 5,
+      "title": "Spring Security and JWT",
+      "goal": "Identify authentication flow and protect endpoints using the demonstrated security approach.",
+      "prerequisiteStageIds": [
+        "spring-jpa-rest"
+      ],
+      "estimatedHours": 6.11,
+      "videos": [
+        {
+          "id": "lesson-QlcCjIsG2iQ",
+          "title": "18#  Spring Boot Course - Spring Security ,Auth ,JWT (الجزء الأول)",
+          "youtubeId": "QlcCjIsG2iQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=QlcCjIsG2iQ",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 2043,
+          "durationMin": 34,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 41
+        },
+        {
+          "id": "lesson-hwGG0-Cgcs4",
+          "title": "19# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الثاني)",
+          "youtubeId": "hwGG0-Cgcs4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hwGG0-Cgcs4",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 2463,
+          "durationMin": 41,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 42
+        },
+        {
+          "id": "lesson-7otWqz3SKrk",
+          "title": "20# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الثالث)",
+          "youtubeId": "7otWqz3SKrk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7otWqz3SKrk",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1694,
+          "durationMin": 28,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 43
+        },
+        {
+          "id": "lesson-LHsDpfYmrKo",
+          "title": "21# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الرابع)",
+          "youtubeId": "LHsDpfYmrKo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=LHsDpfYmrKo",
+          "channel": "Code With Ramy",
+          "channelId": "UCP8UHL_PrV4-GJE3IR8RU4g",
+          "language": null,
+          "durationSeconds": 1383,
+          "durationMin": 23,
+          "sourcePlaylistId": "PL8ZeRCFAAEvTCdCDoN4OSH84a_zyVGSh8",
+          "sourcePlaylistPosition": 44
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-java.spring-security.q01",
+            "text": "What question does authentication answer?",
+            "options": [
+              "Who is making the request?",
+              "Which service owns the route?",
+              "Which operations may this role perform?",
+              "Which row did the repository save?"
+            ],
+            "videoRef": "QlcCjIsG2iQ",
+            "kind": "conceptual",
+            "videoTitle": "18#  Spring Boot Course - Spring Security ,Auth ,JWT (الجزء الأول)"
+          },
+          {
+            "id": "backend-java.spring-security.q02",
+            "text": "What question does authorization answer after identity is known?",
+            "options": [
+              "Is the password hashed with a random salt?",
+              "Did the client choose a URL?",
+              "May this identity perform the requested operation?",
+              "Is the response JSON?"
+            ],
+            "videoRef": "QlcCjIsG2iQ",
+            "kind": "conceptual",
+            "videoTitle": "18#  Spring Boot Course - Spring Security ,Auth ,JWT (الجزء الأول)"
+          },
+          {
+            "id": "backend-java.spring-security.q03",
+            "text": "How should a backend normally store a user's password for later verification?",
+            "options": [
+              "As Base64 in an environment variable",
+              "As a salted password hash using a suitable encoder",
+              "As a decryptable value in every JWT",
+              "As plain text in a private table"
+            ],
+            "videoRef": "QlcCjIsG2iQ",
+            "kind": "best-practice",
+            "videoTitle": "18#  Spring Boot Course - Spring Security ,Auth ,JWT (الجزء الأول)"
+          },
+          {
+            "id": "backend-java.spring-security.q04",
+            "text": "Which header is ordinarily used to send a bearer token to the API?",
+            "options": [
+              "Location: <token>",
+              "Authorization: Bearer <token>",
+              "Content-Type: Bearer <token>",
+              "Accept: JWT <token>"
+            ],
+            "videoRef": "hwGG0-Cgcs4",
+            "kind": "code-interpretation",
+            "videoTitle": "19# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الثاني)"
+          },
+          {
+            "id": "backend-java.spring-security.q05",
+            "text": "A token is structurally valid but its expiry time has passed. What should the API do?",
+            "options": [
+              "Ignore expiry if a user name exists",
+              "Treat it as valid if its payload is readable",
+              "Use it until the user closes the app",
+              "Reject it as expired"
+            ],
+            "videoRef": "hwGG0-Cgcs4",
+            "kind": "debugging",
+            "videoTitle": "19# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الثاني)"
+          },
+          {
+            "id": "backend-java.spring-security.q06",
+            "text": "What does signing an ordinary signed JWT provide?",
+            "options": [
+              "Automatic encryption of all claim values",
+              "Guaranteed permission to access any endpoint",
+              "Proof that its expiry was checked",
+              "A way to verify integrity and issuer authenticity with the appropriate key"
+            ],
+            "videoRef": "hwGG0-Cgcs4",
+            "kind": "conceptual",
+            "videoTitle": "19# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الثاني)"
+          },
+          {
+            "id": "backend-java.spring-security.q07",
+            "text": "A request has no valid credentials for an endpoint that requires them. Which status best fits?",
+            "options": [
+              "401 Unauthorized",
+              "409 Conflict",
+              "404 Not Found",
+              "403 Forbidden"
+            ],
+            "videoRef": "7otWqz3SKrk",
+            "kind": "practical",
+            "videoTitle": "20# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الثالث)"
+          },
+          {
+            "id": "backend-java.spring-security.q08",
+            "text": "A validly authenticated user lacks the role required by the endpoint. Which status best fits?",
+            "options": [
+              "201 Created",
+              "401 Unauthorized",
+              "403 Forbidden",
+              "422 Unprocessable Content"
+            ],
+            "videoRef": "7otWqz3SKrk",
+            "kind": "practical",
+            "videoTitle": "20# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الثالث)"
+          },
+          {
+            "id": "backend-java.spring-security.q09",
+            "text": "A service receives a JWT. Which source should it use for identity decisions?",
+            "options": [
+              "Claims from a token only after required verification",
+              "A username sent beside the token in any header",
+              "The first readable segment of an unsigned token",
+              "A role chosen in the caller's JSON body"
+            ],
+            "videoRef": "LHsDpfYmrKo",
+            "kind": "best-practice",
+            "videoTitle": "21# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الرابع)"
+          },
+          {
+            "id": "backend-java.spring-security.q10",
+            "text": "In an introductory microservices design, what makes an order service a separate service?",
+            "options": [
+              "It uses exactly the same data objects as the user service",
+              "It is merely a second controller in the same process",
+              "It owns a focused capability and exposes an interface to other services",
+              "It repeats all application business rules"
+            ],
+            "videoRef": "LHsDpfYmrKo",
+            "kind": "conceptual",
+            "videoTitle": "21# Spring Boot Course - Security ,Auth ,JWT ,Microservices (الجزء الرابع)"
+          }
+        ]
+      },
+      "project": {
+        "title": "Spring Security and JWT",
+        "description": "Protect roster operations with the authentication flow shown in the course."
+      }
+    }
+  ]
+}

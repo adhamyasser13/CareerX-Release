@@ -1,0 +1,22 @@
+{
+  "loading": "Loading discovery…",
+  "preparing": "Preparing nine questions.",
+  "unavailable": "Discovery unavailable",
+  "loadError": "Could not load discovery questions.",
+  "position": "Question {{current}} of {{total}}",
+  "back": "Back",
+  "next": "Next",
+  "see": "See matches",
+  "loadingResults": "Loading results…",
+  "empty": "No discovery result yet",
+  "emptyDescription": "Answer the questions first, then come back to pick a track.",
+  "take": "Take discovery",
+  "results": "Your top matches",
+  "explanation": "These are suggestions ranked by your answers. You choose — nothing is locked in for you.",
+  "match": "Match {{rank}}",
+  "fit": "Fit score",
+  "view": "View specializations",
+  "open": "Open this roadmap",
+  "retake": "Retake discovery",
+  "browse": "Browse all tracks"
+}

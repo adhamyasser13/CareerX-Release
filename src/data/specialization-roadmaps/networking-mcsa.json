@@ -1,0 +1,939 @@
+{
+  "id": "networking-mcsa",
+  "title": "MCSA",
+  "level": "intermediate",
+  "description": "MCSA",
+  "prerequisites": "Basic Windows administration, VM networking, static addressing and DNS recommended. Cisco coursework is optional.",
+  "coverageNotes": "The Windows Server 2016 identity playlist is labeled 70-742. Build AD DS before policy and recovery, then cover PKI and host protection. MCSA exams including 70-742 retired January 31, 2021. Dedicated DNS, DHCP and server infrastructure coverage remain unverified.",
+  "stages": [
+    {
+      "id": "active-directory-domains",
+      "order": 1,
+      "title": "Active Directory domains and trusts",
+      "goal": "Install AD DS and explain trees, child domains and trusts",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 4,
+      "prerequisites": "Windows installation, virtualization and IP/DNS basics",
+      "coverageNotes": "DNS is an entry skill; dedicated DNS and DHCP administration not evidenced",
+      "videos": [
+        {
+          "id": "lesson-WeoRsZ1Wvgk",
+          "title": "1- Active Directory Installation",
+          "youtubeId": "WeoRsZ1Wvgk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=WeoRsZ1Wvgk",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1424,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 1,
+          "sharedLessonId": "foundation-networking-ad-ds-installation-v1"
+        },
+        {
+          "id": "lesson-OPsDpXNv1Cs",
+          "title": "2- NewTree",
+          "youtubeId": "OPsDpXNv1Cs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OPsDpXNv1Cs",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 803,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-GlkVv9WVphc",
+          "title": "3- Child Active Directory",
+          "youtubeId": "GlkVv9WVphc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GlkVv9WVphc",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 786,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-fDb9KyP7rQE",
+          "title": "4- Trust Between Domain Controllers",
+          "youtubeId": "fDb9KyP7rQE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fDb9KyP7rQE",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1105,
+          "durationMin": 18,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 4
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-mcsa.active-directory-domains.q01",
+            "text": "Which Windows Server 2016 role provides a domain's directory and domain authentication?",
+            "options": [
+              "Active Directory Domain Services",
+              "Active Directory Certificate Services",
+              "Remote Access",
+              "File Server only"
+            ],
+            "videoRef": "WeoRsZ1Wvgk"
+          },
+          {
+            "id": "networking-mcsa.active-directory-domains.q02",
+            "text": "After adding the AD DS server role, what makes the server a domain controller?",
+            "options": [
+              "Join it as an ordinary workstation",
+              "Promote it into a new or existing domain",
+              "Install a Web Server role only",
+              "Create a local user with a domain-looking name"
+            ],
+            "videoRef": "WeoRsZ1Wvgk"
+          },
+          {
+            "id": "networking-mcsa.active-directory-domains.q03",
+            "text": "Which operation verifies directory service rather than simply server uptime?",
+            "options": [
+              "Check the hypervisor power indicator",
+              "Open a local text file",
+              "Authenticate a disposable domain user through the lab domain",
+              "Run only the guest's disk usage report"
+            ],
+            "videoRef": "WeoRsZ1Wvgk"
+          },
+          {
+            "id": "networking-mcsa.active-directory-domains.q04",
+            "text": "What distinguishes a new AD tree in the same forest from a child domain?",
+            "options": [
+              "It can use a separate DNS namespace",
+              "It belongs to a different independent forest by definition",
+              "It shares no schema",
+              "It is only a local organization unit"
+            ],
+            "videoRef": "OPsDpXNv1Cs"
+          },
+          {
+            "id": "networking-mcsa.active-directory-domains.q05",
+            "text": "Which component is shared across domains in an AD DS forest?",
+            "options": [
+              "Local administrator password",
+              "Every GPO link",
+              "Schema",
+              "Every domain's account database copy"
+            ],
+            "videoRef": "OPsDpXNv1Cs"
+          },
+          {
+            "id": "networking-mcsa.active-directory-domains.q06",
+            "text": "Given parent corp.example.test, which name has the form of a child domain?",
+            "options": [
+              "sales.example.test",
+              "sales.corp.example.test",
+              "corp-sales.example.test",
+              "corp.example2.test"
+            ],
+            "videoRef": "GlkVv9WVphc"
+          },
+          {
+            "id": "networking-mcsa.active-directory-domains.q07",
+            "text": "Which structure is a separate domain rather than just a container inside its parent domain?",
+            "options": [
+              "A child domain",
+              "An organizational unit",
+              "A security group",
+              "A Group Policy link"
+            ],
+            "videoRef": "GlkVv9WVphc"
+          },
+          {
+            "id": "networking-mcsa.active-directory-domains.q08",
+            "text": "What does an AD trust enable across domain boundaries?",
+            "options": [
+              "Recognition of authenticated identities subject to access permissions",
+              "Automatic Full Control over all files",
+              "Replication of every local password across forests",
+              "Removal of all authorization decisions"
+            ],
+            "videoRef": "fDb9KyP7rQE"
+          },
+          {
+            "id": "networking-mcsa.active-directory-domains.q09",
+            "text": "In a new ordinary AD parent-child domain relationship, what trust is created by default?",
+            "options": [
+              "One-way nontransitive external trust",
+              "Two-way transitive trust",
+              "No trust of any type",
+              "A shortcut trust as the only option"
+            ],
+            "videoRef": "fDb9KyP7rQE"
+          },
+          {
+            "id": "networking-mcsa.active-directory-domains.q10",
+            "text": "A user from a trusted domain authenticates but cannot read a protected share. What should be checked next?",
+            "options": [
+              "Whether all domains have the same password",
+              "Resource permissions for the user's effective groups",
+              "Whether the trust always grants read access",
+              "Whether the local switch uses tagged VLANs"
+            ],
+            "videoRef": "fDb9KyP7rQE"
+          }
+        ]
+      },
+      "project": {
+        "title": "Active Directory domains and trusts lab",
+        "description": "Build a disposable forest and validate a lab-domain trust relationship. Objective. Install AD DS and explain trees, child domains and trusts. Expected deliverables. Forest diagram, VM inventory and trust evidence. Tools. Authorized Windows Server 2016 and compatible client media/licenses, local hypervisor with hardware virtualization, isolated virtual switches, enough RAM and disk for 2–4 concurrent VMs and snapshots. A virtual TPM is needed for TPM-backed BitLocker where applicable. Prerequisites. Windows installation, virtualization and IP/DNS basics. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "groups-and-policy",
+      "order": 2,
+      "title": "Groups and Group Policy",
+      "goal": "Model delegation and validate security policy application",
+      "prerequisiteStageIds": [
+        "active-directory-domains"
+      ],
+      "estimatedHours": 6.25,
+      "prerequisites": "AD DS, organizational units and test domain accounts",
+      "coverageNotes": "Current policy UI and deployment specifics require version checks",
+      "videos": [
+        {
+          "id": "lesson-T2t1ABIEoto",
+          "title": "5- Group Types and Scopes",
+          "youtubeId": "T2t1ABIEoto",
+          "youtubeUrl": "https://www.youtube.com/watch?v=T2t1ABIEoto",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2510,
+          "durationMin": 42,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-bX7M7lhTTL4",
+          "title": "6- GPO Part1",
+          "youtubeId": "bX7M7lhTTL4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bX7M7lhTTL4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2595,
+          "durationMin": 43,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-HsT43mlu91c",
+          "title": "7- GPO Part2",
+          "youtubeId": "HsT43mlu91c",
+          "youtubeUrl": "https://www.youtube.com/watch?v=HsT43mlu91c",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1607,
+          "durationMin": 27,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-7MOeBRKuQBM",
+          "title": "8- GPO Part3 (Security+Fine Grained Password+Auditing)",
+          "youtubeId": "7MOeBRKuQBM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7MOeBRKuQBM",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 3113,
+          "durationMin": 52,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 8
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-mcsa.groups-and-policy.q01",
+            "text": "Which group type can appear in AD resource permissions?",
+            "options": [
+              "Distribution-only group",
+              "DNS zone",
+              "Site link",
+              "Security group"
+            ],
+            "videoRef": "T2t1ABIEoto"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q02",
+            "text": "In AGDLP, which group normally receives permissions to a resource in its domain?",
+            "options": [
+              "An individual computer account by default",
+              "A forest-wide DNS group",
+              "Domain local group",
+              "A distribution group"
+            ],
+            "videoRef": "T2t1ABIEoto"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q03",
+            "text": "Which group scope is suited to collecting users from the same domain for nesting into a resource group?",
+            "options": [
+              "Global",
+              "Domain local as the user collection in AGDLP",
+              "Distribution as a scope",
+              "Local machine only"
+            ],
+            "videoRef": "T2t1ABIEoto"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q04",
+            "text": "Which AD object can receive a Group Policy link for one unit's users or computers?",
+            "options": [
+              "Individual IPv4 route",
+              "Security group object directly",
+              "Certificate template directly",
+              "Organizational unit"
+            ],
+            "videoRef": "bX7M7lhTTL4"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q05",
+            "text": "A computer-side setting is linked only to the OU holding user accounts, with no target computers there. Why might it not apply?",
+            "options": [
+              "User accounts automatically become computer objects",
+              "Computer settings follow the computer object's applicable scope",
+              "All GPO links apply identically forest-wide",
+              "The computer reads only group descriptions"
+            ],
+            "videoRef": "bX7M7lhTTL4"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q06",
+            "text": "What is the usual order of Group Policy processing from broad to more specific after the local policy?",
+            "options": [
+              "OU, domain, then site",
+              "Site, domain, then OU",
+              "Domain, site, then local only",
+              "OU, site, then forest"
+            ],
+            "videoRef": "bX7M7lhTTL4"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q07",
+            "text": "Which command displays a Windows policy-result summary for troubleshooting?",
+            "options": [
+              "gpresult /r",
+              "ipconfig /release",
+              "netstat -an",
+              "ping -t"
+            ],
+            "videoRef": "HsT43mlu91c"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q08",
+            "text": "Why can security filtering change the result of a GPO already linked to the correct OU?",
+            "options": [
+              "Filtering changes client subnet masks",
+              "Every security group bypasses policy links",
+              "The target needs appropriate permissions to read and apply the policy",
+              "Filtering always moves objects to other OUs"
+            ],
+            "videoRef": "HsT43mlu91c"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q09",
+            "text": "What is a safe way to verify a new Group Policy setting before wider use?",
+            "options": [
+              "Link it in a test OU with representative disposable targets",
+              "Link it at the forest root for all users at once",
+              "Test only the Group Policy editor launch",
+              "Use only a handwritten policy summary"
+            ],
+            "videoRef": "HsT43mlu91c"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q10",
+            "text": "Which feature allows different password rules for selected AD users or global security groups within one domain?",
+            "options": [
+              "Fine-grained password policy",
+              "A separate DHCP scope for each group",
+              "An ordinary OU link as the only mechanism",
+              "A site-link cost setting"
+            ],
+            "videoRef": "7MOeBRKuQBM"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q11",
+            "text": "What is the role of enabling relevant security auditing in a lab policy?",
+            "options": [
+              "Grant the audited user additional permissions",
+              "Remove logs older than a day universally",
+              "Prevent all unauthorized actions directly",
+              "Generate evidence for selected security events"
+            ],
+            "videoRef": "7MOeBRKuQBM"
+          },
+          {
+            "id": "networking-mcsa.groups-and-policy.q12",
+            "text": "A team wants to confirm that an intended account lockout setting applies to one test user. What should be reviewed?",
+            "options": [
+              "The user's resultant password policy and controlled test evidence",
+              "The number of linked DNS zones",
+              "The domain controller's Ethernet cable",
+              "A random local user password"
+            ],
+            "videoRef": "7MOeBRKuQBM"
+          }
+        ]
+      },
+      "project": {
+        "title": "Groups and Group Policy lab",
+        "description": "Apply a least-privilege test group and safe lab policy to a test OU. Objective. Model delegation and validate security policy application. Expected deliverables. Group-scope map and resulting policy report. Tools. Authorized Windows Server 2016 and compatible client media/licenses, local hypervisor with hardware virtualization, isolated virtual switches, enough RAM and disk for 2–4 concurrent VMs and snapshots. A virtual TPM is needed for TPM-backed BitLocker where applicable. Prerequisites. AD DS, organizational units and test domain accounts. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "replication-recovery",
+      "order": 3,
+      "title": "AD replication, monitoring and recovery",
+      "goal": "Explain site-aware replication and verify recoverability",
+      "prerequisiteStageIds": [
+        "groups-and-policy"
+      ],
+      "estimatedHours": 5.5,
+      "prerequisites": "Domain controllers, DNS and VM backup basics",
+      "coverageNotes": "Full disaster recovery and SYSVOL detail unverified",
+      "videos": [
+        {
+          "id": "lesson-ftLIy-7Yg00",
+          "title": "11- Intra-Site Replication",
+          "youtubeId": "ftLIy-7Yg00",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ftLIy-7Yg00",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 3388,
+          "durationMin": 56,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-hzhIY4Tgkec",
+          "title": "12- Inter Site Replication",
+          "youtubeId": "hzhIY4Tgkec",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hzhIY4Tgkec",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1175,
+          "durationMin": 20,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-xfRq6_zpdVY",
+          "title": "21- Monitoring, managing, and recovering AD DS",
+          "youtubeId": "xfRq6_zpdVY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xfRq6_zpdVY",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3422,
+          "durationMin": 57,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 20
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-mcsa.replication-recovery.q01",
+            "text": "What primarily characterizes normal AD DS replication inside a site?",
+            "options": [
+              "Only manual transfers by removable media",
+              "Frequent change notification over well-connected links",
+              "One transfer per month by design",
+              "Each DC maintains an unrelated schema"
+            ],
+            "videoRef": "ftLIy-7Yg00"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q02",
+            "text": "Which AD component builds a replication topology among domain controllers?",
+            "options": [
+              "Group Policy editor",
+              "Knowledge Consistency Checker",
+              "Windows Firewall wizard",
+              "Certificate Enrollment Web Service"
+            ],
+            "videoRef": "ftLIy-7Yg00"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q03",
+            "text": "What AD configuration maps networks to a site?",
+            "options": [
+              "IP subnet objects associated with that site",
+              "User organizational units",
+              "Computer serial numbers",
+              "Certificate templates"
+            ],
+            "videoRef": "ftLIy-7Yg00"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q04",
+            "text": "What consequence follows if you change an ordinary replicated object on one healthy writable DC?",
+            "options": [
+              "The change can propagate to replication partners",
+              "It always remains private to that DC",
+              "The DC removes its domain membership",
+              "Every domain must be recreated"
+            ],
+            "videoRef": "ftLIy-7Yg00"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q05",
+            "text": "Why configure site-link costs in a multi-site lab?",
+            "options": [
+              "Express preferred replication paths",
+              "Determine a user's password rule",
+              "Rename every domain controller",
+              "Allocate TLS certificates"
+            ],
+            "videoRef": "hzhIY4Tgkec"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q06",
+            "text": "What does a site-link replication schedule control?",
+            "options": [
+              "How often a user can authenticate universally",
+              "When inter-site replication may occur",
+              "How long DNS names may be",
+              "Whether all hosts have Internet access"
+            ],
+            "videoRef": "hzhIY4Tgkec"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q07",
+            "text": "What evidence suggests a replication issue is limited to inter-site connectivity?",
+            "options": [
+              "Every user has identical passwords",
+              "A local DNS label was renamed",
+              "Within-site partners replicate successfully while cross-site partners fail",
+              "A client has logged out"
+            ],
+            "videoRef": "hzhIY4Tgkec"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q08",
+            "text": "Why compare written change time with site schedule before treating delayed inter-site updates as failures?",
+            "options": [
+              "Inter-site changes never replicate",
+              "Replication intentionally reverses object changes at night",
+              "Site links apply only to file printing",
+              "The next allowed window may not have opened"
+            ],
+            "videoRef": "hzhIY4Tgkec"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q09",
+            "text": "Which Windows command gives a summary of Active Directory replication failures and time since success?",
+            "options": [
+              "gpupdate /force",
+              "net use",
+              "cipher /e",
+              "repadmin /replsummary"
+            ],
+            "videoRef": "xfRq6_zpdVY"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q10",
+            "text": "Why use a system-state-aware backup approach for AD DS recovery?",
+            "options": [
+              "It only needs to export usernames",
+              "It automatically copies every workstation profile",
+              "Any ordinary screenshot of the directory is equivalent",
+              "It captures directory-related state needed for supported restore"
+            ],
+            "videoRef": "xfRq6_zpdVY"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q11",
+            "text": "What distinguishes an authoritative restore of a selected directory object?",
+            "options": [
+              "The restored copy always yields to every existing replica",
+              "The restored object is marked to replicate its restored state outward",
+              "Only the account name is restored to an ordinary text file",
+              "The procedure never interacts with replication"
+            ],
+            "videoRef": "xfRq6_zpdVY"
+          },
+          {
+            "id": "networking-mcsa.replication-recovery.q12",
+            "text": "What should an isolated AD recovery lab verify before declaring success?",
+            "options": [
+              "Restore integrity and expected authentication and replication behavior",
+              "Only that the guest VM powers on",
+              "Only that the host computer is online",
+              "Whether an unrelated printer still works"
+            ],
+            "videoRef": "xfRq6_zpdVY"
+          }
+        ]
+      },
+      "project": {
+        "title": "AD replication, monitoring and recovery lab",
+        "description": "Validate replication and execute a supported restore in a wholly disposable VM network. Objective. Explain site-aware replication and verify recoverability. Expected deliverables. Site map, replication reports and restore evidence. Tools. Authorized Windows Server 2016 and compatible client media/licenses, local hypervisor with hardware virtualization, isolated virtual switches, enough RAM and disk for 2–4 concurrent VMs and snapshots. A virtual TPM is needed for TPM-backed BitLocker where applicable. Prerequisites. Domain controllers, DNS and VM backup basics. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "certificate-services",
+      "order": 4,
+      "title": "AD Certificate Services and TLS",
+      "goal": "Explain certificate issuing and demonstrate internal TLS trust",
+      "prerequisiteStageIds": [
+        "replication-recovery"
+      ],
+      "estimatedHours": 4.5,
+      "prerequisites": "AD DS, TLS vocabulary and VM networking",
+      "coverageNotes": "Production PKI architecture, hardening and enrollment depth unclear",
+      "videos": [
+        {
+          "id": "lesson-UWgyMZgA1QY",
+          "title": "13- Deploying and managing AD CS (Part 1)",
+          "youtubeId": "UWgyMZgA1QY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UWgyMZgA1QY",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1971,
+          "durationMin": 33,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-3_kcYHKUrIw",
+          "title": "14-  Deploying and managing ADCS (Part 2)",
+          "youtubeId": "3_kcYHKUrIw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3_kcYHKUrIw",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2076,
+          "durationMin": 35,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-5DgoS9jpzgI",
+          "title": "15- Using certificates for SSL",
+          "youtubeId": "5DgoS9jpzgI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5DgoS9jpzgI",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1429,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 15
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-mcsa.certificate-services.q01",
+            "text": "Which Windows Server role provides certificate authority services?",
+            "options": [
+              "Active Directory Domain Services by itself",
+              "DHCP Server",
+              "Active Directory Certificate Services",
+              "Windows Deployment Services"
+            ],
+            "videoRef": "UWgyMZgA1QY"
+          },
+          {
+            "id": "networking-mcsa.certificate-services.q02",
+            "text": "Why keep a CA signing key protected?",
+            "options": [
+              "It merely identifies a DHCP pool",
+              "All clients need copies of it",
+              "It is the CA's public trust anchor file",
+              "It can issue trusted identities within its authority"
+            ],
+            "videoRef": "UWgyMZgA1QY"
+          },
+          {
+            "id": "networking-mcsa.certificate-services.q03",
+            "text": "What distinguishes an enterprise CA in a Windows Server 2016 domain lab?",
+            "options": [
+              "It never uses domain information",
+              "It replaces Kerberos on all controllers",
+              "It integrates with AD DS and can issue from templates",
+              "It cannot issue certificates for computers"
+            ],
+            "videoRef": "UWgyMZgA1QY"
+          },
+          {
+            "id": "networking-mcsa.certificate-services.q04",
+            "text": "What does a certificate template define for enterprise CA issuance?",
+            "options": [
+              "Network switch trunk configuration",
+              "Every user's Windows firewall state",
+              "Expected properties and enrollment conditions",
+              "IP route precedence"
+            ],
+            "videoRef": "3_kcYHKUrIw"
+          },
+          {
+            "id": "networking-mcsa.certificate-services.q05",
+            "text": "What must be present for a lab identity to enroll using a restricted enterprise CA template?",
+            "options": [
+              "A second default gateway",
+              "Domain administrator rights in all cases",
+              "The CA's private key on the client",
+              "Applicable enrollment permissions"
+            ],
+            "videoRef": "3_kcYHKUrIw"
+          },
+          {
+            "id": "networking-mcsa.certificate-services.q06",
+            "text": "Which artifact helps clients check whether an issued certificate has been revoked?",
+            "options": [
+              "Certificate revocation list",
+              "Client's local IPv4 mask",
+              "Domain OU name",
+              "Group policy link order"
+            ],
+            "videoRef": "3_kcYHKUrIw"
+          },
+          {
+            "id": "networking-mcsa.certificate-services.q07",
+            "text": "An AD CS request was issued to an eligible test identity. Which details let you trace issuance without exposing secrets?",
+            "options": [
+              "The CA private key",
+              "The operator's active password",
+              "Certificate serial number, issuer and request record",
+              "The complete contents of all client files"
+            ],
+            "videoRef": "3_kcYHKUrIw"
+          },
+          {
+            "id": "networking-mcsa.certificate-services.q08",
+            "text": "What must a TLS web service present to identify the host being accessed?",
+            "options": [
+              "A certificate covering the hostname and chaining to a trusted issuer",
+              "Only the CA root's private key",
+              "A DNS suffix with no certificate",
+              "Only the user's public IP address"
+            ],
+            "videoRef": "5DgoS9jpzgI"
+          },
+          {
+            "id": "networking-mcsa.certificate-services.q09",
+            "text": "A lab web certificate has a valid date and hostname but the client does not trust its issuer. What should the client verify?",
+            "options": [
+              "Its authorized CA trust chain",
+              "The server IP default route only",
+              "The application's folder name",
+              "Whether TLS replaces the need for DNS"
+            ],
+            "videoRef": "5DgoS9jpzgI"
+          },
+          {
+            "id": "networking-mcsa.certificate-services.q10",
+            "text": "Which verification confirms a lab TLS endpoint uses the intended certificate rather than another installed certificate?",
+            "options": [
+              "Count installed certificates only",
+              "Open the certificate console on an unrelated host",
+              "Inspect the certificate actually presented for the tested URL",
+              "Check only the server's IP configuration"
+            ],
+            "videoRef": "5DgoS9jpzgI"
+          }
+        ]
+      },
+      "project": {
+        "title": "AD Certificate Services and TLS lab",
+        "description": "Issue a test certificate in a private lab CA and check trust on a client. Objective. Explain certificate issuing and demonstrate internal TLS trust. Expected deliverables. Certificate chain, issuance evidence and trust checklist. Tools. Authorized Windows Server 2016 and compatible client media/licenses, local hypervisor with hardware virtualization, isolated virtual switches, enough RAM and disk for 2–4 concurrent VMs and snapshots. A virtual TPM is needed for TPM-backed BitLocker where applicable. Prerequisites. AD DS, TLS vocabulary and VM networking. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "windows-data-protection",
+      "order": 5,
+      "title": "Windows data protection and identity extensions",
+      "goal": "Compare EFS and BitLocker and validate host firewall policy",
+      "prerequisiteStageIds": [
+        "certificate-services"
+      ],
+      "estimatedHours": 4,
+      "prerequisites": "Windows permissions, backups and AD fundamentals",
+      "coverageNotes": "AD RMS and AD FS are historical enrichment; storage, DHCP and broader server administration unverified",
+      "videos": [
+        {
+          "id": "lesson-4ty1xaY7bcE",
+          "title": "16- EFS (Encrypted File Syetem)",
+          "youtubeId": "4ty1xaY7bcE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4ty1xaY7bcE",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1768,
+          "durationMin": 29,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-i1JXC6aZOuQ",
+          "title": "17-  BitLocker",
+          "youtubeId": "i1JXC6aZOuQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=i1JXC6aZOuQ",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 938,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 17
+        },
+        {
+          "id": "lesson-lPwmghdzk60",
+          "title": "22- Firewall",
+          "youtubeId": "lPwmghdzk60",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lPwmghdzk60",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1304,
+          "durationMin": 22,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 21
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-mcsa.windows-data-protection.q01",
+            "text": "Which Windows feature encrypts selected files on NTFS for authorized account identities?",
+            "options": [
+              "BitLocker by itself",
+              "Windows Firewall",
+              "EFS",
+              "Group Policy refresh"
+            ],
+            "videoRef": "4ty1xaY7bcE"
+          },
+          {
+            "id": "networking-mcsa.windows-data-protection.q02",
+            "text": "Why preserve an EFS recovery path before an isolated encryption exercise?",
+            "options": [
+              "Encryption always preserves plaintext copies",
+              "A domain name alone recreates encryption keys",
+              "The file owner automatically recovers every old key",
+              "Loss of authorized decryption keys can make files unreadable"
+            ],
+            "videoRef": "4ty1xaY7bcE"
+          },
+          {
+            "id": "networking-mcsa.windows-data-protection.q03",
+            "text": "Which test best verifies EFS access scope using harmless files?",
+            "options": [
+              "Authorized account opens the file and a nonauthorized account cannot decrypt it",
+              "The file name appears in a directory listing",
+              "The server firewall displays a rule",
+              "The volume has a valid DHCP lease"
+            ],
+            "videoRef": "4ty1xaY7bcE"
+          },
+          {
+            "id": "networking-mcsa.windows-data-protection.q04",
+            "text": "Which feature provides volume-level encryption in Windows Server 2016?",
+            "options": [
+              "EFS alone",
+              "Windows Firewall",
+              "AD DS replication",
+              "BitLocker"
+            ],
+            "videoRef": "i1JXC6aZOuQ"
+          },
+          {
+            "id": "networking-mcsa.windows-data-protection.q05",
+            "text": "Why retain a BitLocker recovery key independently of the protected lab volume?",
+            "options": [
+              "It makes the network gateway reachable",
+              "It replaces group membership checks",
+              "It removes the need to test restore",
+              "It can unlock the volume when normal protectors are unavailable"
+            ],
+            "videoRef": "i1JXC6aZOuQ"
+          },
+          {
+            "id": "networking-mcsa.windows-data-protection.q06",
+            "text": "Which change can cause a TPM-bound BitLocker lab system to request recovery?",
+            "options": [
+              "A shorter account display name",
+              "A different print queue description",
+              "A boot environment change that alters expected measurements",
+              "A changed DNS search suffix by itself"
+            ],
+            "videoRef": "i1JXC6aZOuQ"
+          },
+          {
+            "id": "networking-mcsa.windows-data-protection.q07",
+            "text": "How should BitLocker and EFS be distinguished in a protection plan?",
+            "options": [
+              "BitLocker targets volumes and EFS targets selected files",
+              "Both are host firewalls",
+              "EFS works only through IPsec tunnels",
+              "BitLocker controls AD replication"
+            ],
+            "videoRef": "i1JXC6aZOuQ"
+          },
+          {
+            "id": "networking-mcsa.windows-data-protection.q08",
+            "text": "A Windows Server 2016 lab service needs one approved inbound port. What policy is most precise?",
+            "options": [
+              "Disable the host firewall on every profile",
+              "Allow every inbound connection",
+              "Add only an unrelated outbound rule",
+              "Allow the intended port for the applicable profile and approved sources"
+            ],
+            "videoRef": "lPwmghdzk60"
+          },
+          {
+            "id": "networking-mcsa.windows-data-protection.q09",
+            "text": "An allow rule is enabled only on the Domain profile, but the lab adapter is Public. What explains its lack of effect?",
+            "options": [
+              "The rule does not apply to the active profile",
+              "The rule must encrypt every disk first",
+              "The public profile forwards all Domain rules",
+              "The rule cannot apply to TCP traffic"
+            ],
+            "videoRef": "lPwmghdzk60"
+          },
+          {
+            "id": "networking-mcsa.windows-data-protection.q10",
+            "text": "Which test confirms a Windows Firewall rule limits inbound access by source address?",
+            "options": [
+              "Test only on the server loopback",
+              "Read the rule display name",
+              "Test the same service from one approved and one disallowed source",
+              "Use two different services from the same approved source"
+            ],
+            "videoRef": "lPwmghdzk60"
+          }
+        ]
+      },
+      "project": {
+        "title": "Windows data protection and identity extensions lab",
+        "description": "Apply encryption to disposable data and validate lab firewall access. Objective. Compare EFS and BitLocker and validate host firewall policy. Expected deliverables. Protection matrix, recovery checks and policy evidence. Tools. Authorized Windows Server 2016 and compatible client media/licenses, local hypervisor with hardware virtualization, isolated virtual switches, enough RAM and disk for 2–4 concurrent VMs and snapshots. A virtual TPM is needed for TPM-backed BitLocker where applicable. Prerequisites. Windows permissions, backups and AD fundamentals. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    }
+  ]
+}

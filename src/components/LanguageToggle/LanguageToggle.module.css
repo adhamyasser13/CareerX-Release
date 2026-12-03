@@ -1,0 +1,25 @@
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  padding-inline: 0.35rem;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.toggle svg { color: var(--language-icon); flex: none; }
+.toggle:hover { background: var(--secondary-hover); }
+.toggle:active { background: var(--surface-selected); }
+
+@media (forced-colors: active) {
+  .toggle { border: 1px solid ButtonText; }
+  .toggle svg { color: ButtonText; }
+}

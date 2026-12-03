@@ -1,0 +1,148 @@
+.page {
+  display: grid;
+  gap: calc(var(--space) * 2.5);
+  max-width: 44rem;
+}
+
+.crumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.crumb a {
+  color: var(--text-primary);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-divider);
+}
+
+.header {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+  letter-spacing: -0.03em;
+}
+
+.lead,
+.best {
+  margin: 0;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+}
+
+.best {
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form,
+.result {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.fieldset {
+  margin: 0;
+  padding: calc(var(--space) * 2);
+  border: 2px solid var(--border-strong);
+  background: var(--surface-card);
+}
+
+.legend {
+  padding: 0 0.35rem;
+  font-weight: 700;
+}
+
+.options {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+}
+
+.option {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  padding: 0.55rem 0.35rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.result {
+  padding: calc(var(--space) * 2.5);
+  border: 2px solid var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+.pass {
+  background: var(--success-surface);
+}
+
+.fail {
+  background: var(--error-surface);
+}
+
+.resultTitle {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.resultBody {
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.review {
+  display: grid;
+  gap: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border-divider);
+}
+
+.reviewTitle {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.reviewItem {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.qText {
+  margin: 0;
+  font-weight: 700;
+}
+
+.ok {
+  margin: 0;
+  color: var(--success-text);
+  font-size: 0.92rem;
+}
+
+.bad {
+  margin: 0;
+  color: var(--error-text);
+  font-size: 0.92rem;
+}
+
+.explain {
+  margin: 0;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+}

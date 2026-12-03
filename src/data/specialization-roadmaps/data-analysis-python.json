@@ -1,0 +1,479 @@
+{
+  "id": "data-analysis-python",
+  "title": "Python-Based Data Analysis",
+  "level": "beginner",
+  "description": "Python-Based Data Analysis",
+  "prerequisites": "Basic Python syntax and a runnable notebook environment.",
+  "coverageNotes": "Notebook setup, imports, cleaning, transformations, CSV/Excel export, groupby/pivots, Matplotlib and Seaborn are visible. Full NumPy, databases/APIs, Plotly, statistics/hypothesis testing, segmentation and scraping are not evidenced.",
+  "stages": [
+    {
+      "id": "analysis-prepare",
+      "order": 1,
+      "title": "Notebook setup and data loading",
+      "goal": "Run a notebook and load a tabular dataset.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 2.57,
+      "videos": [
+        {
+          "id": "lesson-AbqvCnIN7DM",
+          "title": "01 المتطلبات الرئيسية وتنثبيت محرر Jupyter Notebook",
+          "youtubeId": "AbqvCnIN7DM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=AbqvCnIN7DM",
+          "channel": "ALMUNTHIR SAFFAN (‫المنذر سفان‬‎)",
+          "channelId": "UCL27oWaffjCRG4c6q0HBC2A",
+          "language": null,
+          "durationSeconds": 545,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-fNgG331cUMU",
+          "title": "02 استيراد البيانات وقراءتها Import and Read Data - تحليل البيانات بالبايثون Data Analysis #python",
+          "youtubeId": "fNgG331cUMU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fNgG331cUMU",
+          "channel": "ALMUNTHIR SAFFAN (‫المنذر سفان‬‎)",
+          "channelId": "UCL27oWaffjCRG4c6q0HBC2A",
+          "language": null,
+          "durationSeconds": 1492,
+          "durationMin": 25,
+          "sourcePlaylistId": "PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD",
+          "sourcePlaylistPosition": 2
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-python.analysis-prepare.q01",
+            "text": "What runs Python code when you execute a Jupyter notebook cell?",
+            "options": [
+              "The notebook's selected kernel",
+              "A CSV file",
+              "The Markdown renderer",
+              "The plotting legend"
+            ],
+            "videoRef": "AbqvCnIN7DM",
+            "kind": "conceptual",
+            "videoTitle": "01 المتطلبات الرئيسية وتنثبيت محرر Jupyter Notebook"
+          },
+          {
+            "id": "data-analysis-python.analysis-prepare.q02",
+            "text": "A notebook works until the kernel restarts, then a variable is undefined. What should you do?",
+            "options": [
+              "Rename the notebook file",
+              "Save only the output cell",
+              "Change the theme",
+              "Rerun the cells that define it in dependency order"
+            ],
+            "videoRef": "AbqvCnIN7DM",
+            "kind": "debugging",
+            "videoTitle": "01 المتطلبات الرئيسية وتنثبيت محرر Jupyter Notebook"
+          },
+          {
+            "id": "data-analysis-python.analysis-prepare.q03",
+            "text": "Which pandas function normally loads a comma-separated file into a DataFrame?",
+            "options": [
+              "pd.read_csv()",
+              "pd.to_csv()",
+              "pd.read_excel()",
+              "pd.DataFrame.to_excel()"
+            ],
+            "videoRef": "fNgG331cUMU",
+            "kind": "practical",
+            "videoTitle": "02 استيراد البيانات وقراءتها Import and Read Data - تحليل البيانات بالبايثون Data Analysis #python"
+          },
+          {
+            "id": "data-analysis-python.analysis-prepare.q04",
+            "text": "A CSV import raises FileNotFoundError. Which check addresses the error directly?",
+            "options": [
+              "Change the first column's data type",
+              "Confirm the file path relative to the notebook's working directory",
+              "Run a plot before reading the file",
+              "Replace all missing values with zero"
+            ],
+            "videoRef": "fNgG331cUMU",
+            "kind": "debugging",
+            "videoTitle": "02 استيراد البيانات وقراءتها Import and Read Data - تحليل البيانات بالبايثون Data Analysis #python"
+          },
+          {
+            "id": "data-analysis-python.analysis-prepare.q05",
+            "text": "After loading an unfamiliar dataset, what first check helps detect a bad import?",
+            "options": [
+              "Immediately delete every numeric column",
+              "Plot every row without inspecting the frame",
+              "Inspect sample rows, column names, and data types",
+              "Assume the import selected the correct header"
+            ],
+            "videoRef": "fNgG331cUMU",
+            "kind": "best-practice",
+            "videoTitle": "02 استيراد البيانات وقراءتها Import and Read Data - تحليل البيانات بالبايثون Data Analysis #python"
+          }
+        ]
+      },
+      "project": {
+        "title": "Notebook setup and data loading",
+        "description": "Load a retail sample and document its columns."
+      },
+      "optionalVideos": [
+        {
+          "id": "foundation-python-functions-v1",
+          "title": "#27 كورس بايثون بالعربي | function في البايثون",
+          "youtubeId": "xB-3-qoTc_c",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xB-3-qoTc_c",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 437,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 27,
+          "sharedLessonId": "foundation-python-functions-v1",
+          "timing": "Before notebook exercises",
+          "prerequisites": "Basic Python syntax; optional refresher before defining reusable helpers."
+        }
+      ]
+    },
+    {
+      "id": "analysis-clean",
+      "order": 2,
+      "title": "Clean and summarize tabular data",
+      "goal": "Filter, normalize and aggregate data for analysis.",
+      "prerequisiteStageIds": [
+        "analysis-prepare"
+      ],
+      "estimatedHours": 4,
+      "videos": [
+        {
+          "id": "lesson-1C1tnmQSItM",
+          "title": "تحليل البيانات بالبايثون Data Analysis by Python - dropna - filter",
+          "youtubeId": "1C1tnmQSItM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1C1tnmQSItM",
+          "channel": "ALMUNTHIR SAFFAN (‫المنذر سفان‬‎)",
+          "channelId": "UCL27oWaffjCRG4c6q0HBC2A",
+          "language": null,
+          "durationSeconds": 995,
+          "durationMin": 17,
+          "sourcePlaylistId": "PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-AwJgraHmm4g",
+          "title": "تحليل البيانات بالبايثون Data Analysis by Python Upper - Lower - Title - Replace - Round -Add Column",
+          "youtubeId": "AwJgraHmm4g",
+          "youtubeUrl": "https://www.youtube.com/watch?v=AwJgraHmm4g",
+          "channel": "ALMUNTHIR SAFFAN (‫المنذر سفان‬‎)",
+          "channelId": "UCL27oWaffjCRG4c6q0HBC2A",
+          "language": null,
+          "durationSeconds": 829,
+          "durationMin": 14,
+          "sourcePlaylistId": "PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-yMjCTzeXxhw",
+          "title": "تحليل البيانات بالبايثون Data Analysis by Python loc - apply - np.where - to_csv - to_excel",
+          "youtubeId": "yMjCTzeXxhw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=yMjCTzeXxhw",
+          "channel": "ALMUNTHIR SAFFAN (‫المنذر سفان‬‎)",
+          "channelId": "UCL27oWaffjCRG4c6q0HBC2A",
+          "language": null,
+          "durationSeconds": 1048,
+          "durationMin": 17,
+          "sourcePlaylistId": "PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-rS5STs8THsc",
+          "title": "تحليل البيانات بالبايثون Data Analysis by Python value_counts - groupby - pivot_table",
+          "youtubeId": "rS5STs8THsc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rS5STs8THsc",
+          "channel": "ALMUNTHIR SAFFAN (‫المنذر سفان‬‎)",
+          "channelId": "UCL27oWaffjCRG4c6q0HBC2A",
+          "language": null,
+          "durationSeconds": 715,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD",
+          "sourcePlaylistPosition": 6
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-python.analysis-clean.q01",
+            "text": "Which pandas operation keeps rows whose Price is present, leaving rows with missing Notes eligible?",
+            "options": [
+              "df.dropna()",
+              "df.dropna(subset=[\"Price\"])",
+              "df.fillna(0)",
+              "df.dropna(subset=[\"Notes\"])"
+            ],
+            "videoRef": "1C1tnmQSItM",
+            "kind": "practical",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis by Python - dropna - filter"
+          },
+          {
+            "id": "data-analysis-python.analysis-clean.q02",
+            "text": "What does df[df[\"Amount\"] > 0] produce?",
+            "options": [
+              "Only the Amount column",
+              "Rows with Amount equal to zero",
+              "Rows with a positive Amount",
+              "A count of positive rows"
+            ],
+            "videoRef": "1C1tnmQSItM",
+            "kind": "code-interpretation",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis by Python - dropna - filter"
+          },
+          {
+            "id": "data-analysis-python.analysis-clean.q03",
+            "text": "Supplier names differ only in letter case. What helps group them consistently?",
+            "options": [
+              "Round the supplier names",
+              "Normalize the text case before grouping",
+              "Convert the names to row indexes",
+              "Export to Excel before every grouping"
+            ],
+            "videoRef": "AwJgraHmm4g",
+            "kind": "practical",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis by Python Upper - Lower - Title - Replace - Round -Add Column"
+          },
+          {
+            "id": "data-analysis-python.analysis-clean.q04",
+            "text": "What does pandas Series.round(1) return for the single numeric value 2.34?",
+            "options": [
+              "2.34",
+              "2.4",
+              "2.3",
+              "3.0"
+            ],
+            "videoRef": "AwJgraHmm4g",
+            "kind": "code-output",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis by Python Upper - Lower - Title - Replace - Round -Add Column"
+          },
+          {
+            "id": "data-analysis-python.analysis-clean.q05",
+            "text": "What does np.where(df[\"Net\"] < 0, \"Loss\", \"Gain\") produce?",
+            "options": [
+              "A count for each category",
+              "A single Boolean for the whole column",
+              "Only the rows below zero",
+              "A label per row using the condition and its two branches"
+            ],
+            "videoRef": "yMjCTzeXxhw",
+            "kind": "code-interpretation",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis by Python loc - apply - np.where - to_csv - to_excel"
+          },
+          {
+            "id": "data-analysis-python.analysis-clean.q06",
+            "text": "Which call exports a DataFrame to rows of CSV without writing its index?",
+            "options": [
+              "df.to_excel(\"out.xlsx\", index=False)",
+              "pd.read_csv(\"out.csv\")",
+              "df.to_csv(\"out.csv\", header=False)",
+              "df.to_csv(\"out.csv\", index=False)"
+            ],
+            "videoRef": "yMjCTzeXxhw",
+            "kind": "practical",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis by Python loc - apply - np.where - to_csv - to_excel"
+          },
+          {
+            "id": "data-analysis-python.analysis-clean.q07",
+            "text": "What does df[\"Category\"].value_counts() answer?",
+            "options": [
+              "How many columns have distinct names",
+              "What the average price is per category",
+              "How many rows were removed overall",
+              "How many rows occur for each nonmissing category by default"
+            ],
+            "videoRef": "rS5STs8THsc",
+            "kind": "practical",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis by Python value_counts - groupby - pivot_table"
+          },
+          {
+            "id": "data-analysis-python.analysis-clean.q08",
+            "text": "You need total revenue per region. Which expression directly produces it?",
+            "options": [
+              "df.groupby(\"Region\")[\"Revenue\"].sum()",
+              "df[\"Revenue\"].sum()",
+              "df.groupby(\"Revenue\")[\"Region\"].count()",
+              "df[\"Region\"].value_counts()"
+            ],
+            "videoRef": "rS5STs8THsc",
+            "kind": "analytical-reasoning",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis by Python value_counts - groupby - pivot_table"
+          },
+          {
+            "id": "data-analysis-python.analysis-clean.q09",
+            "text": "Which pivot arguments place a total of Sales in each region-by-month cell?",
+            "options": [
+              "index=\"Region\", columns=\"Month\", values=\"Sales\", aggfunc=\"sum\"",
+              "index=\"Sales\", columns=\"Month\", values=\"Region\", aggfunc=\"count\"",
+              "index=\"Region\", columns=\"Sales\", values=\"Month\", aggfunc=\"count\"",
+              "index=\"Month\", columns=\"Region\", values=\"Sales\", aggfunc=\"mean\""
+            ],
+            "videoRef": "rS5STs8THsc",
+            "kind": "practical",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis by Python value_counts - groupby - pivot_table"
+          }
+        ]
+      },
+      "project": {
+        "title": "Clean and summarize tabular data",
+        "description": "Clean retail records, export the result and create a category pivot."
+      }
+    },
+    {
+      "id": "analysis-visualize",
+      "order": 3,
+      "title": "Exploratory Python visualization",
+      "goal": "Use plotting, Matplotlib and Seaborn to communicate patterns.",
+      "prerequisiteStageIds": [
+        "analysis-clean"
+      ],
+      "estimatedHours": 3.8,
+      "videos": [
+        {
+          "id": "lesson-0GHSXwPHV6U",
+          "title": "تحليل البيانات بالبايثون Data Analysis - Visualization by Python - plot",
+          "youtubeId": "0GHSXwPHV6U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=0GHSXwPHV6U",
+          "channel": "ALMUNTHIR SAFFAN (‫المنذر سفان‬‎)",
+          "channelId": "UCL27oWaffjCRG4c6q0HBC2A",
+          "language": null,
+          "durationSeconds": 919,
+          "durationMin": 15,
+          "sourcePlaylistId": "PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-gElp7fy9Nk4",
+          "title": "شرح مكتبة Matplotlib - تحليل البيانات باستخدام البايثون Data Analysis by Python",
+          "youtubeId": "gElp7fy9Nk4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=gElp7fy9Nk4",
+          "channel": "ALMUNTHIR SAFFAN (‫المنذر سفان‬‎)",
+          "channelId": "UCL27oWaffjCRG4c6q0HBC2A",
+          "language": null,
+          "durationSeconds": 1139,
+          "durationMin": 19,
+          "sourcePlaylistId": "PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-RwO5bXF1-xY",
+          "title": "شرح مكتبة Seaborn #python #dataanalysis",
+          "youtubeId": "RwO5bXF1-xY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RwO5bXF1-xY",
+          "channel": "ALMUNTHIR SAFFAN (‫المنذر سفان‬‎)",
+          "channelId": "UCL27oWaffjCRG4c6q0HBC2A",
+          "language": null,
+          "durationSeconds": 825,
+          "durationMin": 14,
+          "sourcePlaylistId": "PLof3yw6ZFPFg5W3Z3sv6GzY6WvvXBqtnD",
+          "sourcePlaylistPosition": 9
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-python.analysis-visualize.q01",
+            "text": "Which chart is appropriate for comparing one monthly revenue total across ordered calendar months?",
+            "options": [
+              "Line chart",
+              "Histogram",
+              "Pie chart",
+              "Box plot"
+            ],
+            "videoRef": "0GHSXwPHV6U",
+            "kind": "practical",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis - Visualization by Python - plot"
+          },
+          {
+            "id": "data-analysis-python.analysis-visualize.q02",
+            "text": "A line chart connects April before February because month names are alphabetical. What should be corrected?",
+            "options": [
+              "Increase the line width",
+              "Change the y-axis title",
+              "Sort by chronological month order before plotting",
+              "Add a second legend"
+            ],
+            "videoRef": "0GHSXwPHV6U",
+            "kind": "debugging",
+            "videoTitle": "تحليل البيانات بالبايثون Data Analysis - Visualization by Python - plot"
+          },
+          {
+            "id": "data-analysis-python.analysis-visualize.q03",
+            "text": "Which Matplotlib call labels the horizontal axis \"Month\" when using pyplot?",
+            "options": [
+              "plt.xlabel(\"Month\")",
+              "plt.legend(\"Month\")",
+              "plt.title(\"Month\")",
+              "plt.ylabel(\"Month\")"
+            ],
+            "videoRef": "gElp7fy9Nk4",
+            "kind": "practical",
+            "videoTitle": "شرح مكتبة Matplotlib - تحليل البيانات باستخدام البايثون Data Analysis by Python"
+          },
+          {
+            "id": "data-analysis-python.analysis-visualize.q04",
+            "text": "What is the role of a Matplotlib figure in relation to axes?",
+            "options": [
+              "The figure is the title of the horizontal axis",
+              "The figure contains one or more plotting axes",
+              "The figure must equal a single font family",
+              "The figure is only the data on one axis"
+            ],
+            "videoRef": "gElp7fy9Nk4",
+            "kind": "conceptual",
+            "videoTitle": "شرح مكتبة Matplotlib - تحليل البيانات باستخدام البايثون Data Analysis by Python"
+          },
+          {
+            "id": "data-analysis-python.analysis-visualize.q05",
+            "text": "Which type of plot helps compare the distribution of delivery times across multiple stores?",
+            "options": [
+              "A chart of store names with no values",
+              "A box plot grouped by store",
+              "A single number for overall mean delivery time",
+              "One cumulative line without store labels"
+            ],
+            "videoRef": "RwO5bXF1-xY",
+            "kind": "practical",
+            "videoTitle": "شرح مكتبة Seaborn #python #dataanalysis"
+          },
+          {
+            "id": "data-analysis-python.analysis-visualize.q06",
+            "text": "Which Seaborn plot is best for examining the relationship between two quantitative columns?",
+            "options": [
+              "countplot",
+              "boxplot of just one column",
+              "histplot of just one column",
+              "scatterplot"
+            ],
+            "videoRef": "RwO5bXF1-xY",
+            "kind": "practical",
+            "videoTitle": "شرح مكتبة Seaborn #python #dataanalysis"
+          },
+          {
+            "id": "data-analysis-python.analysis-visualize.q07",
+            "text": "One extreme value stretches a plot's scale. What should you do before deciding to remove it?",
+            "options": [
+              "Treat all other points as incorrect",
+              "Remove it solely because it is extreme",
+              "Check whether it is an error or a valid observation",
+              "Replace it with the median without inspection"
+            ],
+            "videoRef": "RwO5bXF1-xY",
+            "kind": "analytical-reasoning",
+            "videoTitle": "شرح مكتبة Seaborn #python #dataanalysis"
+          }
+        ]
+      },
+      "project": {
+        "title": "Exploratory Python visualization",
+        "description": "Create charts and a short written finding from the cleaned data."
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "progress": "Progress",
+  "retry": "Retry",
+  "loading": "Loading…",
+  "resourceError": "Could not load the translation.",
+  "savedProgressError": "Could not load saved progress.",
+  "notFound": "Page not found",
+  "notFoundBody": "That URL is not part of CareerX. Pick a track or go home.",
+  "home": "Go home",
+  "browseTracks": "Browse tracks",
+  "completed": "Completed",
+  "in-progress": "In progress",
+  "locked": "Locked",
+  "available": "Available",
+  "trackLevelBeginner": "beginner",
+  "stageCount_one": "{{count}} stage",
+  "stageCount_other": "{{count}} stages",
+  "specializationCount_one": "{{count}} specialization",
+  "specializationCount_other": "{{count}} specializations"
+}

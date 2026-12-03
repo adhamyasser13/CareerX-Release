@@ -1,0 +1,57 @@
+[
+  {
+    "id": "leader",
+    "role": "leader",
+    "name": null,
+    "image": null,
+    "biography": null,
+    "contributions": null,
+    "linkedin": null,
+    "github": null,
+    "email": null
+  },
+  {
+    "id": "member-2",
+    "role": "member",
+    "name": null,
+    "image": null,
+    "biography": null,
+    "contributions": null,
+    "linkedin": null,
+    "github": null,
+    "email": null
+  },
+  {
+    "id": "member-3",
+    "role": "member",
+    "name": null,
+    "image": null,
+    "biography": null,
+    "contributions": null,
+    "linkedin": null,
+    "github": null,
+    "email": null
+  },
+  {
+    "id": "member-4",
+    "role": "member",
+    "name": null,
+    "image": null,
+    "biography": null,
+    "contributions": null,
+    "linkedin": null,
+    "github": null,
+    "email": null
+  },
+  {
+    "id": "member-5",
+    "role": "member",
+    "name": null,
+    "image": null,
+    "biography": null,
+    "contributions": null,
+    "linkedin": null,
+    "github": null,
+    "email": null
+  }
+]

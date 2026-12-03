@@ -1,0 +1,2399 @@
+{
+  "id": "networking-ccna",
+  "title": "CCNA",
+  "level": "beginner",
+  "description": "CCNA",
+  "prerequisites": "Networking Foundation or equivalent fundamentals is recommended. Direct entry is available.",
+  "coverageNotes": "Build from models and addressing to IOS, routing and campus switching; practice services, wireless and operations before an integrated lab. Playlist label 200-301 is historical metadata. No blueprint equivalence is established.",
+  "stages": [
+    {
+      "id": "cisco-network-models",
+      "order": 1,
+      "title": "Cisco topologies and encapsulation",
+      "goal": "Connect network topologies and encapsulation to the OSI model",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 5.5,
+      "prerequisites": "General computer literacy; Foundation recommended",
+      "coverageNotes": "Network architecture beyond the listed topologies needs review",
+      "videos": [
+        {
+          "id": "lesson-BmUuSKwx9KM",
+          "title": "2-  CCNA 200-301 | Network Typologies",
+          "youtubeId": "BmUuSKwx9KM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=BmUuSKwx9KM",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 5100,
+          "durationMin": 85,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-sNP96VsoOG4",
+          "title": "3-  CCNA 200-301 | OSI Model",
+          "youtubeId": "sNP96VsoOG4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=sNP96VsoOG4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 4733,
+          "durationMin": 79,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-KRrfTeclFiE",
+          "title": "4-  CCNA 200-301 | Headers and Encapsulation",
+          "youtubeId": "KRrfTeclFiE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KRrfTeclFiE",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1023,
+          "durationMin": 17,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 4
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.cisco-network-models.q01",
+            "text": "A four-router full mesh needs how many links?",
+            "options": [
+              "6",
+              "4",
+              "8",
+              "12"
+            ],
+            "videoRef": "BmUuSKwx9KM"
+          },
+          {
+            "id": "networking-ccna.cisco-network-models.q02",
+            "text": "Which topology connects each remote site directly to a main site only?",
+            "options": [
+              "Full mesh",
+              "Hub and spoke",
+              "Ring",
+              "Chain"
+            ],
+            "videoRef": "BmUuSKwx9KM"
+          },
+          {
+            "id": "networking-ccna.cisco-network-models.q03",
+            "text": "Which design keeps a site connected after either one of its two WAN links fails?",
+            "options": [
+              "Two addresses on one link",
+              "Two independent paths",
+              "Two labels on one link",
+              "Two VLANs on one cable"
+            ],
+            "videoRef": "BmUuSKwx9KM"
+          },
+          {
+            "id": "networking-ccna.cisco-network-models.q04",
+            "text": "Which OSI layer owns the address used in ordinary IP route lookup?",
+            "options": [
+              "Transport",
+              "Network",
+              "Physical",
+              "Session"
+            ],
+            "videoRef": "sNP96VsoOG4"
+          },
+          {
+            "id": "networking-ccna.cisco-network-models.q05",
+            "text": "Which layer validates Ethernet frames after signaling succeeds?",
+            "options": [
+              "Application",
+              "Transport",
+              "Presentation",
+              "Data link"
+            ],
+            "videoRef": "sNP96VsoOG4"
+          },
+          {
+            "id": "networking-ccna.cisco-network-models.q06",
+            "text": "Which layer reads TCP port 443?",
+            "options": [
+              "Network",
+              "Transport",
+              "Presentation",
+              "Physical"
+            ],
+            "videoRef": "sNP96VsoOG4"
+          },
+          {
+            "id": "networking-ccna.cisco-network-models.q07",
+            "text": "What does encapsulation add as data moves down the stack?",
+            "options": [
+              "Protocol control information",
+              "New destination applications",
+              "A route for every switch",
+              "A transport cable"
+            ],
+            "videoRef": "KRrfTeclFiE"
+          },
+          {
+            "id": "networking-ccna.cisco-network-models.q08",
+            "text": "What must a receiver interpret before handing an Ethernet payload to IPv4?",
+            "options": [
+              "TCP options",
+              "Link framing",
+              "DNS response codes",
+              "The application body"
+            ],
+            "videoRef": "KRrfTeclFiE"
+          },
+          {
+            "id": "networking-ccna.cisco-network-models.q09",
+            "text": "Who is the frame's Ethernet destination when a host sends off-subnet through a router?",
+            "options": [
+              "The final remote host",
+              "The sending interface",
+              "The DNS resolver",
+              "The local next hop"
+            ],
+            "videoRef": "KRrfTeclFiE"
+          },
+          {
+            "id": "networking-ccna.cisco-network-models.q10",
+            "text": "Which header contains the TTL decremented by IPv4 routers?",
+            "options": [
+              "IPv4 header",
+              "Ethernet header",
+              "TCP header",
+              "Application header"
+            ],
+            "videoRef": "KRrfTeclFiE"
+          }
+        ]
+      },
+      "project": {
+        "title": "Cisco topologies and encapsulation lab",
+        "description": "Trace an Ethernet frame in a small simulation. Objective. Connect network topologies and encapsulation to the OSI model. Expected deliverables. Topology and encapsulation diagram. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. General computer literacy; Foundation recommended. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "cisco-transport",
+      "order": 2,
+      "title": "Application and transport layers",
+      "goal": "Explain how applications use transport layer services",
+      "prerequisiteStageIds": [
+        "cisco-network-models"
+      ],
+      "estimatedHours": 4.75,
+      "prerequisites": "Topologies and encapsulation",
+      "coverageNotes": "Named application protocol detail and automation remain unverified",
+      "videos": [
+        {
+          "id": "lesson-BMYW0jr_S7U",
+          "title": "5- CCNA 200-301 | Application Layer (Part 1)",
+          "youtubeId": "BMYW0jr_S7U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=BMYW0jr_S7U",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3236,
+          "durationMin": 54,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-zBuMZRuXvyM",
+          "title": "6- CCNA 200-301 | Application Layer (Part 2)",
+          "youtubeId": "zBuMZRuXvyM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=zBuMZRuXvyM",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3922,
+          "durationMin": 65,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-xyY04RD7lZU",
+          "title": "7- CCNA 200-301 | Transport Layer",
+          "youtubeId": "xyY04RD7lZU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xyY04RD7lZU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1705,
+          "durationMin": 28,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 7
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.cisco-transport.q01",
+            "text": "Who initiates a normal client-server request?",
+            "options": [
+              "Transit switch",
+              "Default gateway",
+              "Client",
+              "Physical interface"
+            ],
+            "videoRef": "BMYW0jr_S7U"
+          },
+          {
+            "id": "networking-ccna.cisco-transport.q02",
+            "text": "Which layer defines the meaning of an application's response status?",
+            "options": [
+              "Physical",
+              "Data link",
+              "Network",
+              "Application"
+            ],
+            "videoRef": "BMYW0jr_S7U"
+          },
+          {
+            "id": "networking-ccna.cisco-transport.q03",
+            "text": "What determines the format of a message exchanged by two application processes?",
+            "options": [
+              "The number of switches crossed",
+              "The client's subnet mask",
+              "Their application protocol",
+              "The cable connector"
+            ],
+            "videoRef": "BMYW0jr_S7U"
+          },
+          {
+            "id": "networking-ccna.cisco-transport.q04",
+            "text": "A successful lookup is followed by a service rejection. What should the operator examine next?",
+            "options": [
+              "Application response and service policy",
+              "Only the physical link",
+              "IPv4 field widths",
+              "Ethernet framing delimiters"
+            ],
+            "videoRef": "zBuMZRuXvyM"
+          },
+          {
+            "id": "networking-ccna.cisco-transport.q05",
+            "text": "What is the normal request-response order?",
+            "options": [
+              "Server reply then initial request",
+              "Two router-generated replies",
+              "Client request then server reply",
+              "Broadcast followed by no client reply"
+            ],
+            "videoRef": "zBuMZRuXvyM"
+          },
+          {
+            "id": "networking-ccna.cisco-transport.q06",
+            "text": "Which transport preserves datagram boundaries at the application interface?",
+            "options": [
+              "TCP",
+              "IP routing",
+              "Ethernet switching",
+              "UDP"
+            ],
+            "videoRef": "xyY04RD7lZU"
+          },
+          {
+            "id": "networking-ccna.cisco-transport.q07",
+            "text": "What limits TCP transmission according to receiver buffer capacity?",
+            "options": [
+              "IP TTL",
+              "Gateway preference",
+              "Advertised receive window",
+              "Frame size alone"
+            ],
+            "videoRef": "xyY04RD7lZU"
+          },
+          {
+            "id": "networking-ccna.cisco-transport.q08",
+            "text": "Which flag initiates a conventional TCP connection?",
+            "options": [
+              "FIN",
+              "SYN",
+              "RST",
+              "PSH"
+            ],
+            "videoRef": "xyY04RD7lZU"
+          },
+          {
+            "id": "networking-ccna.cisco-transport.q09",
+            "text": "How can two clients on one IP address reach the same TCP service simultaneously?",
+            "options": [
+              "Use identical connection tuples",
+              "Change the destination MAC each frame",
+              "Use different subnet masks per process",
+              "Use different local source ports"
+            ],
+            "videoRef": "xyY04RD7lZU"
+          },
+          {
+            "id": "networking-ccna.cisco-transport.q10",
+            "text": "What does UDP itself do when an earlier datagram was lost?",
+            "options": [
+              "It always retransmits before further delivery",
+              "It orders all future datagrams",
+              "It establishes a session before resuming",
+              "It can still deliver later datagrams"
+            ],
+            "videoRef": "xyY04RD7lZU"
+          }
+        ]
+      },
+      "project": {
+        "title": "Application and transport layers lab",
+        "description": "Trace a private lab request and identify transport endpoints. Objective. Explain how applications use transport layer services. Expected deliverables. Event log and protocol comparison. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. Topologies and encapsulation. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "cisco-ip-addressing",
+      "order": 3,
+      "title": "IPv4, IPv6 and subnetting",
+      "goal": "Design IPv4 subnets and explain IPv6 and ARP behavior",
+      "prerequisiteStageIds": [
+        "cisco-transport"
+      ],
+      "estimatedHours": 6.25,
+      "prerequisites": "OSI, transport and binary basics",
+      "coverageNotes": "IPv6 configuration depth beyond concepts unclear",
+      "videos": [
+        {
+          "id": "lesson-ulKV3sxm9S0",
+          "title": "8- CCNA 200-301 | IPv4",
+          "youtubeId": "ulKV3sxm9S0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ulKV3sxm9S0",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3903,
+          "durationMin": 65,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-u-G5_Cgheos",
+          "title": "9- CCNA 200-301 | Fixed Subnetting",
+          "youtubeId": "u-G5_Cgheos",
+          "youtubeUrl": "https://www.youtube.com/watch?v=u-G5_Cgheos",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1568,
+          "durationMin": 26,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-4fTENLn_js4",
+          "title": "10- CCNA 200-301 | VLSM+Private IPv4",
+          "youtubeId": "4fTENLn_js4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4fTENLn_js4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1417,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-hdQWmF1oyj8",
+          "title": "11- CCNA 200-301 | IPv4 Header + ARP Protocol",
+          "youtubeId": "hdQWmF1oyj8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hdQWmF1oyj8",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2390,
+          "durationMin": 40,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-h0zDj-ncCt4",
+          "title": "12- CCNA 200-301 | IPv6 Concepts",
+          "youtubeId": "h0zDj-ncCt4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=h0zDj-ncCt4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3562,
+          "durationMin": 59,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 12
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q01",
+            "text": "How should 198.51.100.75/25 normally reach 198.51.100.168?",
+            "options": [
+              "Through its local gateway",
+              "By resolving the remote MAC directly",
+              "Via the local DNS server as a router",
+              "By sending to a local broadcast"
+            ],
+            "videoRef": "ulKV3sxm9S0"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q02",
+            "text": "What separates the address from prefix length in CIDR notation?",
+            "options": [
+              "A slash",
+              "A colon",
+              "A period",
+              "A hyphen"
+            ],
+            "videoRef": "ulKV3sxm9S0"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q03",
+            "text": "How many /28 subnets fit in 203.0.113.0/24?",
+            "options": [
+              "4",
+              "16",
+              "8",
+              "32"
+            ],
+            "videoRef": "u-G5_Cgheos"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q04",
+            "text": "What is the usable range of 203.0.113.64/27?",
+            "options": [
+              "203.0.113.64–203.0.113.95",
+              "203.0.113.65–203.0.113.95",
+              "203.0.113.65–203.0.113.94",
+              "203.0.113.64–203.0.113.94"
+            ],
+            "videoRef": "u-G5_Cgheos"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q05",
+            "text": "Which /29 subnet contains 198.51.100.142?",
+            "options": [
+              "198.51.100.128/29",
+              "198.51.100.140/29",
+              "198.51.100.144/29",
+              "198.51.100.136/29"
+            ],
+            "videoRef": "u-G5_Cgheos"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q06",
+            "text": "Which smallest conventional subnet can hold 30 hosts?",
+            "options": [
+              "/28",
+              "/27",
+              "/26",
+              "/29"
+            ],
+            "videoRef": "4fTENLn_js4"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q07",
+            "text": "Which non-overlapping aligned block sizes accommodate LANs of 100, 50 and 10 hosts in one /24?",
+            "options": [
+              "/26, /27 and /28",
+              "Three /26 blocks",
+              "/25, /26 and /28",
+              "/25, /27 and /29"
+            ],
+            "videoRef": "4fTENLn_js4"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q08",
+            "text": "Which address is outside RFC 1918 private space?",
+            "options": [
+              "172.31.1.5",
+              "10.200.1.5",
+              "172.32.1.5",
+              "192.168.1.5"
+            ],
+            "videoRef": "4fTENLn_js4"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q09",
+            "text": "Which IPv4 field limits the life of packets in a routing loop?",
+            "options": [
+              "Destination address",
+              "Protocol number",
+              "TTL",
+              "Header length"
+            ],
+            "videoRef": "hdQWmF1oyj8"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q10",
+            "text": "A client has no cached ARP entries and sends IPv4 traffic to a remote network. Whose MAC does it resolve for forwarding?",
+            "options": [
+              "The remote service",
+              "The remote site's gateway",
+              "An unrelated DNS server",
+              "The local gateway"
+            ],
+            "videoRef": "hdQWmF1oyj8"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q11",
+            "text": "Which IPv6 notation represents the unspecified source address?",
+            "options": [
+              "::1",
+              "ff02::1",
+              "::",
+              "fe80::1"
+            ],
+            "videoRef": "h0zDj-ncCt4"
+          },
+          {
+            "id": "networking-ccna.cisco-ip-addressing.q12",
+            "text": "Which uncompressed address is valid IPv6?",
+            "options": [
+              "2001:db8:1:2:3:4:5",
+              "2001:db8:1:2:3:4:5:6:7",
+              "2001:db8:1:2:3:4:5:6",
+              "2001:db8:1:g:3:4:5:6"
+            ],
+            "videoRef": "h0zDj-ncCt4"
+          }
+        ]
+      },
+      "project": {
+        "title": "IPv4, IPv6 and subnetting lab",
+        "description": "Build an addressing worksheet and test both address families locally. Objective. Design IPv4 subnets and explain IPv6 and ARP behavior. Expected deliverables. Address table, tests and ARP observations. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. OSI, transport and binary basics. Isolated authorized lab using disposable assets and benign test traffic."
+      },
+      "optionalVideos": [
+        {
+          "id": "optional-I8zDK9GY1BM",
+          "title": "أقوى لاب عملي لفهم ال VLSM  وتوزيع ال IP على الاجهزة | هتفهمها غصب عنك",
+          "youtubeId": "I8zDK9GY1BM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=I8zDK9GY1BM",
+          "channel": "IT Dose",
+          "channelId": "UC6nUgQpKifGKLQDbaX_7uuA",
+          "language": "ar",
+          "durationSeconds": 1364,
+          "durationMin": 23,
+          "sourcePlaylistId": "PL8s4OGp06498kNuy0Sduw93gqNg-XD1_H",
+          "sourcePlaylistPosition": 8,
+          "sharedLessonId": "foundation-networking-vlsm-v1",
+          "timing": "After CCNA position 10",
+          "prerequisites": "Binary masks and basic subnetting"
+        }
+      ]
+    },
+    {
+      "id": "ios-management",
+      "order": 4,
+      "title": "Cisco router setup and management",
+      "goal": "Identify interfaces and manage lab network devices securely",
+      "prerequisiteStageIds": [
+        "cisco-ip-addressing"
+      ],
+      "estimatedHours": 8,
+      "prerequisites": "Addressing and network models",
+      "coverageNotes": "Older installation, serial and recovery demonstrations may differ by image",
+      "videos": [
+        {
+          "id": "lesson-JzafrbN2llo",
+          "title": "13-  CCNA 200-301 | Cables",
+          "youtubeId": "JzafrbN2llo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=JzafrbN2llo",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2258,
+          "durationMin": 38,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-CkMh0w9bFi4",
+          "title": "14-  CCNA 200-301 | Router Modes",
+          "youtubeId": "CkMh0w9bFi4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CkMh0w9bFi4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3783,
+          "durationMin": 63,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson--roTRZzdLjo",
+          "title": "15-  CCNA 200-301 | Router Passwords",
+          "youtubeId": "-roTRZzdLjo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-roTRZzdLjo",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1910,
+          "durationMin": 32,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-eJZuzlSrFy4",
+          "title": "16- CCNA 200-301 | Router Components",
+          "youtubeId": "eJZuzlSrFy4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=eJZuzlSrFy4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3245,
+          "durationMin": 54,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-l5uW7votVU8",
+          "title": "19- CCNA 200-301 | Telnet vs SSH",
+          "youtubeId": "l5uW7votVU8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=l5uW7votVU8",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3220,
+          "durationMin": 54,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-pLV5hmNLP3Q",
+          "title": "20- CCNA 200-301 | Banner",
+          "youtubeId": "pLV5hmNLP3Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pLV5hmNLP3Q",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 820,
+          "durationMin": 14,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 20
+        },
+        {
+          "id": "lesson-xF_ek8Eqfkc",
+          "title": "23- CCNA 200-301 | CDP (Cisco Discovery Protocol)",
+          "youtubeId": "xF_ek8Eqfkc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xF_ek8Eqfkc",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2011,
+          "durationMin": 34,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 23
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.ios-management.q01",
+            "text": "Which connection suits initial router setup when no management IP exists?",
+            "options": [
+              "IP-based SSH",
+              "Telnet via DNS",
+              "Remote SNMP",
+              "Local console"
+            ],
+            "videoRef": "JzafrbN2llo"
+          },
+          {
+            "id": "networking-ccna.ios-management.q02",
+            "text": "What must match at both ends of an optical Ethernet link?",
+            "options": [
+              "IOS hostname",
+              "Management password",
+              "Supported optics and fiber",
+              "Default-gateway label"
+            ],
+            "videoRef": "JzafrbN2llo"
+          },
+          {
+            "id": "networking-ccna.ios-management.q03",
+            "text": "Which IOS command enters privileged EXEC from user EXEC?",
+            "options": [
+              "configure terminal",
+              "enable",
+              "interface",
+              "line console 0"
+            ],
+            "videoRef": "CkMh0w9bFi4"
+          },
+          {
+            "id": "networking-ccna.ios-management.q04",
+            "text": "Which IOS command enters global configuration from privileged EXEC?",
+            "options": [
+              "show running-config",
+              "enable",
+              "configure terminal",
+              "exit"
+            ],
+            "videoRef": "CkMh0w9bFi4"
+          },
+          {
+            "id": "networking-ccna.ios-management.q05",
+            "text": "Which prompt indicates IOS interface configuration mode?",
+            "options": [
+              "Router>",
+              "Router#",
+              "Router(config)#",
+              "Router(config-if)#"
+            ],
+            "videoRef": "CkMh0w9bFi4"
+          },
+          {
+            "id": "networking-ccna.ios-management.q06",
+            "text": "Which IOS global setting protects entry into privileged EXEC using a secret?",
+            "options": [
+              "enable secret",
+              "banner motd",
+              "hostname",
+              "transport input ssh"
+            ],
+            "videoRef": "-roTRZzdLjo"
+          },
+          {
+            "id": "networking-ccna.ios-management.q07",
+            "text": "When both enable password and enable secret are configured, which normally takes precedence?",
+            "options": [
+              "enable password",
+              "enable secret",
+              "The banner text",
+              "The console description"
+            ],
+            "videoRef": "-roTRZzdLjo"
+          },
+          {
+            "id": "networking-ccna.ios-management.q08",
+            "text": "Where is the IOS running configuration held during operation?",
+            "options": [
+              "ROM only",
+              "A console cable",
+              "A remote DNS server",
+              "RAM"
+            ],
+            "videoRef": "eJZuzlSrFy4"
+          },
+          {
+            "id": "networking-ccna.ios-management.q09",
+            "text": "Which IOS command saves the current configuration for future startup?",
+            "options": [
+              "copy running-config startup-config",
+              "show startup-config",
+              "copy startup-config running-config",
+              "show running-config"
+            ],
+            "videoRef": "eJZuzlSrFy4"
+          },
+          {
+            "id": "networking-ccna.ios-management.q10",
+            "text": "Why prefer SSH for routine IOS remote management?",
+            "options": [
+              "It always skips authentication",
+              "It only needs a physical console",
+              "It advertises dynamic routes",
+              "It encrypts the session"
+            ],
+            "videoRef": "l5uW7votVU8"
+          },
+          {
+            "id": "networking-ccna.ios-management.q11",
+            "text": "What is an appropriate use of an IOS MOTD banner?",
+            "options": [
+              "Display an authorized-use notice",
+              "Set a stored password",
+              "Set an IP route",
+              "Activate a trunk"
+            ],
+            "videoRef": "pLV5hmNLP3Q"
+          },
+          {
+            "id": "networking-ccna.ios-management.q12",
+            "text": "Which IOS command summarizes discovered CDP neighbors?",
+            "options": [
+              "show ip route",
+              "show vlan brief",
+              "show ip arp",
+              "show cdp neighbors"
+            ],
+            "videoRef": "xF_ek8Eqfkc"
+          }
+        ]
+      },
+      "project": {
+        "title": "Cisco router setup and management lab",
+        "description": "Build a router baseline and test authorized SSH access in an isolated simulation. Objective. Identify interfaces and manage lab network devices securely. Expected deliverables. Baseline config summary and management validation. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. Addressing and network models. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "cisco-routing",
+      "order": 5,
+      "title": "Static, OSPF and IPv6 routing",
+      "goal": "Configure and diagnose static and OSPF paths in IPv4 and IPv6 topologies",
+      "prerequisiteStageIds": [
+        "ios-management"
+      ],
+      "estimatedHours": 8,
+      "prerequisites": "IOS CLI and IP addressing",
+      "coverageNotes": "IPv6 routing protocol details and OSPF area depth unclear",
+      "videos": [
+        {
+          "id": "lesson-SXyZaq44V54",
+          "title": "24- CCNA 200-301 | Static Routing",
+          "youtubeId": "SXyZaq44V54",
+          "youtubeUrl": "https://www.youtube.com/watch?v=SXyZaq44V54",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3287,
+          "durationMin": 55,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 25
+        },
+        {
+          "id": "lesson-6rpfwYTrQkI",
+          "title": "27- CCNA 200-301 | OSPF Protocol",
+          "youtubeId": "6rpfwYTrQkI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6rpfwYTrQkI",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3796,
+          "durationMin": 63,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 28
+        },
+        {
+          "id": "lesson--sEe7tWmRmU",
+          "title": "28- CCNA 200-301 | OSPF Lab1",
+          "youtubeId": "-sEe7tWmRmU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-sEe7tWmRmU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 4452,
+          "durationMin": 74,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 29,
+          "sharedLessonId": "foundation-networking-ospf-lab-v1"
+        },
+        {
+          "id": "lesson-nBvSIinPZBw",
+          "title": "29- CCNA 200-301 | OSPF Lab2",
+          "youtubeId": "nBvSIinPZBw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nBvSIinPZBw",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2712,
+          "durationMin": 45,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 30
+        },
+        {
+          "id": "lesson-GMzWE2ji0GU",
+          "title": "32- CCNA 200-301 | IPv6 Routing",
+          "youtubeId": "GMzWE2ji0GU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GMzWE2ji0GU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2804,
+          "durationMin": 47,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 33
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.cisco-routing.q01",
+            "text": "Which IOS global command sets a static route to 198.51.100.0/24 via 192.0.2.2?",
+            "options": [
+              "ip route 198.51.100.0 255.255.255.0 192.0.2.2",
+              "ip route 192.0.2.2 255.255.255.0 198.51.100.0",
+              "network 198.51.100.0 255.255.255.0 area 0",
+              "ipv6 route 198.51.100.0/24 192.0.2.2"
+            ],
+            "videoRef": "SXyZaq44V54"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q02",
+            "text": "Which IPv4 prefix matches a destination for which no more-specific route exists?",
+            "options": [
+              "192.0.2.0/24 on an unrelated LAN",
+              "0.0.0.0/0",
+              "127.0.0.0/8",
+              "255.255.255.255/32"
+            ],
+            "videoRef": "SXyZaq44V54"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q03",
+            "text": "Which IOS route-table code identifies a static route?",
+            "options": [
+              "C",
+              "L",
+              "S",
+              "O"
+            ],
+            "videoRef": "SXyZaq44V54"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q04",
+            "text": "Why do OSPF routers form adjacencies?",
+            "options": [
+              "To lease addresses",
+              "To synchronize relevant link-state information",
+              "To allocate access VLANs",
+              "To choose console passwords"
+            ],
+            "videoRef": "6rpfwYTrQkI"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q05",
+            "text": "Two same-type OSPF routes have total costs 10 and 30. Which cost is preferred?",
+            "options": [
+              "30",
+              "10",
+              "Both regardless of metric",
+              "Whichever arrived first"
+            ],
+            "videoRef": "6rpfwYTrQkI"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q06",
+            "text": "Which OSPF neighbor state indicates completed database exchange on a point-to-point link?",
+            "options": [
+              "INIT",
+              "FULL",
+              "DOWN",
+              "ATTEMPT"
+            ],
+            "videoRef": "-sEe7tWmRmU"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q07",
+            "text": "A neighbor remains in INIT. What does that imply?",
+            "options": [
+              "Database exchange has completed",
+              "The neighbor is administratively removed",
+              "Bidirectional hello recognition is incomplete",
+              "The peer never sent any hello"
+            ],
+            "videoRef": "-sEe7tWmRmU"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q08",
+            "text": "Which pair best verifies OSPF reachability after configuration?",
+            "options": [
+              "Host names and interface descriptions",
+              "Cable color and router model",
+              "Local console access and timezone",
+              "Expected route and successful traffic test"
+            ],
+            "videoRef": "-sEe7tWmRmU"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q09",
+            "text": "Two up OSPF interfaces on one point-to-point link use area 0 and area 1. What corrects the stated mismatch?",
+            "options": [
+              "Use the same intended area on both sides",
+              "Change both router IDs to the same value",
+              "Assign different VLANs",
+              "Remove addressing from each end"
+            ],
+            "videoRef": "nBvSIinPZBw"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q10",
+            "text": "What does O 198.51.100.0/24 indicate in normal IOS route output?",
+            "options": [
+              "OSPF external type 2 route",
+              "Intra-area OSPF route",
+              "A directly connected host route",
+              "A static default route"
+            ],
+            "videoRef": "nBvSIinPZBw"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q11",
+            "text": "Why run reachability tests from the original source LAN rather than only the router's transit interface?",
+            "options": [
+              "To remove the need for return routing",
+              "To disable routing during the test",
+              "To exercise return routing for the source LAN",
+              "To test only the console cable"
+            ],
+            "videoRef": "nBvSIinPZBw"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q12",
+            "text": "Which prefix represents the IPv6 default route?",
+            "options": [
+              "::1/128",
+              "::/0",
+              "fe80::/10",
+              "2001:db8::/32"
+            ],
+            "videoRef": "GMzWE2ji0GU"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q13",
+            "text": "Which IOS EXEC command displays the IPv6 route table?",
+            "options": [
+              "show ip route",
+              "show ipv6 route",
+              "show cdp neighbors",
+              "show vlan brief"
+            ],
+            "videoRef": "GMzWE2ji0GU"
+          },
+          {
+            "id": "networking-ccna.cisco-routing.q14",
+            "text": "Which global IOS command enables IPv6 packet forwarding?",
+            "options": [
+              "ip routing ipv4",
+              "show ipv6 route",
+              "ipv6 unicast-routing",
+              "ipv6 address autoconfig"
+            ],
+            "videoRef": "GMzWE2ji0GU"
+          }
+        ]
+      },
+      "project": {
+        "title": "Static, OSPF and IPv6 routing lab",
+        "description": "Validate route selection and repair a disconnected OSPF neighbor. Objective. Configure and diagnose static and OSPF paths in IPv4 and IPv6 topologies. Expected deliverables. Route table, topology and fault record. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. IOS CLI and IP addressing. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "cisco-network-services",
+      "order": 6,
+      "title": "DHCP, ACLs and NAT",
+      "goal": "Configure basic address assignment, filtering and translation",
+      "prerequisiteStageIds": [
+        "cisco-routing"
+      ],
+      "estimatedHours": 6,
+      "prerequisites": "IOS management and IP routing",
+      "coverageNotes": "DHCPv6 modes and NAT platform differences require review",
+      "videos": [
+        {
+          "id": "lesson-IrGaE4IfVQA",
+          "title": "33- CCNA 200-301 | DHCPv4 and DHCPv6",
+          "youtubeId": "IrGaE4IfVQA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=IrGaE4IfVQA",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3369,
+          "durationMin": 56,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 34
+        },
+        {
+          "id": "lesson-28nlFc7_0mY",
+          "title": "34-  CCNA 200-301 | Access Control List (ACL)",
+          "youtubeId": "28nlFc7_0mY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=28nlFc7_0mY",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 4670,
+          "durationMin": 78,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 35
+        },
+        {
+          "id": "lesson-rIAYZDIL6UA",
+          "title": "36-  CCNA 200-301 | Network Address Translation (NAT)",
+          "youtubeId": "rIAYZDIL6UA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rIAYZDIL6UA",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 4051,
+          "durationMin": 68,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 37
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.cisco-network-services.q01",
+            "text": "Which DHCPv4 message proposes a lease to a client?",
+            "options": [
+              "DHCPDISCOVER",
+              "DHCPREQUEST",
+              "DHCPRELEASE",
+              "DHCPOFFER"
+            ],
+            "videoRef": "IrGaE4IfVQA"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q02",
+            "text": "Why use DHCP relay across a routed boundary?",
+            "options": [
+              "DNS does not support replies across routers",
+              "Leases must be created on the client",
+              "Local discovery broadcasts normally do not cross the router",
+              "STP blocks DHCP on every path"
+            ],
+            "videoRef": "IrGaE4IfVQA"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q03",
+            "text": "What may a stateful DHCPv6 server allocate?",
+            "options": [
+              "A client MAC address",
+              "An IPv6 address lease",
+              "An IPv4 broadcast address",
+              "A root bridge ID"
+            ],
+            "videoRef": "IrGaE4IfVQA"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q04",
+            "text": "What normally identifies an IPv6 default router even with DHCPv6 present?",
+            "options": [
+              "DHCPv4 router option",
+              "ARP replies",
+              "DNS AAAA records",
+              "Router Advertisements"
+            ],
+            "videoRef": "IrGaE4IfVQA"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q05",
+            "text": "Which match can an extended IPv4 ACL express that a standard IPv4 ACL cannot?",
+            "options": [
+              "Source IPv4 address",
+              "Destination TCP port",
+              "First entry sequence",
+              "Inbound direction"
+            ],
+            "videoRef": "28nlFc7_0mY"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q06",
+            "text": "How does an IOS interface ACL decide among several matching entries?",
+            "options": [
+              "Use the first matching entry",
+              "Use the last matching entry",
+              "Choose the longest prefix regardless of order",
+              "Choose the most recently edited rule"
+            ],
+            "videoRef": "28nlFc7_0mY"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q07",
+            "text": "What happens to traffic unmatched by a nonempty IPv4 interface ACL?",
+            "options": [
+              "Implicit deny",
+              "Implicit permit",
+              "Permit with forced NAT",
+              "Automatic redirection"
+            ],
+            "videoRef": "28nlFc7_0mY"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q08",
+            "text": "When does an inbound interface ACL act?",
+            "options": [
+              "As a packet exits that interface",
+              "Only at console login",
+              "As a packet arrives on that interface",
+              "During native VLAN selection"
+            ],
+            "videoRef": "28nlFc7_0mY"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q09",
+            "text": "What allows multiple internal sessions to share an outside IPv4 address under PAT?",
+            "options": [
+              "Identical ports for all sessions",
+              "Transport port mappings",
+              "An expanded Ethernet header",
+              "One public MAC per session"
+            ],
+            "videoRef": "rIAYZDIL6UA"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q10",
+            "text": "Which NAT approach gives the inside host a stable one-to-one mapping?",
+            "options": [
+              "Dynamic pool assignment",
+              "Port-based overload only",
+              "DHCP relay",
+              "Static NAT"
+            ],
+            "videoRef": "rIAYZDIL6UA"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q11",
+            "text": "Which IOS command shows existing IPv4 NAT mappings?",
+            "options": [
+              "show ip nat translations",
+              "show ip interface brief",
+              "show access-lists",
+              "show mac address-table"
+            ],
+            "videoRef": "rIAYZDIL6UA"
+          },
+          {
+            "id": "networking-ccna.cisco-network-services.q12",
+            "text": "Which configuration class determines a classic IOS NAT interface's side?",
+            "options": [
+              "Console timeout",
+              "Inside or outside NAT designation",
+              "STP priority",
+              "DHCP client identifier"
+            ],
+            "videoRef": "rIAYZDIL6UA"
+          }
+        ]
+      },
+      "project": {
+        "title": "DHCP, ACLs and NAT lab",
+        "description": "Check leases, translation and allowed traffic using a private simulated topology. Objective. Configure basic address assignment, filtering and translation. Expected deliverables. Lease and translation evidence plus policy test matrix. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. IOS management and IP routing. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "cisco-vlan-switching",
+      "order": 7,
+      "title": "Switching, MAC learning and VLANs",
+      "goal": "Create VLANs, interpret MAC learning and route across segments",
+      "prerequisiteStageIds": [
+        "cisco-network-services"
+      ],
+      "estimatedHours": 6.75,
+      "prerequisites": "IOS command basics and IP routing",
+      "coverageNotes": "The combined VLAN hopping title needs review before any teaching placement",
+      "videos": [
+        {
+          "id": "lesson-g4ZZ2mE9wGM",
+          "title": "37- CCNA 200-301 | Hierarchical Network Design and Spine Leaf Architecture",
+          "youtubeId": "g4ZZ2mE9wGM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=g4ZZ2mE9wGM",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 3384,
+          "durationMin": 56,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 39
+        },
+        {
+          "id": "lesson-lcgp3Es1Xws",
+          "title": "38- CCNA 200-301 | Switching Essentials and Basic Configurations",
+          "youtubeId": "lcgp3Es1Xws",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lcgp3Es1Xws",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2275,
+          "durationMin": 38,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 40
+        },
+        {
+          "id": "lesson-_Zutve3FSeA",
+          "title": "40- CCNA 200-301 | Building MAC Address Table",
+          "youtubeId": "_Zutve3FSeA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_Zutve3FSeA",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 711,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 42
+        },
+        {
+          "id": "lesson-NyqrY5RE-2w",
+          "title": "42- CCNA 200-301 | VLAN Configuration",
+          "youtubeId": "NyqrY5RE-2w",
+          "youtubeUrl": "https://www.youtube.com/watch?v=NyqrY5RE-2w",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3151,
+          "durationMin": 53,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 44
+        },
+        {
+          "id": "lesson-mZZ007GFVgU",
+          "title": "43- CCNA 200-301 | VLAN Trunking Protocols",
+          "youtubeId": "mZZ007GFVgU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mZZ007GFVgU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2262,
+          "durationMin": 38,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 45
+        },
+        {
+          "id": "lesson-rv8b06ASfoU",
+          "title": "56- CCNA 200-301 | Inter VLAN Routing",
+          "youtubeId": "rv8b06ASfoU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rv8b06ASfoU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1983,
+          "durationMin": 33,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 58
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q01",
+            "text": "Which hierarchical campus layer usually attaches user endpoints?",
+            "options": [
+              "Core",
+              "WAN transit",
+              "Provider backbone",
+              "Access"
+            ],
+            "videoRef": "g4ZZ2mE9wGM"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q02",
+            "text": "Which pattern describes a basic leaf-spine fabric?",
+            "options": [
+              "Each leaf connects to a single next leaf",
+              "Every leaf connects to every spine",
+              "Every endpoint connects to every spine",
+              "Each spine connects to one endpoint"
+            ],
+            "videoRef": "g4ZZ2mE9wGM"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q03",
+            "text": "Which IOS command summarizes VLANs and assigned access ports?",
+            "options": [
+              "show vlan brief",
+              "show ip route",
+              "show etherchannel summary",
+              "show access-lists"
+            ],
+            "videoRef": "lcgp3Es1Xws"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q04",
+            "text": "Why make an end-user port explicitly an access port?",
+            "options": [
+              "Establish its intended single data VLAN role",
+              "Enable multiple tagged VLANs by default",
+              "Make it route IP packets",
+              "Form an EtherChannel automatically"
+            ],
+            "videoRef": "lcgp3Es1Xws"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q05",
+            "text": "What makes a switch update a dynamic entry for a MAC that has moved?",
+            "options": [
+              "A frame arrives from that source on its new port",
+              "A router resolves a default route",
+              "An unrelated host renews DHCP",
+              "A DNS cache entry expires"
+            ],
+            "videoRef": "_Zutve3FSeA"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q06",
+            "text": "What normally happens to an unknown unicast in an Ethernet VLAN?",
+            "options": [
+              "It routes to all other VLANs",
+              "It floods to other eligible ports in that VLAN",
+              "It returns to its ingress port only",
+              "It is always blocked at entry"
+            ],
+            "videoRef": "_Zutve3FSeA"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q07",
+            "text": "Which interface command assigns access VLAN 30 on IOS?",
+            "options": [
+              "switchport access vlan 30",
+              "switchport trunk allowed vlan 30",
+              "encapsulation dot1Q 30",
+              "vlan 30 only"
+            ],
+            "videoRef": "NyqrY5RE-2w"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q08",
+            "text": "An access port references VLAN 40, which is absent from the switch. What prerequisite is missing?",
+            "options": [
+              "A different frame checksum",
+              "A public DNS address",
+              "An SNMP trap collector",
+              "An active VLAN 40 on that switch"
+            ],
+            "videoRef": "NyqrY5RE-2w"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q09",
+            "text": "Which field identifies a VLAN in a tagged 802.1Q frame?",
+            "options": [
+              "IP TTL",
+              "TCP source port",
+              "VLAN ID in the tag",
+              "MAC vendor prefix"
+            ],
+            "videoRef": "mZZ007GFVgU"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q10",
+            "text": "How does an IOS trunk typically send native VLAN traffic when native tagging is disabled?",
+            "options": [
+              "Twice-tagged",
+              "Untagged",
+              "Tagged with every allowed VLAN",
+              "Tagged as VLAN 4095"
+            ],
+            "videoRef": "mZZ007GFVgU"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q11",
+            "text": "What does a routed subinterface provide for a VLAN in router-on-a-stick?",
+            "options": [
+              "A Layer 3 gateway",
+              "A new physical cable to each client",
+              "A replacement for tagging",
+              "An access-port MAC table"
+            ],
+            "videoRef": "rv8b06ASfoU"
+          },
+          {
+            "id": "networking-ccna.cisco-vlan-switching.q12",
+            "text": "An IOS multilayer switch has two operational SVIs. Which global capability allows IPv4 forwarding between them?",
+            "options": [
+              "PortFast on SVIs",
+              "VLAN pruning",
+              "IP routing",
+              "DHCP relay on every port"
+            ],
+            "videoRef": "rv8b06ASfoU"
+          }
+        ]
+      },
+      "project": {
+        "title": "Switching, MAC learning and VLANs lab",
+        "description": "Build a trunked two-VLAN network with routed gateways. Objective. Create VLANs, interpret MAC learning and route across segments. Expected deliverables. MAC and VLAN tables and connectivity results. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. IOS command basics and IP routing. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "cisco-switch-resilience",
+      "order": 8,
+      "title": "STP, EtherChannel and gateway redundancy",
+      "goal": "Explain spanning tree roles, link aggregation and gateway failover",
+      "prerequisiteStageIds": [
+        "cisco-vlan-switching"
+      ],
+      "estimatedHours": 7.75,
+      "prerequisites": "VLAN switching and trunks",
+      "coverageNotes": "Platform support for HSRP, UDLD and some guards varies",
+      "videos": [
+        {
+          "id": "lesson-4r-QCoz8Mas",
+          "title": "45- CCNA 200-301 | STP Protocol",
+          "youtubeId": "4r-QCoz8Mas",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4r-QCoz8Mas",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2835,
+          "durationMin": 47,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 47
+        },
+        {
+          "id": "lesson-U4AAE8L0CFo",
+          "title": "46- CCNA 200-301 | Per VLAN STP (PVST+)",
+          "youtubeId": "U4AAE8L0CFo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=U4AAE8L0CFo",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1217,
+          "durationMin": 20,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 48
+        },
+        {
+          "id": "lesson-1cxIFgJCNAc",
+          "title": "47- CCNA 200-301 | STP Enhancement (PortFast)",
+          "youtubeId": "1cxIFgJCNAc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1cxIFgJCNAc",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1351,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 49
+        },
+        {
+          "id": "lesson-5A3fbE4MegE",
+          "title": "48- CCNA 200-301 | Rapid STP Protocol (RSTP)",
+          "youtubeId": "5A3fbE4MegE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5A3fbE4MegE",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1119,
+          "durationMin": 19,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 50
+        },
+        {
+          "id": "lesson-C_OamLxFc1Y",
+          "title": "49- CCNA 200-301 | STP Convergence Optimization",
+          "youtubeId": "C_OamLxFc1Y",
+          "youtubeUrl": "https://www.youtube.com/watch?v=C_OamLxFc1Y",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2061,
+          "durationMin": 34,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 51
+        },
+        {
+          "id": "lesson-Sf1ZA3liAb0",
+          "title": "50- CCNA 200-301 | STP Filters",
+          "youtubeId": "Sf1ZA3liAb0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Sf1ZA3liAb0",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1430,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 52
+        },
+        {
+          "id": "lesson-VhMztSpE404",
+          "title": "51- CCNA 200-301 | STP Loop Prevention (Loop Guard and UDLD)",
+          "youtubeId": "VhMztSpE404",
+          "youtubeUrl": "https://www.youtube.com/watch?v=VhMztSpE404",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1294,
+          "durationMin": 22,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 53
+        },
+        {
+          "id": "lesson-Q6ztxz_UP8Q",
+          "title": "57- CCNA 200-301 | L2 Etherchannel",
+          "youtubeId": "Q6ztxz_UP8Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Q6ztxz_UP8Q",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1839,
+          "durationMin": 31,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 59
+        },
+        {
+          "id": "lesson-DhZUhqAG18E",
+          "title": "61- CCNA 200-301 | Hot Standby Router Protocol (HSRP)",
+          "youtubeId": "DhZUhqAG18E",
+          "youtubeUrl": "https://www.youtube.com/watch?v=DhZUhqAG18E",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3276,
+          "durationMin": 55,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 63
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q01",
+            "text": "Which bridge becomes STP root in a normal election?",
+            "options": [
+              "Highest bridge ID",
+              "Most access ports",
+              "Lowest bridge ID",
+              "Most recent MAC entry"
+            ],
+            "videoRef": "4r-QCoz8Mas"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q02",
+            "text": "Why can a healthy redundant link be blocked by STP?",
+            "options": [
+              "Make physical redundancy unusable forever",
+              "Disable all IP traffic",
+              "Prevent a forwarding loop",
+              "Increase host lease time"
+            ],
+            "videoRef": "4r-QCoz8Mas"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q03",
+            "text": "What distinguishes PVST+ from a single shared spanning-tree calculation?",
+            "options": [
+              "It creates one route per host",
+              "It gives every port a different subnet",
+              "It computes an instance per VLAN",
+              "It disables root election"
+            ],
+            "videoRef": "U4AAE8L0CFo"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q04",
+            "text": "Where is PortFast appropriate in a basic IOS access network?",
+            "options": [
+              "An edge port facing one endpoint",
+              "A standard redundant switch uplink",
+              "A link facing an unknown loop",
+              "Every trunk only because it is tagged"
+            ],
+            "videoRef": "1cxIFgJCNAc"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q05",
+            "text": "Which role gives an RSTP non-root switch its preferred path toward the root?",
+            "options": [
+              "Designated port",
+              "Root port",
+              "Backup port",
+              "Disabled port"
+            ],
+            "videoRef": "5A3fbE4MegE"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q06",
+            "text": "What can accelerate RSTP forwarding on a point-to-point link?",
+            "options": [
+              "Proposal and agreement",
+              "ARP lifetime",
+              "DHCP renewal",
+              "Network address translation"
+            ],
+            "videoRef": "5A3fbE4MegE"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q07",
+            "text": "Which measurement compares convergence after the same controlled link failure?",
+            "options": [
+              "Client boot time",
+              "Length of VLAN names",
+              "Time until the original traffic test recovers",
+              "Number of configured passwords"
+            ],
+            "videoRef": "C_OamLxFc1Y"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q08",
+            "text": "What does IOS BPDU Guard normally do when a protected edge port receives a BPDU?",
+            "options": [
+              "Makes the port root",
+              "Changes the native VLAN",
+              "Converts it to routed mode",
+              "Err-disables the port"
+            ],
+            "videoRef": "Sf1ZA3liAb0"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q09",
+            "text": "Which feature blocks a designated port on receipt of a superior BPDU to protect root placement?",
+            "options": [
+              "PortFast",
+              "EtherChannel",
+              "Root Guard",
+              "UDLD"
+            ],
+            "videoRef": "Sf1ZA3liAb0"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q10",
+            "text": "Which protocol detects links that communicate in only one direction?",
+            "options": [
+              "HSRP",
+              "DHCP",
+              "ARP",
+              "UDLD"
+            ],
+            "videoRef": "VhMztSpE404"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q11",
+            "text": "Why apply Loop Guard on an appropriate redundant STP path?",
+            "options": [
+              "Force all ports to forward during boot",
+              "Back up the IPv4 route table",
+              "Prevent unsafe forwarding if expected BPDUs stop arriving",
+              "Block IP routing on every trunk"
+            ],
+            "videoRef": "VhMztSpE404"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q12",
+            "text": "Why must Layer 2 EtherChannel members use compatible VLAN settings?",
+            "options": [
+              "They are routed gateways for different subnets",
+              "Every frame crosses all the members",
+              "They act as one logical link",
+              "They belong to unrelated STP instances"
+            ],
+            "videoRef": "Q6ztxz_UP8Q"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q13",
+            "text": "Which IOS command summarizes EtherChannel member participation?",
+            "options": [
+              "show spanning-tree root",
+              "show etherchannel summary",
+              "show ip dhcp binding",
+              "show access-lists"
+            ],
+            "videoRef": "Q6ztxz_UP8Q"
+          },
+          {
+            "id": "networking-ccna.cisco-switch-resilience.q14",
+            "text": "Which HSRP address should clients configure as their default gateway?",
+            "options": [
+              "The virtual IP",
+              "The standby router's physical address only",
+              "The STP root's address",
+              "The active router's console address"
+            ],
+            "videoRef": "DhZUhqAG18E"
+          }
+        ]
+      },
+      "project": {
+        "title": "STP, EtherChannel and gateway redundancy lab",
+        "description": "Record the effects of a normal link failure in a redundant simulated LAN. Objective. Explain spanning tree roles, link aggregation and gateway failover. Expected deliverables. Bridge and bundle state with before/after path evidence. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. VLAN switching and trunks. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "cisco-lan-protection",
+      "order": 9,
+      "title": "LAN protections and wireless",
+      "goal": "Summarize LAN protection and network access control and set up a basic WLAN",
+      "prerequisiteStageIds": [
+        "cisco-switch-resilience"
+      ],
+      "estimatedHours": 7,
+      "prerequisites": "VLANs, DHCP and switching",
+      "coverageNotes": "Deferred mixed attack/protection demonstrations need content review; full 802.1X requires supported tooling",
+      "videos": [
+        {
+          "id": "lesson-bZL6knnHzxg",
+          "title": "64- CCNA 200-301 | AAA Server (Authentication, Authorization, Accounting)",
+          "youtubeId": "bZL6knnHzxg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bZL6knnHzxg",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3386,
+          "durationMin": 56,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 66
+        },
+        {
+          "id": "lesson-bu2_TUKi90M",
+          "title": "65- CCNA 200-301 | Dot1x Protocol",
+          "youtubeId": "bu2_TUKi90M",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bu2_TUKi90M",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1173,
+          "durationMin": 20,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 67
+        },
+        {
+          "id": "lesson-yCcZkirpHWo",
+          "title": "66- CCNA 200-301 | Wi-Fi Technology",
+          "youtubeId": "yCcZkirpHWo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=yCcZkirpHWo",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3154,
+          "durationMin": 53,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 68
+        },
+        {
+          "id": "lesson-S80UjgqQ6x4",
+          "title": "67- CCNA 200-301 | Wi-Fi Lab",
+          "youtubeId": "S80UjgqQ6x4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=S80UjgqQ6x4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 1889,
+          "durationMin": 31,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 69
+        },
+        {
+          "id": "lesson-UMQBs4Bxdjw",
+          "title": "70- CCNA 200-301 | Info Security and Cyber Security  Fundamentals",
+          "youtubeId": "UMQBs4Bxdjw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UMQBs4Bxdjw",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 5136,
+          "durationMin": 86,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 73
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.cisco-lan-protection.q01",
+            "text": "What does the first A in AAA establish?",
+            "options": [
+              "Permitted actions",
+              "Identity",
+              "Activity audit history",
+              "Traffic encryption"
+            ],
+            "videoRef": "bZL6knnHzxg"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q02",
+            "text": "Which AAA function decides what an authenticated user may do?",
+            "options": [
+              "Authentication",
+              "Accounting",
+              "Authorization",
+              "Address resolution"
+            ],
+            "videoRef": "bZL6knnHzxg"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q03",
+            "text": "Which AAA function records management activity for later review?",
+            "options": [
+              "Authorization",
+              "Accounting",
+              "Authentication",
+              "Association"
+            ],
+            "videoRef": "bZL6knnHzxg"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q04",
+            "text": "Which 802.1X role does a controlled access switch normally perform?",
+            "options": [
+              "Supplicant",
+              "Authenticator",
+              "Application server",
+              "DNS resolver"
+            ],
+            "videoRef": "bu2_TUKi90M"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q05",
+            "text": "How is a laptop requesting 802.1X network access described?",
+            "options": [
+              "Authenticator",
+              "Authentication server",
+              "Supplicant",
+              "Access switch"
+            ],
+            "videoRef": "bu2_TUKi90M"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q06",
+            "text": "Which function does a wireless access point usually provide?",
+            "options": [
+              "Replace every gateway route",
+              "Provide optical WAN transmission",
+              "Set the endpoint's operating system",
+              "Connect associated clients to a network"
+            ],
+            "videoRef": "yCcZkirpHWo"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q07",
+            "text": "What does an SSID name identify?",
+            "options": [
+              "A WLAN",
+              "A unique subnet mask",
+              "A frame checksum",
+              "A personal password"
+            ],
+            "videoRef": "yCcZkirpHWo"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q08",
+            "text": "A Wi-Fi client associates but cannot obtain a lease. What gap should the operator investigate?",
+            "options": [
+              "Physical console access",
+              "The access point's name only",
+              "Address assignment on that WLAN",
+              "STP root choice on an unrelated VLAN"
+            ],
+            "videoRef": "S80UjgqQ6x4"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q09",
+            "text": "Which evidence verifies a test client can use the WLAN after joining?",
+            "options": [
+              "Seeing the SSID alone",
+              "Knowing the access point's name",
+              "The radio being listed in inventory",
+              "An approved data exchange over Wi-Fi"
+            ],
+            "videoRef": "S80UjgqQ6x4"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q10",
+            "text": "Which test compares availability immediately before and after approved maintenance?",
+            "options": [
+              "Change the test target for each attempt",
+              "Access the same intended service in both tests",
+              "Compare only password characters",
+              "Test one unrelated cable afterward"
+            ],
+            "videoRef": "UMQBs4Bxdjw"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q11",
+            "text": "What reduces exposure of network administration services?",
+            "options": [
+              "Permit every guest to initiate administration",
+              "Publish shared credentials on signage",
+              "Grant unrestricted access to all clients",
+              "Restrict management reachability to approved operators and networks"
+            ],
+            "videoRef": "UMQBs4Bxdjw"
+          },
+          {
+            "id": "networking-ccna.cisco-lan-protection.q12",
+            "text": "Guest traffic can use a public service but cannot reach administration systems. What principle is demonstrated?",
+            "options": [
+              "Time synchronization",
+              "Address aggregation",
+              "Broadcast optimization",
+              "Segmentation with access policy"
+            ],
+            "videoRef": "UMQBs4Bxdjw"
+          }
+        ]
+      },
+      "project": {
+        "title": "LAN protections and wireless lab",
+        "description": "Build a WLAN and document access policy and expected denied flows. Objective. Summarize LAN protection and network access control and set up a basic WLAN. Expected deliverables. Association and authorized connectivity results plus policy sketch. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. VLANs, DHCP and switching. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "wan-operations",
+      "order": 10,
+      "title": "WAN, VPN concepts and device monitoring",
+      "goal": "Compare WAN design, VPN concepts and monitoring signals",
+      "prerequisiteStageIds": [
+        "cisco-lan-protection"
+      ],
+      "estimatedHours": 7.25,
+      "prerequisites": "Routing, switching and security basics",
+      "coverageNotes": "Automation and API workflows not established",
+      "videos": [
+        {
+          "id": "lesson-ZRF42f1jDXY",
+          "title": "68- CCNA 200-301 | WAN Technology (Part 1)",
+          "youtubeId": "ZRF42f1jDXY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ZRF42f1jDXY",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 4056,
+          "durationMin": 68,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 71
+        },
+        {
+          "id": "lesson-r_wuRNR8so0",
+          "title": "69- CCNA 200-301 | WAN Technology (Part 2 )",
+          "youtubeId": "r_wuRNR8so0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=r_wuRNR8so0",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 3213,
+          "durationMin": 54,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 72
+        },
+        {
+          "id": "lesson-PHGlwJcroG4",
+          "title": "71- CCNA 200-301 | VPN Concepts",
+          "youtubeId": "PHGlwJcroG4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=PHGlwJcroG4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": null,
+          "durationSeconds": 2593,
+          "durationMin": 43,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 74
+        },
+        {
+          "id": "lesson-WHV2ZJLVotA",
+          "title": "76- CCNA 200-301 | Syslog Server",
+          "youtubeId": "WHV2ZJLVotA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=WHV2ZJLVotA",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1631,
+          "durationMin": 27,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 79
+        },
+        {
+          "id": "lesson-s_4uaU8LOfs",
+          "title": "77-  CCNA 200-301 | SNMP Server",
+          "youtubeId": "s_4uaU8LOfs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=s_4uaU8LOfs",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2151,
+          "durationMin": 36,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 80
+        },
+        {
+          "id": "lesson-neg0v8Og9vw",
+          "title": "78- CCNA 200-301 | NTP Server",
+          "youtubeId": "neg0v8Og9vw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=neg0v8Og9vw",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1744,
+          "durationMin": 29,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 81
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.wan-operations.q01",
+            "text": "What is a WAN used for across separated company sites?",
+            "options": [
+              "Replacing end-user interfaces",
+              "Interconnecting their networks",
+              "Creating a single access port",
+              "Eliminating network routes"
+            ],
+            "videoRef": "ZRF42f1jDXY"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q02",
+            "text": "Which measure compares responsiveness on two WAN paths?",
+            "options": [
+              "Number of interface descriptions",
+              "IP address length",
+              "Cable color",
+              "Latency under comparable conditions"
+            ],
+            "videoRef": "ZRF42f1jDXY"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q03",
+            "text": "What mitigates dependence on one provider circuit?",
+            "options": [
+              "A second address on the same circuit",
+              "A new name for the same circuit",
+              "Two VLANs on the same physical circuit",
+              "A genuinely independent alternate circuit"
+            ],
+            "videoRef": "r_wuRNR8so0"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q04",
+            "text": "What matters most when estimating bandwidth for a busy WAN site?",
+            "options": [
+              "Length of host names",
+              "Peak expected concurrent traffic",
+              "Number of unused access ports",
+              "DNS suffix order"
+            ],
+            "videoRef": "r_wuRNR8so0"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q05",
+            "text": "Which VPN links two office networks via gateways?",
+            "options": [
+              "Site-to-site",
+              "Single-user remote access",
+              "Console-only management",
+              "Local Ethernet access"
+            ],
+            "videoRef": "PHGlwJcroG4"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q06",
+            "text": "What can an encrypted VPN provide over shared transport?",
+            "options": [
+              "Unlimited bandwidth",
+              "Removal of the need to route",
+              "Confidentiality of traffic inside the tunnel",
+              "Guaranteed physical diversity"
+            ],
+            "videoRef": "PHGlwJcroG4"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q07",
+            "text": "Which protocol collects device event messages centrally?",
+            "options": [
+              "ARP",
+              "Syslog",
+              "DHCP",
+              "STP"
+            ],
+            "videoRef": "WHV2ZJLVotA"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q08",
+            "text": "What evidence best shows when an interface changed state?",
+            "options": [
+              "DNS zone serial only",
+              "Timestamped interface log entries",
+              "A banner message",
+              "A list of loopback addresses"
+            ],
+            "videoRef": "WHV2ZJLVotA"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q09",
+            "text": "Which SNMP component polls a router's managed counters?",
+            "options": [
+              "Manager",
+              "DHCP client",
+              "Spanning-tree root",
+              "DNS stub resolver"
+            ],
+            "videoRef": "s_4uaU8LOfs"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q10",
+            "text": "What distinguishes an SNMP trap from a routine poll?",
+            "options": [
+              "The agent initiates the notification",
+              "The manager must request it first",
+              "It updates DNS",
+              "It provides DHCP options"
+            ],
+            "videoRef": "s_4uaU8LOfs"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q11",
+            "text": "Why use NTP on network equipment?",
+            "options": [
+              "Correlate timestamps across devices",
+              "Make interfaces share a speed",
+              "Set a native VLAN",
+              "Remap network addresses"
+            ],
+            "videoRef": "neg0v8Og9vw"
+          },
+          {
+            "id": "networking-ccna.wan-operations.q12",
+            "text": "Two routers log one outage four minutes apart. What setting is most relevant to investigate?",
+            "options": [
+              "Spanning-tree root ID",
+              "Reachability and status of their time synchronization",
+              "Linux default file permissions",
+              "IPv4 access-list masks"
+            ],
+            "videoRef": "neg0v8Og9vw"
+          }
+        ]
+      },
+      "project": {
+        "title": "WAN, VPN concepts and device monitoring lab",
+        "description": "Record events and timestamps on an isolated device monitoring network. Objective. Compare WAN design, VPN concepts and monitoring signals. Expected deliverables. Monitoring inventory and timestamped event worksheet. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. Routing, switching and security basics. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "cisco-integrated-lab",
+      "order": 11,
+      "title": "Integrated Cisco practice lab",
+      "goal": "Validate a Cisco lab end to end and document repairs",
+      "prerequisiteStageIds": [
+        "wan-operations"
+      ],
+      "estimatedHours": 4.25,
+      "prerequisites": "All preceding CCNA topics or equivalent experience",
+      "coverageNotes": "Capstone title does not establish tested feature set; reconcile with actual demonstration",
+      "videos": [
+        {
+          "id": "lesson-4wDqPkOeSp8",
+          "title": "Practice Lab CCNA level",
+          "youtubeId": "4wDqPkOeSp8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4wDqPkOeSp8",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 7612,
+          "durationMin": 127,
+          "sourcePlaylistId": "PLped9VG7STA-SnQv4X9lauBZGH4rW8ICF",
+          "sourcePlaylistPosition": 83
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q01",
+            "text": "Two hosts are locally reachable but neither reaches the gateway. Which check isolates the first routed hop?",
+            "options": [
+              "Ping an unrelated external DNS name",
+              "Ping the configured gateway IP",
+              "Retest a local host only",
+              "Change the remote server's clock"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          },
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q02",
+            "text": "After replacing a lab cable, how do you demonstrate recovery?",
+            "options": [
+              "Rely on the replacement label",
+              "Change addressing before testing",
+              "Repeat the originally failing test",
+              "Test only an unrelated link"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          },
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q03",
+            "text": "Which address is off-link for 192.0.2.20/24?",
+            "options": [
+              "192.0.2.100",
+              "192.0.2.200",
+              "192.0.3.20",
+              "192.0.2.1"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          },
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q04",
+            "text": "Both gateways respond locally, but neither router has a route to the other LAN. Which subsystem needs repair?",
+            "options": [
+              "Link lights alone",
+              "Inter-subnet routing",
+              "DNS suffix matching",
+              "Endpoint radio association"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          },
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q05",
+            "text": "A correct server IP works but selecting the name produces a lookup error. What should the incident record include next?",
+            "options": [
+              "Only a cable serial number",
+              "Resolver settings and lookup output",
+              "The switch console timeout",
+              "The router bridge priority"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          },
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q06",
+            "text": "Which change approach best preserves cause-and-effect evidence?",
+            "options": [
+              "Change all interfaces together",
+              "Restart all nodes before the baseline",
+              "Apply one change and retest",
+              "Ignore which setting was changed"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          },
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q07",
+            "text": "Only one of several same-VLAN clients fails. What should be compared first?",
+            "options": [
+              "The WAN link shared by all clients",
+              "That client's IP settings against the intended plan",
+              "Every switch's chassis model",
+              "Other clients' cable color"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          },
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q08",
+            "text": "What evidence proves both ordinary switching and inter-VLAN routing in a small lab?",
+            "options": [
+              "A topology screenshot alone",
+              "A list of device brands",
+              "Results for an on-VLAN and an off-VLAN destination",
+              "A ping to self alone"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          },
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q09",
+            "text": "What best makes captured interface output attributable to a specific device?",
+            "options": [
+              "Device ID, interface and time",
+              "An unlabeled screenshot",
+              "Only a common interface name",
+              "A topology name alone"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          },
+          {
+            "id": "networking-ccna.cisco-integrated-lab.q10",
+            "text": "What result validates a policy intended to allow one flow and deny another?",
+            "options": [
+              "Both flows fail",
+              "Both flows pass",
+              "The approved flow works and the denied flow fails",
+              "Only the denied flow works"
+            ],
+            "videoRef": "4wDqPkOeSp8"
+          }
+        ]
+      },
+      "project": {
+        "title": "Integrated Cisco practice lab lab",
+        "description": "Rebuild a small multi-VLAN routed lab and resolve benign configuration faults. Objective. Validate a Cisco lab end to end and document repairs. Expected deliverables. Topology, configs and acceptance checklist. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. All preceding CCNA topics or equivalent experience. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    }
+  ]
+}

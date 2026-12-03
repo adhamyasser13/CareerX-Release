@@ -1,0 +1,17 @@
+{
+  "title": "Dashboard",
+  "summary": "Progress across every track in this browser. {{started}} of {{total}} started.",
+  "unavailable": "Dashboard unavailable",
+  "loadError": "Could not load dashboard data.",
+  "loading": "Loading dashboard…",
+  "openRoadmaps": "Open roadmaps",
+  "openRoadmap": "Open roadmap",
+  "continue": "Continue learning",
+  "legacy": "{{title}} (legacy)",
+  "stageRatio_one": "{{completed}}/{{total}} stage",
+  "stageRatio_other": "{{completed}}/{{total}} stages",
+  "current": "Current: {{title}}",
+  "notStarted": "Not started yet",
+  "quizPassed": "{{title}}: {{score}} · passed",
+  "quizScore": "{{title}}: {{score}}"
+}

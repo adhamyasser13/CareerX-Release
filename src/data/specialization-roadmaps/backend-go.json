@@ -1,0 +1,1322 @@
+{
+  "id": "backend-go",
+  "title": "Go Backend",
+  "level": "beginner",
+  "description": "Go language and command-line application foundations.",
+  "prerequisites": "Beginner-friendly. Access to a terminal and permission to install Go or use an existing setup; no prior Go coursework required.",
+  "coverageNotes": "Interfaces, goroutines/channels and concurrency, HTTP and REST APIs, databases, automated testing and deployment are not evidenced by the playlist titles.",
+  "stages": [
+    {
+      "id": "go-cli-basics",
+      "order": 1,
+      "title": "Toolchain, values and console I/O",
+      "goal": "Set up and debug Go, use primitive values, operators and fmt, and read console input.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 4.77,
+      "videos": [
+        {
+          "id": "lesson-MCDw52yUyqE",
+          "title": "Learn Golang In Arabic - #2 Setup & Installation",
+          "youtubeId": "MCDw52yUyqE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=MCDw52yUyqE",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 280,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-CQiLfiKWSrA",
+          "title": "Learn Golang In Arabic - #3 Syntax & How to start coding?",
+          "youtubeId": "CQiLfiKWSrA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CQiLfiKWSrA",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 506,
+          "durationMin": 8,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-fpn4ZDzfiwc",
+          "title": "Learn Golang In Arabic - #4 Running & Debugging",
+          "youtubeId": "fpn4ZDzfiwc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fpn4ZDzfiwc",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 343,
+          "durationMin": 6,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-vVRJDQUjgYg",
+          "title": "Learn Golang In Arabic - #7 Data Types",
+          "youtubeId": "vVRJDQUjgYg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vVRJDQUjgYg",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 604,
+          "durationMin": 10,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-AowCW--9F2k",
+          "title": "Learn Golang In Arabic - #9 Variables",
+          "youtubeId": "AowCW--9F2k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=AowCW--9F2k",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 665,
+          "durationMin": 11,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-6ssb46JSObg",
+          "title": "Learn Golang In Arabic - #10 Constants",
+          "youtubeId": "6ssb46JSObg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6ssb46JSObg",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 189,
+          "durationMin": 3,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-eDbXdNw9YpU",
+          "title": "Learn Golang In Arabic - #11 Escape Sequences Chars",
+          "youtubeId": "eDbXdNw9YpU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=eDbXdNw9YpU",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 596,
+          "durationMin": 10,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-YPa-Se9HhDA",
+          "title": "Learn Golang In Arabic - #12 User Input",
+          "youtubeId": "YPa-Se9HhDA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YPa-Se9HhDA",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 473,
+          "durationMin": 8,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-QpPIL018tA4",
+          "title": "Learn Golang In Arabic - #13 Numbers & Arithmetic Operators",
+          "youtubeId": "QpPIL018tA4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=QpPIL018tA4",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 578,
+          "durationMin": 10,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-STkTnrXpfAA",
+          "title": "Learn Golang In Arabic - #14 Relational Operators",
+          "youtubeId": "STkTnrXpfAA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=STkTnrXpfAA",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 509,
+          "durationMin": 8,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-px2zwY8bNss",
+          "title": "Learn Golang In Arabic - #15 Strings Concatenation",
+          "youtubeId": "px2zwY8bNss",
+          "youtubeUrl": "https://www.youtube.com/watch?v=px2zwY8bNss",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 340,
+          "durationMin": 6,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-ZVgcupMpWSI",
+          "title": "Learn Golang In Arabic - #16 fmt Library #Part 1",
+          "youtubeId": "ZVgcupMpWSI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ZVgcupMpWSI",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 526,
+          "durationMin": 9,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-c5wLJG4y6PE",
+          "title": "Learn Golang In Arabic - #17 fmt Library #Part 2",
+          "youtubeId": "c5wLJG4y6PE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=c5wLJG4y6PE",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 364,
+          "durationMin": 6,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 17
+        },
+        {
+          "id": "lesson-ABebq4viGUM",
+          "title": "Learn Golang In Arabic - #18 fmt Library #Part 3",
+          "youtubeId": "ABebq4viGUM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ABebq4viGUM",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 407,
+          "durationMin": 7,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 18
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-go.go-cli-basics.q01",
+            "text": "Which combination defines the entry point for a standalone Go executable?",
+            "options": [
+              "package fmt with func init()",
+              "package main with func start()",
+              "package app with func main()",
+              "package main with func main()"
+            ],
+            "videoRef": "CQiLfiKWSrA",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #3 Syntax & How to start coding?"
+          },
+          {
+            "id": "backend-go.go-cli-basics.q02",
+            "text": "Which command builds and immediately executes a single Go source file for development?",
+            "options": [
+              "go vet main.go",
+              "go run main.go",
+              "go build main.go",
+              "go fmt main.go"
+            ],
+            "videoRef": "fpn4ZDzfiwc",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #4 Running & Debugging"
+          },
+          {
+            "id": "backend-go.go-cli-basics.q03",
+            "text": "Inside a function, what does total := 12 do if total is new?",
+            "options": [
+              "Declares a const",
+              "Reassigns a variable without declaring it",
+              "Declares total as string",
+              "Declares total and infers int"
+            ],
+            "videoRef": "AowCW--9F2k",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #9 Variables"
+          },
+          {
+            "id": "backend-go.go-cli-basics.q04",
+            "text": "Why does assigning a second value to const limit = 4 fail?",
+            "options": [
+              "A constant cannot be reassigned",
+              "The literal 4 is unsigned",
+              "The declaration must use double quotes",
+              "limit must be named Limit"
+            ],
+            "videoRef": "6ssb46JSObg",
+            "kind": "debugging",
+            "videoTitle": "Learn Golang In Arabic - #10 Constants"
+          },
+          {
+            "id": "backend-go.go-cli-basics.q05",
+            "text": "In a double-quoted Go string, what does the escape sequence \\n represent?",
+            "options": [
+              "An empty string",
+              "A literal backslash followed by n",
+              "A newline",
+              "A tab"
+            ],
+            "videoRef": "eDbXdNw9YpU",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #11 Escape Sequences Chars"
+          },
+          {
+            "id": "backend-go.go-cli-basics.q06",
+            "text": "In a simple integer input example, what should fmt.Scan receive to update variable quantity?",
+            "options": [
+              "\"quantity\"",
+              "quantity",
+              "&quantity",
+              "%quantity"
+            ],
+            "videoRef": "YPa-Se9HhDA",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #12 User Input"
+          },
+          {
+            "id": "backend-go.go-cli-basics.q07",
+            "text": "If a and b are ints with values 10 and 4, what is a % b?",
+            "options": [
+              "2",
+              "2.5",
+              "6",
+              "4"
+            ],
+            "videoRef": "QpPIL018tA4",
+            "kind": "code-output",
+            "videoTitle": "Learn Golang In Arabic - #13 Numbers & Arithmetic Operators"
+          },
+          {
+            "id": "backend-go.go-cli-basics.q08",
+            "text": "What is the result of \"go\" + \"lang\" in Go?",
+            "options": [
+              "go lang",
+              "golang",
+              "[go lang]",
+              "go+lang"
+            ],
+            "videoRef": "px2zwY8bNss",
+            "kind": "code-output",
+            "videoTitle": "Learn Golang In Arabic - #15 Strings Concatenation"
+          },
+          {
+            "id": "backend-go.go-cli-basics.q09",
+            "text": "Which fmt function adds a final newline after its output by default?",
+            "options": [
+              "fmt.Scan",
+              "fmt.Sprintf",
+              "fmt.Println",
+              "fmt.Print"
+            ],
+            "videoRef": "ZVgcupMpWSI",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #16 fmt Library #Part 1"
+          },
+          {
+            "id": "backend-go.go-cli-basics.q10",
+            "text": "What does fmt.Sprintf(\"Total: %d\", 5) return?",
+            "options": [
+              "The integer 5",
+              "A printed line with no return value",
+              "A byte slice",
+              "The string \"Total: 5\""
+            ],
+            "videoRef": "c5wLJG4y6PE",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #17 fmt Library #Part 2"
+          }
+        ]
+      },
+      "project": {
+        "title": "Toolchain, values and console I/O",
+        "description": "Create a console expense-entry tool with formatted output."
+      }
+    },
+    {
+      "id": "go-data-modeling",
+      "order": 2,
+      "title": "Strings, collections and structs",
+      "goal": "Clean text and model expense records using arrays, slices, maps and structs.",
+      "prerequisiteStageIds": [
+        "go-cli-basics"
+      ],
+      "estimatedHours": 4.01,
+      "videos": [
+        {
+          "id": "lesson-w13bBFRUA1o",
+          "title": "Learn Golang In Arabic - #19 strings Library #Part 1",
+          "youtubeId": "w13bBFRUA1o",
+          "youtubeUrl": "https://www.youtube.com/watch?v=w13bBFRUA1o",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 563,
+          "durationMin": 9,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-GLQfAi7tiqc",
+          "title": "Learn Golang In Arabic - #20 strings Library #Part 2",
+          "youtubeId": "GLQfAi7tiqc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GLQfAi7tiqc",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 719,
+          "durationMin": 12,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 20
+        },
+        {
+          "id": "lesson-yu8MdrhcJcI",
+          "title": "Learn Golang In Arabic - #21 strings Library #Part 3",
+          "youtubeId": "yu8MdrhcJcI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=yu8MdrhcJcI",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 625,
+          "durationMin": 10,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 21
+        },
+        {
+          "id": "lesson-bON9fEfWHZY",
+          "title": "Learn Golang In Arabic - #27 Arrays",
+          "youtubeId": "bON9fEfWHZY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bON9fEfWHZY",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 518,
+          "durationMin": 9,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 27
+        },
+        {
+          "id": "lesson-qX-xNVuPvoM",
+          "title": "Learn Golang In Arabic - #28 Slices",
+          "youtubeId": "qX-xNVuPvoM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qX-xNVuPvoM",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 241,
+          "durationMin": 4,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 28
+        },
+        {
+          "id": "lesson-0A1Be1CqSKc",
+          "title": "Learn Golang In Arabic - #29 Maps",
+          "youtubeId": "0A1Be1CqSKc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=0A1Be1CqSKc",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 522,
+          "durationMin": 9,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 29
+        },
+        {
+          "id": "lesson-zg47zikiVvM",
+          "title": "Learn Golang In Arabic - #30 Structs",
+          "youtubeId": "zg47zikiVvM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=zg47zikiVvM",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 454,
+          "durationMin": 8,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 30
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-go.go-data-modeling.q01",
+            "text": "What does strings.ToLower(\"Go CLI\") return?",
+            "options": [
+              "go cli",
+              "GO CLI",
+              "go_cli",
+              "GoCli"
+            ],
+            "videoRef": "w13bBFRUA1o",
+            "kind": "code-output",
+            "videoTitle": "Learn Golang In Arabic - #19 strings Library #Part 1"
+          },
+          {
+            "id": "backend-go.go-data-modeling.q02",
+            "text": "Which call splits \"food,travel\" into two strings at the comma?",
+            "options": [
+              "strings.Split(\"food,travel\", \",\")",
+              "strings.Join([]string{\"food\",\"travel\"}, \",\")",
+              "strings.Contains(\"food,travel\", \",\")",
+              "strings.Trim(\"food,travel\", \",\")"
+            ],
+            "videoRef": "GLQfAi7tiqc",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #20 strings Library #Part 2"
+          },
+          {
+            "id": "backend-go.go-data-modeling.q03",
+            "text": "A label may have spaces at both ends. Which function removes only surrounding whitespace?",
+            "options": [
+              "strings.ToLower",
+              "strings.Repeat",
+              "strings.TrimSpace",
+              "strings.Fields"
+            ],
+            "videoRef": "yu8MdrhcJcI",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #21 strings Library #Part 3"
+          },
+          {
+            "id": "backend-go.go-data-modeling.q04",
+            "text": "Why are [2]int and [3]int distinct Go types?",
+            "options": [
+              "The arrays have different map keys",
+              "Array length is part of the type",
+              "The int element types differ",
+              "All arrays are named types"
+            ],
+            "videoRef": "bON9fEfWHZY",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #27 Arrays"
+          },
+          {
+            "id": "backend-go.go-data-modeling.q05",
+            "text": "Why use values = append(values, item) instead of discarding append's result?",
+            "options": [
+              "Discarding the result returns a fixed-length array",
+              "append always returns only the added item",
+              "The returned slice may have new length or backing storage",
+              "append always changes the original slice header automatically"
+            ],
+            "videoRef": "qX-xNVuPvoM",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #28 Slices"
+          },
+          {
+            "id": "backend-go.go-data-modeling.q06",
+            "text": "Which statement checks whether key already exists in map totals?",
+            "options": [
+              "ok := key != \"\"",
+              "ok := totals[key] != 0",
+              "ok := len(totals) > 0",
+              "_, ok := totals[key]"
+            ],
+            "videoRef": "0A1Be1CqSKc",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #29 Maps"
+          },
+          {
+            "id": "backend-go.go-data-modeling.q07",
+            "text": "What does a Go struct model most directly?",
+            "options": [
+              "A key-value index with dynamic keys",
+              "A loop that processes every element",
+              "A resizable sequence of identical values",
+              "A value with named fields that can have different types"
+            ],
+            "videoRef": "zg47zikiVvM",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #30 Structs"
+          },
+          {
+            "id": "backend-go.go-data-modeling.q08",
+            "text": "What is len([]int{3, 5, 8}[1:])?",
+            "options": [
+              "0",
+              "2",
+              "3",
+              "1"
+            ],
+            "videoRef": "qX-xNVuPvoM",
+            "kind": "code-output",
+            "videoTitle": "Learn Golang In Arabic - #28 Slices"
+          },
+          {
+            "id": "backend-go.go-data-modeling.q09",
+            "text": "Why does assignment m[\"x\"] = 1 panic if var m map[string]int has never been initialized?",
+            "options": [
+              "The map is nil and must be initialized before writes",
+              "Map keys cannot be literals",
+              "The value must also be a string",
+              "The key cannot be a string"
+            ],
+            "videoRef": "0A1Be1CqSKc",
+            "kind": "debugging",
+            "videoTitle": "Learn Golang In Arabic - #29 Maps"
+          }
+        ]
+      },
+      "project": {
+        "title": "Strings, collections and structs",
+        "description": "Store multiple expense records and summarize amounts by category."
+      }
+    },
+    {
+      "id": "go-control-flow",
+      "order": 3,
+      "title": "Conversions, flags and control flow",
+      "goal": "Convert data, accept flags, branch on inputs and iterate with Go for loops.",
+      "prerequisiteStageIds": [
+        "go-data-modeling"
+      ],
+      "estimatedHours": 4.48,
+      "videos": [
+        {
+          "id": "lesson-QPFR4mfjRfo",
+          "title": "Learn Golang In Arabic - #31 Data Types Converting",
+          "youtubeId": "QPFR4mfjRfo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=QPFR4mfjRfo",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 947,
+          "durationMin": 16,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 33
+        },
+        {
+          "id": "lesson-K9ZSdS8o6q4",
+          "title": "Learn Golang In Arabic - #32 Assignment Operators",
+          "youtubeId": "K9ZSdS8o6q4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=K9ZSdS8o6q4",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 271,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 32
+        },
+        {
+          "id": "lesson-TFf6Plx_r-A",
+          "title": "Learn Golang In Arabic - #33 Switches / Flags (flag Library)",
+          "youtubeId": "TFf6Plx_r-A",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TFf6Plx_r-A",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 396,
+          "durationMin": 7,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 31
+        },
+        {
+          "id": "lesson-2_WsgC91tv0",
+          "title": "Learn Golang In Arabic - #34 if - else - else if",
+          "youtubeId": "2_WsgC91tv0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2_WsgC91tv0",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 732,
+          "durationMin": 12,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 34
+        },
+        {
+          "id": "lesson-XpEE82WkUjs",
+          "title": "Learn Golang In Arabic - #35 Affirmation & Denial (If Conditions)",
+          "youtubeId": "XpEE82WkUjs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XpEE82WkUjs",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 425,
+          "durationMin": 7,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 35
+        },
+        {
+          "id": "lesson-EAb1PlsEjsU",
+          "title": "Learn Golang In Arabic - #36 Switch Cases",
+          "youtubeId": "EAb1PlsEjsU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=EAb1PlsEjsU",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 272,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 36
+        },
+        {
+          "id": "lesson-3dFU6j1Wa4I",
+          "title": "Learn Golang In Arabic - #37 or || - and &&",
+          "youtubeId": "3dFU6j1Wa4I",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3dFU6j1Wa4I",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 511,
+          "durationMin": 9,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 37
+        },
+        {
+          "id": "lesson-utNi-OpYDlw",
+          "title": "Learn Golang In Arabic - #38 More than a value as a result (If Conditions)",
+          "youtubeId": "utNi-OpYDlw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=utNi-OpYDlw",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 194,
+          "durationMin": 3,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 38
+        },
+        {
+          "id": "lesson-JvAaReoDmsE",
+          "title": "Learn Golang In Arabic - #39 While loop",
+          "youtubeId": "JvAaReoDmsE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=JvAaReoDmsE",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 304,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 39
+        },
+        {
+          "id": "lesson-beM8zTJ-B40",
+          "title": "Learn Golang In Arabic - #40 For loop",
+          "youtubeId": "beM8zTJ-B40",
+          "youtubeUrl": "https://www.youtube.com/watch?v=beM8zTJ-B40",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 346,
+          "durationMin": 6,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 40
+        },
+        {
+          "id": "lesson-_60w9jSEBqE",
+          "title": "Learn Golang In Arabic - #41 Advanced For loop",
+          "youtubeId": "_60w9jSEBqE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_60w9jSEBqE",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 291,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 41
+        },
+        {
+          "id": "lesson-7p-Tk8F3lsU",
+          "title": "Learn Golang In Arabic - #42 Continue",
+          "youtubeId": "7p-Tk8F3lsU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7p-Tk8F3lsU",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 358,
+          "durationMin": 6,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 42
+        },
+        {
+          "id": "lesson-w6VEUwRdNrs",
+          "title": "Learn Golang In Arabic - #43 Break",
+          "youtubeId": "w6VEUwRdNrs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=w6VEUwRdNrs",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 260,
+          "durationMin": 4,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 43
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-go.go-control-flow.q01",
+            "text": "Given amount := 4.8, what value does int(amount) produce in Go?",
+            "options": [
+              "An error value",
+              "4.8",
+              "4",
+              "5"
+            ],
+            "videoRef": "QPFR4mfjRfo",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #31 Data Types Converting"
+          },
+          {
+            "id": "backend-go.go-control-flow.q02",
+            "text": "If n is 7, what is n after n -= 3?",
+            "options": [
+              "4",
+              "3",
+              "7",
+              "10"
+            ],
+            "videoRef": "K9ZSdS8o6q4",
+            "kind": "code-output",
+            "videoTitle": "Learn Golang In Arabic - #32 Assignment Operators"
+          },
+          {
+            "id": "backend-go.go-control-flow.q03",
+            "text": "When should flag.Parse normally run in a flag-based CLI?",
+            "options": [
+              "Before any flags are registered",
+              "Only after storing the final output",
+              "Only when the program has no command-line arguments",
+              "After registering flags and before reading their parsed values"
+            ],
+            "videoRef": "TFf6Plx_r-A",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #33 Switches / Flags (flag Library)"
+          },
+          {
+            "id": "backend-go.go-control-flow.q04",
+            "text": "An else must follow an if block in Go. Which form keeps the syntax correct?",
+            "options": [
+              "Put a semicolon between } and else",
+              "Put else alone after a newline following }",
+              "Place else inside the first if block",
+              "Write } else { on the same line"
+            ],
+            "videoRef": "2_WsgC91tv0",
+            "kind": "debugging",
+            "videoTitle": "Learn Golang In Arabic - #34 if - else - else if"
+          },
+          {
+            "id": "backend-go.go-control-flow.q05",
+            "text": "If ready is false, what is !ready?",
+            "options": [
+              "0",
+              "true",
+              "nil",
+              "false"
+            ],
+            "videoRef": "XpEE82WkUjs",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #35 Affirmation & Denial (If Conditions)"
+          },
+          {
+            "id": "backend-go.go-control-flow.q06",
+            "text": "What happens after a matching case body finishes in a normal Go switch with no fallthrough?",
+            "options": [
+              "The switch repeats from the beginning",
+              "Execution always runs the next case",
+              "Execution leaves the switch",
+              "The default case always follows"
+            ],
+            "videoRef": "EAb1PlsEjsU",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #36 Switch Cases"
+          },
+          {
+            "id": "backend-go.go-control-flow.q07",
+            "text": "When is a condition joined with && true?",
+            "options": [
+              "When exactly one operand is true",
+              "When both operands are true",
+              "When the operands have opposite values",
+              "When the first operand is false"
+            ],
+            "videoRef": "3dFU6j1Wa4I",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #37 or || - and &&"
+          },
+          {
+            "id": "backend-go.go-control-flow.q08",
+            "text": "Which Go loop form acts as a condition-only, while-style loop?",
+            "options": [
+              "repeat count > 0 { count-- }",
+              "foreach count > 0 { count-- }",
+              "while count > 0 { count-- }",
+              "for count > 0 { count-- }"
+            ],
+            "videoRef": "JvAaReoDmsE",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #39 While loop"
+          },
+          {
+            "id": "backend-go.go-control-flow.q09",
+            "text": "While looping over expenses, which statement skips the remaining work for just the current expense?",
+            "options": [
+              "break",
+              "continue",
+              "return",
+              "defer"
+            ],
+            "videoRef": "7p-Tk8F3lsU",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #42 Continue"
+          },
+          {
+            "id": "backend-go.go-control-flow.q10",
+            "text": "Once a matching item is found, what exits the current loop while leaving the function running?",
+            "options": [
+              "break",
+              "continue",
+              "panic",
+              "return"
+            ],
+            "videoRef": "w6VEUwRdNrs",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #43 Break"
+          }
+        ]
+      },
+      "project": {
+        "title": "Conversions, flags and control flow",
+        "description": "Add command flags and a repeatable menu for adding, listing and filtering expenses."
+      }
+    },
+    {
+      "id": "go-functions-errors",
+      "order": 4,
+      "title": "Functions, pointers and error handling",
+      "goal": "Split logic into functions, return values, handle errors and use defer and pointers where appropriate.",
+      "prerequisiteStageIds": [
+        "go-control-flow"
+      ],
+      "estimatedHours": 3.58,
+      "videos": [
+        {
+          "id": "lesson-ZBtDyqZdEYo",
+          "title": "Learn Golang In Arabic - #45 if err != nil",
+          "youtubeId": "ZBtDyqZdEYo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ZBtDyqZdEYo",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 231,
+          "durationMin": 4,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 45
+        },
+        {
+          "id": "lesson-f8-FQTXSm8k",
+          "title": "Learn Golang In Arabic - #46 Functions",
+          "youtubeId": "f8-FQTXSm8k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=f8-FQTXSm8k",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 333,
+          "durationMin": 6,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 46
+        },
+        {
+          "id": "lesson-QNnIflVBsVo",
+          "title": "Learn Golang In Arabic - #47 Functions (Values)",
+          "youtubeId": "QNnIflVBsVo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=QNnIflVBsVo",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 323,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 47
+        },
+        {
+          "id": "lesson-qloy0o2RHSU",
+          "title": "Learn Golang In Arabic - #48 Functions (return)(Pt.1)",
+          "youtubeId": "qloy0o2RHSU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qloy0o2RHSU",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 279,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 48
+        },
+        {
+          "id": "lesson-W6LayUK10Gs",
+          "title": "Learn Golang In Arabic - #49 Functions (return)(Pt.2)",
+          "youtubeId": "W6LayUK10Gs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=W6LayUK10Gs",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 222,
+          "durationMin": 4,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 49
+        },
+        {
+          "id": "lesson-He_ZHHcd35M",
+          "title": "Learn Golang In Arabic - #50 Defer",
+          "youtubeId": "He_ZHHcd35M",
+          "youtubeUrl": "https://www.youtube.com/watch?v=He_ZHHcd35M",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 285,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 51
+        },
+        {
+          "id": "lesson-KzgmplraPZc",
+          "title": "Learn Golang In Arabic - #53 Pointers",
+          "youtubeId": "KzgmplraPZc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KzgmplraPZc",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 397,
+          "durationMin": 7,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 53
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-go.go-functions-errors.q01",
+            "text": "What does if err != nil check after an operation returns an error value?",
+            "options": [
+              "Whether the operation reported an error",
+              "Whether every pointer is initialized",
+              "Whether the result has been stored in a slice",
+              "Whether the function returned its largest value"
+            ],
+            "videoRef": "ZBtDyqZdEYo",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #45 if err != nil"
+          },
+          {
+            "id": "backend-go.go-functions-errors.q02",
+            "text": "Which keyword declares a named function in Go?",
+            "options": [
+              "func",
+              "method",
+              "function",
+              "def"
+            ],
+            "videoRef": "f8-FQTXSm8k",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #46 Functions"
+          },
+          {
+            "id": "backend-go.go-functions-errors.q03",
+            "text": "If a function accepts x int and assigns x = 8, what happens to the caller's int variable passed normally?",
+            "options": [
+              "It becomes a pointer",
+              "It keeps its prior value",
+              "It becomes nil",
+              "It becomes 8"
+            ],
+            "videoRef": "QNnIflVBsVo",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #47 Functions (Values)"
+          },
+          {
+            "id": "backend-go.go-functions-errors.q04",
+            "text": "In func cost() int, what does the final int specify?",
+            "options": [
+              "The function accepts one integer",
+              "The result is automatically printed",
+              "The function name is an integer",
+              "The function returns an integer"
+            ],
+            "videoRef": "qloy0o2RHSU",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #48 Functions (return)(Pt.1)"
+          },
+          {
+            "id": "backend-go.go-functions-errors.q05",
+            "text": "For func load() (int, error), how can the caller capture both results?",
+            "options": [
+              "count := error(load())",
+              "count := load()",
+              "load(count, err)",
+              "count, err := load()"
+            ],
+            "videoRef": "W6LayUK10Gs",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #49 Functions (return)(Pt.2)"
+          },
+          {
+            "id": "backend-go.go-functions-errors.q06",
+            "text": "When does a deferred call normally run?",
+            "options": [
+              "Only when a file is opened",
+              "When the surrounding loop advances",
+              "When the surrounding function returns",
+              "Before the current statement finishes"
+            ],
+            "videoRef": "He_ZHHcd35M",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #50 Defer"
+          },
+          {
+            "id": "backend-go.go-functions-errors.q07",
+            "text": "After n := 5; p := &n; *p = 8, what is n?",
+            "options": [
+              "5",
+              "A pointer value",
+              "8",
+              "0"
+            ],
+            "videoRef": "KzgmplraPZc",
+            "kind": "code-output",
+            "videoTitle": "Learn Golang In Arabic - #53 Pointers"
+          },
+          {
+            "id": "backend-go.go-functions-errors.q08",
+            "text": "If p has type *int, what is the type of *p in an expression with a valid pointer?",
+            "options": [
+              "*int",
+              "int",
+              "uintptr",
+              "**int"
+            ],
+            "videoRef": "KzgmplraPZc",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #53 Pointers"
+          }
+        ]
+      },
+      "project": {
+        "title": "Functions, pointers and error handling",
+        "description": "Refactor the tracker into reusable functions that return errors for invalid input."
+      }
+    },
+    {
+      "id": "go-files-environment",
+      "order": 5,
+      "title": "Local file processing and environment settings",
+      "goal": "Read records line by line, create and manage local files, and use environment settings.",
+      "prerequisiteStageIds": [
+        "go-functions-errors"
+      ],
+      "estimatedHours": 4.67,
+      "videos": [
+        {
+          "id": "lesson--hcdQQsTMcg",
+          "title": "Learn Golang In Arabic - #54 OS package",
+          "youtubeId": "-hcdQQsTMcg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-hcdQQsTMcg",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 156,
+          "durationMin": 3,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 54
+        },
+        {
+          "id": "lesson-h_8KED-grow",
+          "title": "Learn Golang In Arabic - #55 OS package - os.(Stat , IsNotExist , ReadFile)",
+          "youtubeId": "h_8KED-grow",
+          "youtubeUrl": "https://www.youtube.com/watch?v=h_8KED-grow",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 398,
+          "durationMin": 7,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 55
+        },
+        {
+          "id": "lesson-mE3VynJ5Zfo",
+          "title": "Learn Golang In Arabic - #56 OS package - os.Create()",
+          "youtubeId": "mE3VynJ5Zfo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mE3VynJ5Zfo",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 371,
+          "durationMin": 6,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 56
+        },
+        {
+          "id": "lesson-lVR_VMJPWXI",
+          "title": "Learn Golang In Arabic - #44 Looping into file lines",
+          "youtubeId": "lVR_VMJPWXI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lVR_VMJPWXI",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 562,
+          "durationMin": 9,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 44
+        },
+        {
+          "id": "lesson-az7pdMRP9HM",
+          "title": "Learn Golang In Arabic - #59 OS package - os.Mkdir() , os.MkdirAll(), os.MkdirTemp()",
+          "youtubeId": "az7pdMRP9HM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=az7pdMRP9HM",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 476,
+          "durationMin": 8,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 59
+        },
+        {
+          "id": "lesson-8ip9hAnZJr4",
+          "title": "Learn Golang In Arabic - #60 OS package - os.Rename() , os.Remove()",
+          "youtubeId": "8ip9hAnZJr4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=8ip9hAnZJr4",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 164,
+          "durationMin": 3,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 60
+        },
+        {
+          "id": "lesson-wfDWmaqkRM8",
+          "title": "Learn Golang In Arabic - #61 OS package - os.Get / Set / UnSet env()",
+          "youtubeId": "wfDWmaqkRM8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wfDWmaqkRM8",
+          "channel": "CyberBugs",
+          "channelId": "UC0HkC16v9vWnk18ITEylO_g",
+          "language": null,
+          "durationSeconds": 266,
+          "durationMin": 4,
+          "sourcePlaylistId": "PL4du0U9bYcLYAlmXMllaqUmAkA-NHxndT",
+          "sourcePlaylistPosition": 61
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-go.go-files-environment.q01",
+            "text": "Which standard Go package exposes filesystem and process environment operations?",
+            "options": [
+              "os",
+              "math",
+              "fmt",
+              "strings"
+            ],
+            "videoRef": "-hcdQQsTMcg",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #54 OS package"
+          },
+          {
+            "id": "backend-go.go-files-environment.q02",
+            "text": "What does os.ReadFile return on a successful read along with a nil error?",
+            "options": [
+              "A string naming the parent directory",
+              "Only the last line of the file",
+              "An open file handle",
+              "A byte slice containing the file data"
+            ],
+            "videoRef": "h_8KED-grow",
+            "kind": "conceptual",
+            "videoTitle": "Learn Golang In Arabic - #55 OS package - os.(Stat , IsNotExist , ReadFile)"
+          },
+          {
+            "id": "backend-go.go-files-environment.q03",
+            "text": "Which check identifies a missing-file error in the older os helper style?",
+            "options": [
+              "os.IsNotExist(err)",
+              "os.IsExist(err)",
+              "os.IsPermission(err)",
+              "os.IsTimeout(err)"
+            ],
+            "videoRef": "h_8KED-grow",
+            "kind": "code-interpretation",
+            "videoTitle": "Learn Golang In Arabic - #55 OS package - os.(Stat , IsNotExist , ReadFile)"
+          },
+          {
+            "id": "backend-go.go-files-environment.q04",
+            "text": "Why avoid os.Create on an existing expense log when trying to preserve earlier entries?",
+            "options": [
+              "It changes only the parent directory name",
+              "It always opens the file read-only",
+              "It truncates an existing file",
+              "It always returns an error for an existing file"
+            ],
+            "videoRef": "mE3VynJ5Zfo",
+            "kind": "best-practice",
+            "videoTitle": "Learn Golang In Arabic - #56 OS package - os.Create()"
+          },
+          {
+            "id": "backend-go.go-files-environment.q05",
+            "text": "A text scanner loop ends while reading a file. What should you check before treating it as a clean end of file?",
+            "options": [
+              "Whether the last record contains a digit",
+              "The length of the input path",
+              "Whether the scanner was created before the file",
+              "The scanner's error value"
+            ],
+            "videoRef": "lVR_VMJPWXI",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #44 Looping into file lines"
+          },
+          {
+            "id": "backend-go.go-files-environment.q06",
+            "text": "Which call creates missing parent directories along with the requested directory?",
+            "options": [
+              "os.MkdirTemp",
+              "os.MkdirAll",
+              "os.Create",
+              "os.Mkdir"
+            ],
+            "videoRef": "az7pdMRP9HM",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #59 OS package - os.Mkdir() , os.MkdirAll(), os.MkdirTemp()"
+          },
+          {
+            "id": "backend-go.go-files-environment.q07",
+            "text": "Which operation changes an existing prepared report from its temporary filename to its final filename?",
+            "options": [
+              "os.Remove",
+              "os.Rename",
+              "os.Stat",
+              "os.ReadFile"
+            ],
+            "videoRef": "8ip9hAnZJr4",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #60 OS package - os.Rename() , os.Remove()"
+          },
+          {
+            "id": "backend-go.go-files-environment.q08",
+            "text": "How can a Go app read the configured expense directory from the environment?",
+            "options": [
+              "os.Setenv(\"EXPENSE_DIR\", \"\")",
+              "os.Unsetenv(\"EXPENSE_DIR\")",
+              "os.Getenv(\"EXPENSE_DIR\")",
+              "os.ReadFile(\"EXPENSE_DIR\")"
+            ],
+            "videoRef": "wfDWmaqkRM8",
+            "kind": "practical",
+            "videoTitle": "Learn Golang In Arabic - #61 OS package - os.Get / Set / UnSet env()"
+          }
+        ]
+      },
+      "project": {
+        "title": "Local file processing and environment settings",
+        "description": "Persist the tracker in a text file, read it back and allow its data directory to be set with an environment variable."
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+.page { display: grid; gap: 1rem; }
+.page h1, .page h2, .page p { margin: 0; }
+.list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap: 1rem; padding: 0; margin: 0; list-style: none; }
+.card { display: grid; gap: .65rem; align-content: start; padding: 1rem; border: 2px solid var(--border-strong); background: var(--surface-card); }
+.card code { overflow-wrap: anywhere; font-size: .8rem; }
+.roleControl { display: grid; gap: .5rem; }
+.roleControl label { display: grid; gap: .3rem; }
+.roleControl select { padding: .5rem; border: 1px solid var(--input-border); background: var(--input-bg); color: var(--input-text); }
+.pagination { display: flex; flex-wrap: wrap; gap: .75rem; }
+.error, .success { padding: .75rem; }
+.error { background: var(--error-surface); color: var(--error-text); }
+.success { background: var(--success-surface); color: var(--success-text); }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap: 1rem; margin: 0; }
+.metrics div { padding: 1rem; border: 2px solid var(--border-strong); background: var(--surface-card); }
+.metrics dt { color: var(--text-secondary); }
+.metrics dd { margin: .3rem 0 0; font-size: 1.7rem; font-weight: 700; }
+
+.tableScroll { overflow-x: auto; }
+.reportTable { border-collapse: collapse; width: 100%; text-align: start; }
+.reportTable th, .reportTable td { border: 1px solid var(--border-strong); padding: .6rem; text-align: start; }

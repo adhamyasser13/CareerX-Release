@@ -1,0 +1,1526 @@
+{
+  "id": "ui-ux",
+  "title": "UI/UX Design",
+  "description": "Research users, structure flows, and design interfaces that feel clear and intentional.",
+  "level": "beginner",
+  "stages": [
+    {
+      "id": "ux-foundations",
+      "order": 1,
+      "title": "UX Design",
+      "goal": "Use evidence about users to define a design problem.",
+      "estimatedHours": 0.64,
+      "videos": [
+        {
+          "id": "ux-foundations-yt-HmR0JuU0DOw",
+          "title": "Introduction to UX Course - مقدمة كورس تعلم ال UX",
+          "youtubeId": "HmR0JuU0DOw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=HmR0JuU0DOw",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 2,
+          "durationSeconds": 126,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKx7aFNph3u2p1SHPpbzTBgd",
+            "playlistTitle": "كورس تعلم تجربة المستخدم | UX Course",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKx7aFNph3u2p1SHPpbzTBgd",
+            "originalPosition": 1
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ux-foundations-yt-p_IKACdmH10",
+          "title": "‏UX Course | Design Thinking Process | مراحل  التفكير الابداعي لتصميم المنتجات الرقمية",
+          "youtubeId": "p_IKACdmH10",
+          "youtubeUrl": "https://www.youtube.com/watch?v=p_IKACdmH10",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 22,
+          "durationSeconds": 1305,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKx7aFNph3u2p1SHPpbzTBgd",
+            "playlistTitle": "كورس تعلم تجربة المستخدم | UX Course",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKx7aFNph3u2p1SHPpbzTBgd",
+            "originalPosition": 2
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ux-foundations-yt-tnSllYKWlSs",
+          "title": "UX Course  | Episode 1 l Empathizing : التعاطف",
+          "youtubeId": "tnSllYKWlSs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=tnSllYKWlSs",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 590,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKx7aFNph3u2p1SHPpbzTBgd",
+            "playlistTitle": "كورس تعلم تجربة المستخدم | UX Course",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKx7aFNph3u2p1SHPpbzTBgd",
+            "originalPosition": 3
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ux-foundations-yt-oXNr8OfOTgM",
+          "title": "UX Course l Episode 2 : Defining l التعريف",
+          "youtubeId": "oXNr8OfOTgM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=oXNr8OfOTgM",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 5,
+          "durationSeconds": 297,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKx7aFNph3u2p1SHPpbzTBgd",
+            "playlistTitle": "كورس تعلم تجربة المستخدم | UX Course",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKx7aFNph3u2p1SHPpbzTBgd",
+            "originalPosition": 4
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "ux-foundations-q-7d6abfe067",
+            "text": "Which observation directly describes a user experience problem?",
+            "options": [
+              "The team uses a component library",
+              "The designer chose Figma",
+              "The file contains 15 frames",
+              "Users cannot find their booking confirmations"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "HmR0JuU0DOw",
+            "videoTitle": "Introduction to UX Course - مقدمة كورس تعلم ال UX"
+          },
+          {
+            "id": "ux-foundations-q1",
+            "text": "What should a designer do before choosing a solution for missed appointments?",
+            "options": [
+              "Understand when and why users miss appointments",
+              "Build a full reminder system",
+              "Select a type scale",
+              "Choose the brand colors"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "p_IKACdmH10",
+            "videoTitle": "‏UX Course | Design Thinking Process | مراحل  التفكير الابداعي لتصميم المنتجات الرقمية"
+          },
+          {
+            "id": "ux-foundations-q2",
+            "text": "Which research method best captures appointment-booking difficulties as they arise over two weeks?",
+            "options": [
+              "Use a single retrospective group interview",
+              "Run a short review of the preferred design",
+              "Ask participants to record each booking attempt in a diary",
+              "Send a one-time survey about color preferences"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "tnSllYKWlSs",
+            "videoTitle": "UX Course  | Episode 1 l Empathizing : التعاطف"
+          },
+          {
+            "id": "ux-foundations-q3",
+            "text": "Which interview prompt is most likely to reveal actual behavior?",
+            "options": [
+              "Would you agree our calendar is easy?",
+              "Do you prefer blue or green?",
+              "Would you pay for the new design?",
+              "Walk me through the last time you booked an appointment"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "tnSllYKWlSs",
+            "videoTitle": "UX Course  | Episode 1 l Empathizing : التعاطف"
+          },
+          {
+            "id": "ux-foundations-q-426f26dfb8",
+            "text": "When can a survey add value after exploratory interviews?",
+            "options": [
+              "To estimate how common a known issue is in a defined audience",
+              "To observe hesitation on a prototype task",
+              "To watch a participant work in context",
+              "To run an open-ended follow-up conversation"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "tnSllYKWlSs",
+            "videoTitle": "UX Course  | Episode 1 l Empathizing : التعاطف"
+          },
+          {
+            "id": "ux-foundations-q-35906a1c7e",
+            "text": "What makes a pain point in a journey map actionable?",
+            "options": [
+              "Replace it with an average rating",
+              "Tie it to a step and observed evidence",
+              "Move it to an unstructured issues list",
+              "Choose a solution before recording the evidence"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "tnSllYKWlSs",
+            "videoTitle": "UX Course  | Episode 1 l Empathizing : التعاطف"
+          },
+          {
+            "id": "ux-foundations-q4",
+            "text": "Which problem statement gives the team a useful starting point?",
+            "options": [
+              "Make the interface look modern",
+              "Build an animated confirmation page",
+              "Patients need to tell whether a booking went through because confirmation is easy to miss",
+              "Add more features to the booking system"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "oXNr8OfOTgM",
+            "videoTitle": "UX Course l Episode 2 : Defining l التعريف"
+          },
+          {
+            "id": "ux-foundations-q-53ec35cf47",
+            "text": "Interviews reveal several causes of missed bookings. What should the team do before writing a shared problem statement?",
+            "options": [
+              "Use only the first interview",
+              "Group related observations and identify a recurring need",
+              "Choose one visual solution first",
+              "Turn every request into a feature"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "oXNr8OfOTgM",
+            "videoTitle": "UX Course l Episode 2 : Defining l التعريف"
+          }
+        ]
+      },
+      "project": {
+        "title": "Appointment Booking App — UX Research",
+        "description": "Use an appointment-booking scenario to write a neutral interview guide, summarize findings, and formulate a problem statement."
+      }
+    },
+    {
+      "id": "ui-systems",
+      "order": 2,
+      "title": "UI Design and Figma",
+      "goal": "Translate a defined user need into wireframes and a consistent interface.",
+      "estimatedHours": 6.09,
+      "videos": [
+        {
+          "id": "ui-systems-yt-XD_IEIbbF4Q",
+          "title": "مقدمة كورس تعلم Figma من الصفر للاحتراف 2026",
+          "youtubeId": "XD_IEIbbF4Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XD_IEIbbF4Q",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 6,
+          "durationSeconds": 350,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 1
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-MJDPFYe_0g0",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الأولى المقدمة",
+          "youtubeId": "MJDPFYe_0g0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=MJDPFYe_0g0",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 10,
+          "durationSeconds": 571,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 2
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-qSOAlU6112o",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الثانيه هل المجال مهم وليه مستقبل؟",
+          "youtubeId": "qSOAlU6112o",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qSOAlU6112o",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 4,
+          "durationSeconds": 242,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 3
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-YQ8kgnIVLMw",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الثالثه ايه الجهاز الي محتاجه؟",
+          "youtubeId": "YQ8kgnIVLMw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YQ8kgnIVLMw",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 5,
+          "durationSeconds": 303,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 4
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-1SfKlnZxdNw",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الرابعه كل حاجه محتاج تعرفها عن الالوان Color",
+          "youtubeId": "1SfKlnZxdNw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1SfKlnZxdNw",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 27,
+          "durationSeconds": 1626,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 5
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-IgcyqReaUb8",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الخامسة كل حاجه محتاج تعرفها عن النصوص Typography",
+          "youtubeId": "IgcyqReaUb8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=IgcyqReaUb8",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 21,
+          "durationSeconds": 1278,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 6
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-kr7ExgMWmAY",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السادسة كل حاجه  عن المسافات UI Spacing",
+          "youtubeId": "kr7ExgMWmAY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kr7ExgMWmAY",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 39,
+          "durationSeconds": 2316,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 7
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-gJ5SHjWMTyE",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السابعة كل حاجه عن الـ UI Layout الجزء الاول",
+          "youtubeId": "gJ5SHjWMTyE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=gJ5SHjWMTyE",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 20,
+          "durationSeconds": 1195,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 8
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-nHRcr2NivzU",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السابعة كل حاجه عن الـ UI Layout الجزء الثاني",
+          "youtubeId": "nHRcr2NivzU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nHRcr2NivzU",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 8,
+          "durationSeconds": 496,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 9
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-rxOvJsjuGIA",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السابعة كل حاجه عن الـ UI Layout الجزء الثالث",
+          "youtubeId": "rxOvJsjuGIA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rxOvJsjuGIA",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 8,
+          "durationSeconds": 461,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 10
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-4eh8iMcjgXs",
+          "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الثامنة كل حاجه عن الـ Wireframes وامتي تستخدمه!",
+          "youtubeId": "4eh8iMcjgXs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4eh8iMcjgXs",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 13,
+          "durationSeconds": 786,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 11
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-vpCqCd0n9kc",
+          "title": "الحلقة الأولى من  كورس تعلم Figma من الصفر للاحتراف",
+          "youtubeId": "vpCqCd0n9kc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vpCqCd0n9kc",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 5,
+          "durationSeconds": 300,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 12
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-i8mBt_883y8",
+          "title": "الحلقة الثانية من  كورس تعلم Figma من الصفر للاحتراف 2026 | تعلم واجهة فيجما الجزء الاول",
+          "youtubeId": "i8mBt_883y8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=i8mBt_883y8",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 16,
+          "durationSeconds": 967,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 13
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-JOUcTCl4Ad4",
+          "title": "الحلقة الثالثة من  كورس تعلم Figma من الصفر للاحتراف 2026 | تعلم واجهة فيجما الجزء الثاني",
+          "youtubeId": "JOUcTCl4Ad4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=JOUcTCl4Ad4",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 43,
+          "durationSeconds": 2554,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 14
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-p_i-mUsb8nk",
+          "title": "الحلقة الرابعة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام النصوص Typography باحترافيه",
+          "youtubeId": "p_i-mUsb8nk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=p_i-mUsb8nk",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 29,
+          "durationSeconds": 1721,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 15
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-XCiFT9gEmoo",
+          "title": "الحلقة الخامسة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام الالوان Colors باحترافيه",
+          "youtubeId": "XCiFT9gEmoo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XCiFT9gEmoo",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 16,
+          "durationSeconds": 979,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 16
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-swo9bRDPLb8",
+          "title": "الحلقة السادسة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام التآثيرات Effects  باحترافيه",
+          "youtubeId": "swo9bRDPLb8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=swo9bRDPLb8",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 18,
+          "durationSeconds": 1072,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 17
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-qkgI9XtfSdU",
+          "title": "الحلقة السابعة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام Sections لتسليم المبرمج الشغل",
+          "youtubeId": "qkgI9XtfSdU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qkgI9XtfSdU",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 8,
+          "durationSeconds": 487,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 18
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-aQtJAtNy1DU",
+          "title": "الحلقة الثامنه من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام Groups وايه مميزاته",
+          "youtubeId": "aQtJAtNy1DU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=aQtJAtNy1DU",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 4,
+          "durationSeconds": 255,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 19
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-Tcm9-lPP8Fo",
+          "title": "الحلقة التاسعة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  بدايه استخدام ال Auto Layout",
+          "youtubeId": "Tcm9-lPP8Fo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Tcm9-lPP8Fo",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 28,
+          "durationSeconds": 1709,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 20
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "ui-systems-yt-Y9rgIyJlBDc",
+          "title": "الحلقة العاشرة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام ال Auto Layout الجزء الثاني",
+          "youtubeId": "Y9rgIyJlBDc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Y9rgIyJlBDc",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 38,
+          "durationSeconds": 2261,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "playlistTitle": "كورس تعلم الـ UI Design و Figma من الصفر للاحتراف مجانا 2026",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKwnM6uN4NXhfpU8L7XvtDEv",
+            "originalPosition": 21
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "ui-systems-q1",
+            "text": "Two status chips differ only in hue. What change preserves the distinction when hue is hard to perceive?",
+            "options": [
+              "Add distinct status labels",
+              "Use closer hues",
+              "Remove the chip text",
+              "Increase saturation alone"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "1SfKlnZxdNw",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الرابعه كل حاجه محتاج تعرفها عن الالوان Color"
+          },
+          {
+            "id": "ui-systems-q-307a63b80e",
+            "text": "Text on a photograph is difficult to read over highlights. Which edit addresses the cause?",
+            "options": [
+              "Add a backing surface with reliable contrast",
+              "Use a similar hue at the same lightness",
+              "Tighten letter spacing alone",
+              "Brighten the highlights further"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "1SfKlnZxdNw",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الرابعه كل حاجه محتاج تعرفها عن الالوان Color"
+          },
+          {
+            "id": "ui-systems-q2",
+            "text": "A screen has several paragraphs and brief section headings. What makes the text easier to scan?",
+            "options": [
+              "Set every line to the same size and weight",
+              "Alternate typefaces for every line",
+              "Set every line in the boldest weight",
+              "Use consistent heading and body styles with distinct visual hierarchy"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "IgcyqReaUb8",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الخامسة كل حاجه محتاج تعرفها عن النصوص Typography"
+          },
+          {
+            "id": "ui-systems-q-0f18794f7a",
+            "text": "How should body typefaces be compared for a dense reading view?",
+            "options": [
+              "Compare only capital letters",
+              "Count the fonts in each family",
+              "Compare legibility at the intended size and line length",
+              "Pick the one that looks strongest at poster size"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "IgcyqReaUb8",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الخامسة كل حاجه محتاج تعرفها عن النصوص Typography"
+          },
+          {
+            "id": "ui-systems-q3",
+            "text": "A label belongs to one of two nearby controls. Which spacing choice makes its relationship clearer?",
+            "options": [
+              "Set the label exactly halfway between controls",
+              "Space the label farther from its control than from the next section",
+              "Place the label closer to its own control",
+              "Vary every gap randomly"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "kr7ExgMWmAY",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السادسة كل حاجه  عن المسافات UI Spacing"
+          },
+          {
+            "id": "ui-systems-q-a241c7ef7a",
+            "text": "How should spacing distinguish related controls from separate sections?",
+            "options": [
+              "Use smaller gaps within groups and larger gaps between groups",
+              "Use one equally small gap everywhere",
+              "Change alignment for every item",
+              "Reverse the relative gaps"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "kr7ExgMWmAY",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السادسة كل حاجه  عن المسافات UI Spacing"
+          },
+          {
+            "id": "ui-systems-q-ab43cc4971",
+            "text": "Three cards have equal priority. Which layout reinforces that relationship?",
+            "options": [
+              "Center them on unrelated axes",
+              "Change the gutter between every pair",
+              "Use common grid alignment, widths and gutters",
+              "Assign widths by heading length"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "gJ5SHjWMTyE",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السابعة كل حاجه عن الـ UI Layout الجزء الاول"
+          },
+          {
+            "id": "ui-systems-q-7fad103f4a",
+            "text": "How can a wide booking layout adapt to a narrow screen?",
+            "options": [
+              "Clip the summary column",
+              "Overlay the summary on the form",
+              "Make all copy very small",
+              "Stack controls and summary in a meaningful order"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "nHRcr2NivzU",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السابعة كل حاجه عن الـ UI Layout الجزء الثاني"
+          },
+          {
+            "id": "ui-systems-q-f79ab8c220",
+            "text": "The primary action is frequently missed beside an equally prominent secondary action. What should change?",
+            "options": [
+              "Increase both buttons equally",
+              "Add a duplicate primary action",
+              "Decorate the space beside both buttons",
+              "Emphasize the primary action visually"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "rxOvJsjuGIA",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السابعة كل حاجه عن الـ UI Layout الجزء الثالث"
+          },
+          {
+            "id": "ui-systems-q4",
+            "text": "A team is unsure whether checkout should be one screen or several. What should its first wireframes emphasize?",
+            "options": [
+              "The final brand illustration style",
+              "The steps, content order, and decisions on each screen",
+              "Exact production shadows",
+              "Final photo treatments"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "4eh8iMcjgXs",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الثامنة كل حاجه عن الـ Wireframes وامتي تستخدمه!"
+          },
+          {
+            "id": "ui-systems-q-088aebbdfb",
+            "text": "What should an appointment-picker wireframe show when there are no slots?",
+            "options": [
+              "A no-availability state and the next useful action",
+              "Only a sample successful booking",
+              "Only final colors for the slots",
+              "Only the same blank layout without guidance"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "4eh8iMcjgXs",
+            "videoTitle": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الثامنة كل حاجه عن الـ Wireframes وامتي تستخدمه!"
+          },
+          {
+            "id": "ui-systems-q-a2f79f7979",
+            "text": "Where can a selected Figma frame’s width be set precisely?",
+            "options": [
+              "The layers search field",
+              "The file-name control",
+              "Its design properties",
+              "The comment composer"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "JOUcTCl4Ad4",
+            "videoTitle": "الحلقة الثالثة من  كورس تعلم Figma من الصفر للاحتراف 2026 | تعلم واجهة فيجما الجزء الثاني"
+          },
+          {
+            "id": "ui-systems-q5",
+            "text": "What is the practical benefit of reusing a Figma text style for all section headings?",
+            "options": [
+              "A change to the shared style can propagate to instances that use it",
+              "It automatically translates the text",
+              "Each heading becomes a linked prototype screen",
+              "It forces all heading content to be identical"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "p_i-mUsb8nk",
+            "videoTitle": "الحلقة الرابعة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام النصوص Typography باحترافيه"
+          },
+          {
+            "id": "ui-systems-q6",
+            "text": "A product’s primary action color must change across many screens. What reduces the chance of missing a screen?",
+            "options": [
+              "Recolor only the first screen",
+              "Update the shared color style used by those actions",
+              "Group all screen backgrounds",
+              "Give each button an unrelated hex value"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "XCiFT9gEmoo",
+            "videoTitle": "الحلقة الخامسة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام الالوان Colors باحترافيه"
+          },
+          {
+            "id": "ui-systems-q-3ac0adeef5",
+            "text": "Why might a floating menu use a subtle shadow?",
+            "options": [
+              "To replace contrast checks",
+              "To make labels wrap",
+              "To enforce grid alignment",
+              "To distinguish the raised surface from content behind it"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "swo9bRDPLb8",
+            "videoTitle": "الحلقة السادسة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام التآثيرات Effects  باحترافيه"
+          },
+          {
+            "id": "ui-systems-q7",
+            "text": "What is a useful handoff treatment for desktop and mobile variants within the same Figma file?",
+            "options": [
+              "Name every frame Screen",
+              "Leave old and current variants interleaved",
+              "Export one crop that hides variant labels",
+              "Group and label each variant in a clearly named section"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "qkgI9XtfSdU",
+            "videoTitle": "الحلقة السابعة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام Sections لتسليم المبرمج الشغل"
+          },
+          {
+            "id": "ui-systems-q-d4a0b61fd2",
+            "text": "What can grouping layers in Figma help you do?",
+            "options": [
+              "Rasterize the selected content",
+              "Move related layers together while keeping them editable",
+              "Automatically apply responsive spacing",
+              "Publish all layers as shared components"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "aQtJAtNy1DU",
+            "videoTitle": "الحلقة الثامنه من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام Groups وايه مميزاته"
+          },
+          {
+            "id": "ui-systems-q8",
+            "text": "A button needs to grow when its label gets longer. Which Figma setup helps?",
+            "options": [
+              "A fixed-width frame with text clipped",
+              "Auto layout with content-driven width and horizontal padding",
+              "A button background unrelated to the label bounds",
+              "A flattened image of the button"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "Tcm9-lPP8Fo",
+            "videoTitle": "الحلقة التاسعة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  بدايه استخدام ال Auto Layout"
+          },
+          {
+            "id": "ui-systems-q-ccb7abfd47",
+            "text": "An Auto Layout list needs consistent vertical gaps after new items are inserted. What should control them?",
+            "options": [
+              "Each label’s line height",
+              "Canvas zoom",
+              "The parent’s spacing between items",
+              "Each row’s shadow offset"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "Tcm9-lPP8Fo",
+            "videoTitle": "الحلقة التاسعة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  بدايه استخدام ال Auto Layout"
+          },
+          {
+            "id": "ui-systems-q-15387daa01",
+            "text": "A Figma Auto Layout child should span a parent with a defined width. Which horizontal sizing fits?",
+            "options": [
+              "Hug contents",
+              "Fill container",
+              "A fixed width equal to the shortest label",
+              "Absolute positioning without constraints"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "Y9rgIyJlBDc",
+            "videoTitle": "الحلقة العاشرة من  كورس تعلم Figma من الصفر للاحتراف 2026 |  استخدام ال Auto Layout الجزء الثاني"
+          }
+        ]
+      },
+      "project": {
+        "title": "Appointment Booking App — Interface Design",
+        "description": "Wireframe the booking flow, then design and organize mobile and wider-screen variants in Figma with reusable visual styles."
+      }
+    },
+    {
+      "id": "design-professional-practice",
+      "order": 3,
+      "title": "Develop Yourself as a UI/UX Designer",
+      "goal": "Present design work and plan professional development.",
+      "estimatedHours": 4.84,
+      "videos": [
+        {
+          "id": "design-professional-practice-yt-_1gtzDMdIOQ",
+          "title": "ازاي تميز نفسك عن باقي الـ UX/UI Designers",
+          "youtubeId": "_1gtzDMdIOQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_1gtzDMdIOQ",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 15,
+          "durationSeconds": 929,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 1
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-t9Nx8EHG1Ls",
+          "title": "ازاي تختار الكورس المناسب في مجال الـ UX/UI Design",
+          "youtubeId": "t9Nx8EHG1Ls",
+          "youtubeUrl": "https://www.youtube.com/watch?v=t9Nx8EHG1Ls",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 14,
+          "durationSeconds": 828,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 2
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-pt7R0UJQzwU",
+          "title": "اكبر المشاكل الي بتواجه الـ UX/UI Designers وحلولها",
+          "youtubeId": "pt7R0UJQzwU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pt7R0UJQzwU",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 13,
+          "durationSeconds": 757,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 3
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-Rl88hHD-BHs",
+          "title": "لو كنت هبدء من جديد في مجال الـ UX/UI Design هبدء ازاي؟",
+          "youtubeId": "Rl88hHD-BHs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Rl88hHD-BHs",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 21,
+          "durationSeconds": 1277,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 4
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-XyIMxz3giR4",
+          "title": "هل الشهادات مهمة في مجال الـ UX/UI Design?",
+          "youtubeId": "XyIMxz3giR4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XyIMxz3giR4",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 5,
+          "durationSeconds": 310,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 5
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt--ogsHCR1qFg",
+          "title": "ازاي تسعر شغلك كـ فري لانسر ولو هتشتغل في شركه ازاي ترد علي سؤال المرتب في مجال الـ UX/UI Design",
+          "youtubeId": "-ogsHCR1qFg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-ogsHCR1qFg",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 35,
+          "durationSeconds": 2120,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 6
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-uXKjmx14POs",
+          "title": "هل قراءة الكتب مهمة في تعلم مجال الـ UX/UI Design",
+          "youtubeId": "uXKjmx14POs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uXKjmx14POs",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 10,
+          "durationSeconds": 579,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 7
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-7-J5hVAt73U",
+          "title": "ازاي تتعلم مجال ال UX/UI Design من الصفر وهل فيه مستقبل وفرص شغل في مصر وبره مصر وايه هيا المرتبات",
+          "youtubeId": "7-J5hVAt73U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7-J5hVAt73U",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 25,
+          "durationSeconds": 1519,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 8
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-bH3xrEVlh2w",
+          "title": "قصتي وازاي اتعلمت واشتغلت بره مصر في مجال ال UX/UI Design",
+          "youtubeId": "bH3xrEVlh2w",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bH3xrEVlh2w",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 17,
+          "durationSeconds": 1024,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 9
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-C-rXRmYodgo",
+          "title": "ايه المشاكل والتحديات الي هتواجهك في اول سنة شغل ليك كـ UX/UI Designer وازاي تحلها",
+          "youtubeId": "C-rXRmYodgo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=C-rXRmYodgo",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 28,
+          "durationSeconds": 1654,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 10
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-uWrkzW-FbSY",
+          "title": "ازاي تبني سي في حتي لو مش اشتغلت في شركه قبل كده | UX/UI Resume Tips & Free Template",
+          "youtubeId": "uWrkzW-FbSY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uWrkzW-FbSY",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "inferred from Arabic course and description context",
+          "durationMin": 18,
+          "durationSeconds": 1064,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 11
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-m0vCxVJnHRw",
+          "title": "Product Design Roadmap 2023 - مسار تعلم Product Design كامل",
+          "youtubeId": "m0vCxVJnHRw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=m0vCxVJnHRw",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 4,
+          "durationSeconds": 269,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 12
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-Jrne1oH5YIc",
+          "title": "ازاي تشتغل في مجال UX/UI Design",
+          "youtubeId": "Jrne1oH5YIc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Jrne1oH5YIc",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 14,
+          "durationSeconds": 852,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 13
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-95LL2zFCimM",
+          "title": "٦ اخطاء في البورتفليو والسي في  بتبعدك عن اول وظيفه ليك كـ UX/UI Designer",
+          "youtubeId": "95LL2zFCimM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=95LL2zFCimM",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 15,
+          "durationSeconds": 905,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 14
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-jmkxThf9_pY",
+          "title": "٤ نصايح هطور منك جدا كـ UX/UI Designer  سواء شغال في شركه او فري لانسر",
+          "youtubeId": "jmkxThf9_pY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jmkxThf9_pY",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 9,
+          "durationSeconds": 548,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 15
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-mgB6PVuj2kQ",
+          "title": "ازاي الشركات العربيه والغربيه بتوظف UX/UI Designer من تجربتي",
+          "youtubeId": "mgB6PVuj2kQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mgB6PVuj2kQ",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 15,
+          "durationSeconds": 913,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 16
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt--Bs3hA5CBTQ",
+          "title": "ازاي تعمل حساب علي لينكد ان يجيبلك شغل | How to maximize your Linkedin Account",
+          "youtubeId": "-Bs3hA5CBTQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-Bs3hA5CBTQ",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 24,
+          "durationSeconds": 1468,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 17
+          },
+          "selectionStatus": "core"
+        },
+        {
+          "id": "design-professional-practice-yt-Xz1GZ3c0R30",
+          "title": "اخطاء بنقع فيها اول لما بندخل الشركه",
+          "youtubeId": "Xz1GZ3c0R30",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Xz1GZ3c0R30",
+          "channel": "Ehab Fayez",
+          "language": "ar",
+          "languageStatus": "yt-dlp per-video metadata",
+          "durationMin": 7,
+          "durationSeconds": 396,
+          "availability": "public",
+          "embeddabilityStatus": "Embeddable per YouTube player metadata",
+          "source": {
+            "type": "playlist",
+            "playlistId": "PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "playlistTitle": "ازاي تطور من نفسك كـ UX/UI Designer",
+            "playlistUrl": "https://www.youtube.com/playlist?list=PLjzhiGLyugKzB_pAKBapI6ZQscVe9bbX6",
+            "originalPosition": 18
+          },
+          "selectionStatus": "core"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "design-professional-practice-q-155bbb4a01",
+            "text": "What helps a reviewer distinguish a candidate’s design approach?",
+            "options": [
+              "A generic case-study template",
+              "A larger device mockup",
+              "A specific decision and the evidence behind it",
+              "A longer list of tools"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "_1gtzDMdIOQ",
+            "videoTitle": "ازاي تميز نفسك عن باقي الـ UX/UI Designers"
+          },
+          {
+            "id": "design-professional-practice-q-4e6728d3e8",
+            "text": "A designer wants to improve interviewing. How should they compare courses?",
+            "options": [
+              "Choose by number of modules alone",
+              "Compare only the tools listed",
+              "Compare interview objectives, practice and feedback",
+              "Choose by certificate appearance"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "t9Nx8EHG1Ls",
+            "videoTitle": "ازاي تختار الكورس المناسب في مجال الـ UX/UI Design"
+          },
+          {
+            "id": "design-professional-practice-q1",
+            "text": "What gives a hiring team direct evidence of a designer’s decision-making?",
+            "options": [
+              "A list of course certificates alone",
+              "A case study that explains decisions and their outcomes",
+              "A job title without work samples",
+              "A page of tool logos"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "XyIMxz3giR4",
+            "videoTitle": "هل الشهادات مهمة في مجال الـ UX/UI Design?"
+          },
+          {
+            "id": "design-professional-practice-q2",
+            "text": "A freelance client requests another round of work outside the agreed scope. What is the clearest response?",
+            "options": [
+              "Describe the scope change and agree on its fee and timeline before proceeding",
+              "Start immediately and reveal the charge at the end",
+              "Promise every future round at the same price regardless of scope",
+              "Remove earlier deliverables without discussion"
+            ],
+            "kind": "practical",
+            "difficulty": "foundation",
+            "videoRef": "-ogsHCR1qFg",
+            "videoTitle": "ازاي تسعر شغلك كـ فري لانسر ولو هتشتغل في شركه ازاي ترد علي سؤال المرتب في مجال الـ UX/UI Design"
+          },
+          {
+            "id": "design-professional-practice-q-49aefbf7bb",
+            "text": "Two briefs have the same screen count and different research needs. What should the quote consider?",
+            "options": [
+              "The same effort estimate for both briefs",
+              "Each brief’s work, deliverables and revision assumptions",
+              "Only the software price",
+              "A universal price based on screen count"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "-ogsHCR1qFg",
+            "videoTitle": "ازاي تسعر شغلك كـ فري لانسر ولو هتشتغل في شركه ازاي ترد علي سؤال المرتب في مجال الـ UX/UI Design"
+          },
+          {
+            "id": "design-professional-practice-q-c4ee1d1017",
+            "text": "Stakeholders give conflicting requirements. What is a useful first step?",
+            "options": [
+              "Build two final flows without telling anyone",
+              "Follow the last request immediately",
+              "Record the conflict and clarify the decision together",
+              "Choose the easiest requirement to draw"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "C-rXRmYodgo",
+            "videoTitle": "ايه المشاكل والتحديات الي هتواجهك في اول سنة شغل ليك كـ UX/UI Designer وازاي تحلها"
+          },
+          {
+            "id": "design-professional-practice-q3",
+            "text": "Which résumé entry is strongest for a designer whose experience comes from independent projects?",
+            "options": [
+              "A software list with no description of projects",
+              "An invented job title at the client’s company",
+              "A claim of leading a team that did not exist",
+              "A truthful project entry describing their role, decisions, and verifiable outcomes"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "uWrkzW-FbSY",
+            "videoTitle": "ازاي تبني سي في حتي لو مش اشتغلت في شركه قبل كده | UX/UI Resume Tips & Free Template"
+          },
+          {
+            "id": "design-professional-practice-q-889a3eebeb",
+            "text": "Which résumé entry is specific and supportable for an independent designer?",
+            "options": [
+              "Used design software without describing any work",
+              "Raised retention by 50% without collecting retention data",
+              "Managed an enterprise team on a solo project",
+              "Revised a booking flow after five documented practice sessions"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "uWrkzW-FbSY",
+            "videoTitle": "ازاي تبني سي في حتي لو مش اشتغلت في شركه قبل كده | UX/UI Resume Tips & Free Template"
+          },
+          {
+            "id": "design-professional-practice-q4",
+            "text": "A portfolio includes screenshots from a team project. Which addition helps an interviewer assess the candidate fairly?",
+            "options": [
+              "Identify which decisions and deliverables the candidate owned",
+              "Claim every team deliverable as individual work",
+              "Remove context about the project",
+              "Replace the work with generic stock images"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "95LL2zFCimM",
+            "videoTitle": "٦ اخطاء في البورتفليو والسي في  بتبعدك عن اول وظيفه ليك كـ UX/UI Designer"
+          },
+          {
+            "id": "design-professional-practice-q-f710282f5a",
+            "text": "How should a portfolio handle a launched project with no reliable outcome metrics?",
+            "options": [
+              "State the original target as achieved",
+              "Show decisions, known findings and what was measured",
+              "Present an adoption estimate as observed fact",
+              "Remove every trace of the design reasoning"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "95LL2zFCimM",
+            "videoTitle": "٦ اخطاء في البورتفليو والسي في  بتبعدك عن اول وظيفه ليك كـ UX/UI Designer"
+          },
+          {
+            "id": "design-professional-practice-q-d438587a37",
+            "text": "Which LinkedIn update makes relevant work easier to evaluate?",
+            "options": [
+              "Link a case study and accurately describe your contribution",
+              "Use a broad title and remove work samples",
+              "List skills you have never used",
+              "Replace projects with generic endorsements"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "-Bs3hA5CBTQ",
+            "videoTitle": "ازاي تعمل حساب علي لينكد ان يجيبلك شغل | How to maximize your Linkedin Account"
+          },
+          {
+            "id": "design-professional-practice-q-5b020bbaa3",
+            "text": "A new teammate says a flow is confusing. What question makes that feedback useful?",
+            "options": [
+              "Can you approve the current flow anyway?",
+              "Should the colors all change?",
+              "Which design tool do you prefer?",
+              "Which step caused confusion and what did you expect there?"
+            ],
+            "kind": "practical",
+            "difficulty": "applied",
+            "videoRef": "Xz1GZ3c0R30",
+            "videoTitle": "اخطاء بنقع فيها اول لما بندخل الشركه"
+          }
+        ]
+      },
+      "project": {
+        "title": "Appointment Booking App — Portfolio Case Study",
+        "description": "Turn the booking work into a portfolio case study and write a résumé entry describing your contribution."
+      }
+    }
+  ],
+  "roadmapVersion": "ui-ux-approved-curriculum-v1"
+}

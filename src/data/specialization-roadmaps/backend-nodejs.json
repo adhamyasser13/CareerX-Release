@@ -1,0 +1,643 @@
+{
+  "id": "backend-nodejs",
+  "title": "Node.js Backend",
+  "level": "beginner",
+  "description": "Node.js Backend",
+  "prerequisites": "Basic JavaScript including functions and async concepts; basic HTML for EJS.",
+  "coverageNotes": "Express/EJS, MongoDB/Mongoose, CRUD, router/MVC and a Render example are visible. Event-loop depth, distinct JSON REST conventions, auth, automated testing, TypeScript, NestJS and real-time features are unverified. Render free-tier details may have changed.",
+  "stages": [
+    {
+      "id": "node-mongo",
+      "order": 1,
+      "title": "Express setup and MongoDB",
+      "goal": "Set up the application and save and read MongoDB records.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 4.61,
+      "videos": [
+        {
+          "id": "lesson-IXLhZ9cFS0E",
+          "title": "شرح node js -  المقدمة",
+          "youtubeId": "IXLhZ9cFS0E",
+          "youtubeUrl": "https://www.youtube.com/watch?v=IXLhZ9cFS0E",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 255,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-vvD5h7yLi1g",
+          "title": "node js express full course #2 project setup",
+          "youtubeId": "vvD5h7yLi1g",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vvD5h7yLi1g",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 844,
+          "durationMin": 14,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-bpxpnKVs6Rg",
+          "title": "node js express full course #3  Connect to a MongoDB Database Using Node.js",
+          "youtubeId": "bpxpnKVs6Rg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bpxpnKVs6Rg",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 985,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-umiCQvr97nc",
+          "title": "node js express full course #4  How to Save Data to MongoDB with Node.js",
+          "youtubeId": "umiCQvr97nc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=umiCQvr97nc",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1747,
+          "durationMin": 29,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-9609FNDOKqY",
+          "title": "node js express full course #5 Read Data from MongoDB",
+          "youtubeId": "9609FNDOKqY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9609FNDOKqY",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1360,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-n1Ejp2gyXrg",
+          "title": "node js express full course #6 How to auto-reload files in Node.js",
+          "youtubeId": "n1Ejp2gyXrg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=n1Ejp2gyXrg",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 616,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 6
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-nodejs.node-mongo.q01",
+            "text": "Where does Node.js run the JavaScript for an Express server?",
+            "options": [
+              "In a server-side JavaScript runtime",
+              "In the HTML template renderer only",
+              "In the visitor's browser tab",
+              "In the MongoDB query engine"
+            ],
+            "videoRef": "IXLhZ9cFS0E",
+            "kind": "conceptual",
+            "videoTitle": "شرح node js -  المقدمة"
+          },
+          {
+            "id": "backend-nodejs.node-mongo.q02",
+            "text": "Which installation command adds Express as a project dependency?",
+            "options": [
+              "node install express",
+              "npm run express",
+              "npm install express",
+              "npm init express"
+            ],
+            "videoRef": "vvD5h7yLi1g",
+            "kind": "practical",
+            "videoTitle": "node js express full course #2 project setup"
+          },
+          {
+            "id": "backend-nodejs.node-mongo.q03",
+            "text": "A MongoDB URI points to localhost, but no MongoDB service is running there. What should you do first?",
+            "options": [
+              "Increase the number of schema fields",
+              "Start the intended database or use its correct reachable URI",
+              "Change the name of the Express router",
+              "Add an EJS view"
+            ],
+            "videoRef": "bpxpnKVs6Rg",
+            "kind": "debugging",
+            "videoTitle": "node js express full course #3  Connect to a MongoDB Database Using Node.js"
+          },
+          {
+            "id": "backend-nodejs.node-mongo.q04",
+            "text": "Where should a deployed app receive a MongoDB URI that contains credentials?",
+            "options": [
+              "A public client JavaScript file",
+              "An EJS page footer",
+              "A checked-in example configuration with live credentials",
+              "A private environment variable"
+            ],
+            "videoRef": "bpxpnKVs6Rg",
+            "kind": "best-practice",
+            "videoTitle": "node js express full course #3  Connect to a MongoDB Database Using Node.js"
+          },
+          {
+            "id": "backend-nodejs.node-mongo.q05",
+            "text": "What happens after a valid new Mongoose document's save operation completes successfully?",
+            "options": [
+              "Its schema is deleted",
+              "The document is persisted in its collection",
+              "Its database connection is replaced",
+              "All old documents are duplicated"
+            ],
+            "videoRef": "umiCQvr97nc",
+            "kind": "code-interpretation",
+            "videoTitle": "node js express full course #4  How to Save Data to MongoDB with Node.js"
+          },
+          {
+            "id": "backend-nodejs.node-mongo.q06",
+            "text": "Why await a database save before sending a success response?",
+            "options": [
+              "await turns a document into HTML",
+              "The process switches to a new collection",
+              "The result or failure of the write is known first",
+              "The database skips validation"
+            ],
+            "videoRef": "umiCQvr97nc",
+            "kind": "code-interpretation",
+            "videoTitle": "node js express full course #4  How to Save Data to MongoDB with Node.js"
+          },
+          {
+            "id": "backend-nodejs.node-mongo.q07",
+            "text": "What shape normally comes from awaiting Model.find({})?",
+            "options": [
+              "A count of schema fields",
+              "A Boolean indicating collection existence",
+              "One document selected by ID",
+              "An array of matching documents"
+            ],
+            "videoRef": "9609FNDOKqY",
+            "kind": "conceptual",
+            "videoTitle": "node js express full course #5 Read Data from MongoDB"
+          },
+          {
+            "id": "backend-nodejs.node-mongo.q08",
+            "text": "You edited a server file, but the old process still responds. What is a file watcher such as nodemon used for here?",
+            "options": [
+              "Restarting the server process when a watched file changes",
+              "Refreshing a browser tab on all clients",
+              "Updating dependencies to their latest versions",
+              "Rebuilding the MongoDB data automatically"
+            ],
+            "videoRef": "n1Ejp2gyXrg",
+            "kind": "debugging",
+            "videoTitle": "node js express full course #6 How to auto-reload files in Node.js"
+          }
+        ]
+      },
+      "project": {
+        "title": "Express setup and MongoDB",
+        "description": "Create a local notes database and seed and list records."
+      }
+    },
+    {
+      "id": "express-crud",
+      "order": 2,
+      "title": "EJS, route parameters and CRUD",
+      "goal": "Render MongoDB-backed pages and update and delete records.",
+      "prerequisiteStageIds": [
+        "node-mongo"
+      ],
+      "estimatedHours": 7.54,
+      "videos": [
+        {
+          "id": "lesson-YjGPRAl6Qeo",
+          "title": "node js express full course #7 Project setup",
+          "youtubeId": "YjGPRAl6Qeo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YjGPRAl6Qeo",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1189,
+          "durationMin": 20,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-Qns_i2_XBdg",
+          "title": "node js express full course #8 ejs شرح",
+          "youtubeId": "Qns_i2_XBdg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Qns_i2_XBdg",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 2233,
+          "durationMin": 37,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-6D7DyrlxWc4",
+          "title": "node js express full course #9 Send data to database (project)",
+          "youtubeId": "6D7DyrlxWc4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6D7DyrlxWc4",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1368,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-9LseL3exbcA",
+          "title": "node js express full course #10 Get data from database (project)",
+          "youtubeId": "9LseL3exbcA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9LseL3exbcA",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1184,
+          "durationMin": 20,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-XtK1ko57_eI",
+          "title": "node js express full course #11 How to use req.params in express",
+          "youtubeId": "XtK1ko57_eI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XtK1ko57_eI",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1327,
+          "durationMin": 22,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-bCD2xxHnvVY",
+          "title": "node js express full course #12 Mongoose Timestamps  (Date & Time)",
+          "youtubeId": "bCD2xxHnvVY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bCD2xxHnvVY",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1114,
+          "durationMin": 19,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-mR5PoR4muVE",
+          "title": "node js express full course #13 delete data from mongodb using mongoose",
+          "youtubeId": "mR5PoR4muVE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mR5PoR4muVE",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1860,
+          "durationMin": 31,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-lrHlxjL2eRs",
+          "title": "node js express full course #15 update data in mongodb using mongoose",
+          "youtubeId": "lrHlxjL2eRs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lrHlxjL2eRs",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1226,
+          "durationMin": 20,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-brfqvtJs4YY",
+          "title": "node js express full course #16 mongodb query operators   $or",
+          "youtubeId": "brfqvtJs4YY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=brfqvtJs4YY",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1240,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 16
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-nodejs.express-crud.q01",
+            "text": "What does <%= name %> normally do in EJS?",
+            "options": [
+              "Renders raw HTML with no escaping",
+              "Declares an unused local variable",
+              "Executes the value as JavaScript",
+              "Renders the value with HTML escaping"
+            ],
+            "videoRef": "Qns_i2_XBdg",
+            "kind": "code-interpretation",
+            "videoTitle": "node js express full course #8 ejs شرح"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q02",
+            "text": "A view needs a variable named books. What should the route pass as the render locals?",
+            "options": [
+              "{ books: true }",
+              "{ results: \"books\" }",
+              "{ books: results }",
+              "{ view: results }"
+            ],
+            "videoRef": "Qns_i2_XBdg",
+            "kind": "debugging",
+            "videoTitle": "node js express full course #8 ejs شرح"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q03",
+            "text": "An HTML form sends URL-encoded fields but req.body is undefined. What should be registered before the handler?",
+            "options": [
+              "A Mongoose timestamp option",
+              "express.static middleware",
+              "express.urlencoded middleware",
+              "An EJS include"
+            ],
+            "videoRef": "6D7DyrlxWc4",
+            "kind": "debugging",
+            "videoTitle": "node js express full course #9 Send data to database (project)"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q04",
+            "text": "A list page uses a MongoDB query result in EJS. Which operation should happen first?",
+            "options": [
+              "Delete the model before reading it",
+              "Read req.params as the query result",
+              "Render the template before calling the query",
+              "Await the query before rendering its results"
+            ],
+            "videoRef": "9LseL3exbcA",
+            "kind": "practical",
+            "videoTitle": "node js express full course #10 Get data from database (project)"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q05",
+            "text": "For route /books/:id, what is req.params.id when the request path is /books/42?",
+            "options": [
+              "The string \"42\"",
+              "The string \":id\"",
+              "undefined",
+              "The number 42"
+            ],
+            "videoRef": "XtK1ko57_eI",
+            "kind": "code-output",
+            "videoTitle": "node js express full course #11 How to use req.params in express"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q06",
+            "text": "A handler at /books/:id should read both the ID from /books/42 and the sort order from ?sort=title. Which pair should it read?",
+            "options": [
+              "req.params.id and req.query.sort",
+              "req.body.id and req.body.sort",
+              "req.params.id and req.params.sort",
+              "req.query.id and req.params.sort"
+            ],
+            "videoRef": "XtK1ko57_eI",
+            "kind": "debugging",
+            "videoTitle": "node js express full course #11 How to use req.params in express"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q07",
+            "text": "With Mongoose timestamps enabled, which field normally changes when a document is updated?",
+            "options": [
+              "_id",
+              "updatedAt",
+              "The model name",
+              "createdAt"
+            ],
+            "videoRef": "bCD2xxHnvVY",
+            "kind": "practical",
+            "videoTitle": "node js express full course #12 Mongoose Timestamps  (Date & Time)"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q08",
+            "text": "Which method targets deletion by the primary document identifier?",
+            "options": [
+              "Model.deleteMany({})",
+              "Model.findById(id)",
+              "Model.findOneAndUpdate({ _id: id }, {})",
+              "Model.findByIdAndDelete(id)"
+            ],
+            "videoRef": "mR5PoR4muVE",
+            "kind": "practical",
+            "videoTitle": "node js express full course #13 delete data from mongodb using mongoose"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q09",
+            "text": "You call findByIdAndUpdate and need the updated document returned. Which option requests it in Mongoose?",
+            "options": [
+              "{ new: true }",
+              "{ timestamps: true }",
+              "{ lean: true }",
+              "{ upsert: true }"
+            ],
+            "videoRef": "lrHlxjL2eRs",
+            "kind": "practical",
+            "videoTitle": "node js express full course #15 update data in mongodb using mongoose"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q10",
+            "text": "Which update is appropriate when users may edit only a book's title?",
+            "options": [
+              "Allow the request to choose its own editable fields",
+              "Build an update object containing only the permitted title",
+              "Replace the document with unfiltered form data",
+              "Pass the entire submitted body as the update"
+            ],
+            "videoRef": "lrHlxjL2eRs",
+            "kind": "best-practice",
+            "videoTitle": "node js express full course #15 update data in mongodb using mongoose"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q11",
+            "text": "What matches { $or: [{ city: \"Cairo\" }, { active: true }] }?",
+            "options": [
+              "Only active documents in Cairo",
+              "Documents satisfying either condition, including both",
+              "Only documents satisfying exactly one condition",
+              "Only documents with neither field"
+            ],
+            "videoRef": "brfqvtJs4YY",
+            "kind": "code-interpretation",
+            "videoTitle": "node js express full course #16 mongodb query operators   $or"
+          },
+          {
+            "id": "backend-nodejs.express-crud.q12",
+            "text": "Which query structure expresses both active: true and at least one of two cities?",
+            "options": [
+              "Place all three criteria in a $nor array",
+              "Place active beside the two cities inside the same $or array",
+              "Place active and a city $or array at the top level together",
+              "Use an empty $or and put both cities as one value"
+            ],
+            "videoRef": "brfqvtJs4YY",
+            "kind": "practical",
+            "videoTitle": "node js express full course #16 mongodb query operators   $or"
+          }
+        ]
+      },
+      "project": {
+        "title": "EJS, route parameters and CRUD",
+        "description": "Build a rendered notes manager with edit/delete and a filtered listing."
+      }
+    },
+    {
+      "id": "express-mvc",
+      "order": 3,
+      "title": "Routing, MVC and deployment",
+      "goal": "Split handlers into routers and MVC modules and review deployment configuration.",
+      "prerequisiteStageIds": [
+        "express-crud"
+      ],
+      "estimatedHours": 3.67,
+      "videos": [
+        {
+          "id": "lesson-Yxs-ldYh8pk",
+          "title": "node js express full course #18  how to use express router",
+          "youtubeId": "Yxs-ldYh8pk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Yxs-ldYh8pk",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 799,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 18
+        },
+        {
+          "id": "lesson-uoHjKX5cmzY",
+          "title": "node js express full course #19 MVC Node js express MongoDB",
+          "youtubeId": "uoHjKX5cmzY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uoHjKX5cmzY",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 1000,
+          "durationMin": 17,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-Wh8LFBThuW8",
+          "title": "node js express full course #20 How to Deploy a Node.js App to Render.com for Free",
+          "youtubeId": "Wh8LFBThuW8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Wh8LFBThuW8",
+          "channel": "Courses 4 Arab || اتعلم فى ساعة",
+          "channelId": "UCs8PwUcH93uchrEZkB8ltNw",
+          "language": null,
+          "durationSeconds": 615,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLeWmXrh00479LgmvKAdU8WV2nRXqX4ley",
+          "sourcePlaylistPosition": 20
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-nodejs.express-mvc.q01",
+            "text": "A router has GET / and is mounted using app.use(\"/books\", router). Which path reaches it?",
+            "options": [
+              "/books/router",
+              "/books",
+              "/api",
+              "/router"
+            ],
+            "videoRef": "Yxs-ldYh8pk",
+            "kind": "code-interpretation",
+            "videoTitle": "node js express full course #18  how to use express router"
+          },
+          {
+            "id": "backend-nodejs.express-mvc.q02",
+            "text": "What is a practical use for express.Router() in a growing app?",
+            "options": [
+              "Store query results in MongoDB",
+              "Group related routes in a mountable module",
+              "Compile EJS tags outside rendering",
+              "Set deployment secrets in source"
+            ],
+            "videoRef": "Yxs-ldYh8pk",
+            "kind": "practical",
+            "videoTitle": "node js express full course #18  how to use express router"
+          },
+          {
+            "id": "backend-nodejs.express-mvc.q03",
+            "text": "In the usual MVC separation, which part contains the page template?",
+            "options": [
+              "View",
+              "Controller",
+              "Model",
+              "Router middleware"
+            ],
+            "videoRef": "uoHjKX5cmzY",
+            "kind": "conceptual",
+            "videoTitle": "node js express full course #19 MVC Node js express MongoDB"
+          },
+          {
+            "id": "backend-nodejs.express-mvc.q04",
+            "text": "Where should a controller typically get data before choosing what to render?",
+            "options": [
+              "Through the model or data-access layer",
+              "Through the process port number",
+              "From hard-coded template markup",
+              "From CSS custom properties"
+            ],
+            "videoRef": "uoHjKX5cmzY",
+            "kind": "practical",
+            "videoTitle": "node js express full course #19 MVC Node js express MongoDB"
+          },
+          {
+            "id": "backend-nodejs.express-mvc.q05",
+            "text": "The hosting service injects PORT, but the server always listens on 3000. What change lets it use the supplied port?",
+            "options": [
+              "Put the port only in an EJS variable",
+              "Rename the router file to PORT",
+              "Read req.params.PORT when it starts",
+              "Read process.env.PORT with a local fallback"
+            ],
+            "videoRef": "Wh8LFBThuW8",
+            "kind": "debugging",
+            "videoTitle": "node js express full course #20 How to Deploy a Node.js App to Render.com for Free"
+          },
+          {
+            "id": "backend-nodejs.express-mvc.q06",
+            "text": "What should a deployment start command do for an Express app?",
+            "options": [
+              "Run the development file watcher by default",
+              "Open an interactive Node prompt",
+              "Start the production server entry point",
+              "Run a one-time database seed and exit"
+            ],
+            "videoRef": "Wh8LFBThuW8",
+            "kind": "best-practice",
+            "videoTitle": "node js express full course #20 How to Deploy a Node.js App to Render.com for Free"
+          }
+        ]
+      },
+      "project": {
+        "title": "Routing, MVC and deployment",
+        "description": "Refactor the notes app into MVC and prepare a deployment configuration."
+      }
+    }
+  ]
+}

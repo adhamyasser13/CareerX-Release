@@ -1,0 +1,10 @@
+{
+  "profile": "Profile Settings",
+  "appearance": "Appearance",
+  "light": "Light",
+  "dark": "Dark",
+  "system": "System",
+  "systemLight": "System is using Light Mode.",
+  "systemDark": "System is using Dark Mode.",
+  "language": "Language"
+}

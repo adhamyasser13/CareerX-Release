@@ -1,0 +1,1876 @@
+{
+  "id": "networking-ccnp-scor",
+  "title": "CCNP SCOR",
+  "level": "advanced",
+  "description": "CCNP SCOR",
+  "prerequisites": "CCNA-level switching, routing, ACLs and CLI recommended. Identity and virtualization basics help with appliances.",
+  "coverageNotes": "LAN protection and control-plane resilience come before monitoring, identity, firewalls and VPNs. The 350-701 titles support a network infrastructure subset. Endpoint, cloud, content security, automation and blueprint completeness remain unverified.",
+  "stages": [
+    {
+      "id": "security-baseline",
+      "order": 1,
+      "title": "Security fundamentals and LAN defense",
+      "goal": "Explain defensive segmentation and access-layer protection objectives",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 4.25,
+      "prerequisites": "CCNA-level VLANs, DHCP, ARP and IOS",
+      "coverageNotes": "Titles 3–8 combine attack scenarios and mitigations; defensive suitability pending review",
+      "videos": [
+        {
+          "id": "lesson-fCRXx9MotXs",
+          "title": "1- CCNP SCOR 350-701 | Info Security and Cyber Security",
+          "youtubeId": "fCRXx9MotXs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fCRXx9MotXs",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 3759,
+          "durationMin": 63,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-3pRaKQXiElg",
+          "title": "8- CCNP SCOR 350-701 | Protected Ports and Private VLANs",
+          "youtubeId": "3pRaKQXiElg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3pRaKQXiElg",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1611,
+          "durationMin": 27,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-YJ7Q7ybf5Yg",
+          "title": "9- CCNP SCOR 350-701|Storm Control+Port Blocking+Control Plane Rate Limiting+Resilient configuration",
+          "youtubeId": "YJ7Q7ybf5Yg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YJ7Q7ybf5Yg",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 759,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 10
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-scor.security-baseline.q01",
+            "text": "Which objective protects a configuration against unauthorized modification?",
+            "options": [
+              "Integrity",
+              "Availability",
+              "Confidentiality",
+              "Accounting"
+            ],
+            "videoRef": "fCRXx9MotXs"
+          },
+          {
+            "id": "networking-ccnp-scor.security-baseline.q02",
+            "text": "Which security objective does a redundant maintenance path primarily support?",
+            "options": [
+              "Confidentiality",
+              "Attribution",
+              "Authentication",
+              "Availability"
+            ],
+            "videoRef": "fCRXx9MotXs"
+          },
+          {
+            "id": "networking-ccnp-scor.security-baseline.q03",
+            "text": "How should a proposed trust boundary be validated?",
+            "options": [
+              "Test approved flows alone",
+              "Test each device's local loopback",
+              "Compare management hostnames",
+              "Test representative approved and prohibited flows"
+            ],
+            "videoRef": "fCRXx9MotXs"
+          },
+          {
+            "id": "networking-ccnp-scor.security-baseline.q04",
+            "text": "Which benefit does a separate management network provide?",
+            "options": [
+              "Makes all clients administrators",
+              "Limits who can reach administrative interfaces",
+              "Encrypts traffic by itself",
+              "Replaces operator authentication"
+            ],
+            "videoRef": "fCRXx9MotXs"
+          },
+          {
+            "id": "networking-ccnp-scor.security-baseline.q05",
+            "text": "In one VLAN on a Cisco switch, which destination can a protected port normally reach at Layer 2?",
+            "options": [
+              "Another local protected port",
+              "A port in any unrelated VLAN",
+              "A port that is shut down",
+              "An eligible unprotected port"
+            ],
+            "videoRef": "3pRaKQXiElg"
+          },
+          {
+            "id": "networking-ccnp-scor.security-baseline.q06",
+            "text": "Which private VLAN port commonly attaches the shared gateway?",
+            "options": [
+              "Isolated host",
+              "Community host",
+              "Promiscuous",
+              "Console"
+            ],
+            "videoRef": "3pRaKQXiElg"
+          },
+          {
+            "id": "networking-ccnp-scor.security-baseline.q07",
+            "text": "How do private VLAN community hosts differ from isolated hosts?",
+            "options": [
+              "Community hosts cannot reach a gateway",
+              "Isolated hosts always reach each other directly",
+              "Same-community hosts can talk at Layer 2",
+              "Community hosts require separate physical switches"
+            ],
+            "videoRef": "3pRaKQXiElg"
+          },
+          {
+            "id": "networking-ccnp-scor.security-baseline.q08",
+            "text": "What does traffic storm control limit?",
+            "options": [
+              "Every route advertisement throughout a WAN",
+              "Selected high-volume Layer 2 traffic classes",
+              "Administrator password lifetime",
+              "TLS certificate enrollment requests"
+            ],
+            "videoRef": "YJ7Q7ybf5Yg"
+          },
+          {
+            "id": "networking-ccnp-scor.security-baseline.q09",
+            "text": "What is useful for setting a storm-control threshold?",
+            "options": [
+              "Normal usage and legitimate peaks",
+              "Only the interface label",
+              "The local operator's privileges",
+              "The network's longest DNS name"
+            ],
+            "videoRef": "YJ7Q7ybf5Yg"
+          },
+          {
+            "id": "networking-ccnp-scor.security-baseline.q10",
+            "text": "What gives a switch policy test a clear expected outcome?",
+            "options": [
+              "An unannotated topology diagram alone",
+              "Documented intended port behavior",
+              "The size of the configuration file",
+              "The software license name"
+            ],
+            "videoRef": "YJ7Q7ybf5Yg"
+          }
+        ]
+      },
+      "project": {
+        "title": "Security fundamentals and LAN defense lab",
+        "description": "Validate an approved-port policy and compare reachability between protected segments. Objective. Explain defensive segmentation and access-layer protection objectives. Expected deliverables. Control matrix, policy inventory and benign connectivity evidence. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. CCNA-level VLANs, DHCP, ARP and IOS. Isolated authorized lab using disposable assets and benign test traffic."
+      },
+      "optionalVideos": [
+        {
+          "id": "optional-rwe_TnOoayM",
+          "title": "03-CCNA Security 640-554 (Network Foundation Protection) By Eng-Ahmed Sultan | Arabic",
+          "youtubeId": "rwe_TnOoayM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rwe_TnOoayM",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 974,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLLlr6jKKdyK3xfwHtLwxcTEUC4xVrIB-M",
+          "sourcePlaylistPosition": 3,
+          "sharedLessonId": "foundation-networking-network-protection-v1",
+          "timing": "After SCOR position 2",
+          "prerequisites": "Basic switching, routing and security concepts"
+        }
+      ]
+    },
+    {
+      "id": "resilient-control-plane",
+      "order": 2,
+      "title": "Spanning tree and control-plane safeguards",
+      "goal": "Explain control-plane safeguards and verify a defensive baseline",
+      "prerequisiteStageIds": [
+        "security-baseline"
+      ],
+      "estimatedHours": 4.75,
+      "prerequisites": "STP, routing protocol basics and LAN defense",
+      "coverageNotes": "Legacy STP optimization is optional; hardware-specific CoPP support varies",
+      "videos": [
+        {
+          "id": "lesson--Os7p1R4uRw",
+          "title": "10- CCNP SCOR 350-701 | STP Convergence Optimization(Port Fast)",
+          "youtubeId": "-Os7p1R4uRw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-Os7p1R4uRw",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1435,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-4q68zgtTrHI",
+          "title": "12- CCNP SCOR 350-701 | STP Filters(BPDUGuard+BPDU Filter+Root Guard)",
+          "youtubeId": "4q68zgtTrHI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4q68zgtTrHI",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1114,
+          "durationMin": 19,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-ZHRsnu6PkDo",
+          "title": "13- CCNP SCOR 350-701 | STP Loop Prevention(Loop Guard+UDLD)",
+          "youtubeId": "ZHRsnu6PkDo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ZHRsnu6PkDo",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1094,
+          "durationMin": 18,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-_or-yB3R6e0",
+          "title": "15- CCNP SCOR 350-701 | Routing Protocols Authentication and Passive Interfaces",
+          "youtubeId": "_or-yB3R6e0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_or-yB3R6e0",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2321,
+          "durationMin": 39,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-aDB6otUg1EA",
+          "title": "16- CCNP SCOR 350-701 | CoPP",
+          "youtubeId": "aDB6otUg1EA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=aDB6otUg1EA",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1050,
+          "durationMin": 18,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 17
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q01",
+            "text": "Why avoid declaring an ordinary redundant uplink as a single-host PortFast edge?",
+            "options": [
+              "It changes the IP address family",
+              "It removes all interface addressing",
+              "It permanently stops every frame",
+              "Immediate forwarding can create a transient loop"
+            ],
+            "videoRef": "-Os7p1R4uRw"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q02",
+            "text": "How can a lab isolate the effect of one uplink failure?",
+            "options": [
+              "Change all uplinks and traffic endpoints",
+              "Test only a local loopback",
+              "Restart the entire topology first",
+              "Disable one planned link and retest the same flow"
+            ],
+            "videoRef": "-Os7p1R4uRw"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q03",
+            "text": "A guarded edge port becomes err-disabled just after a test switch is connected. What should be checked before recovering it?",
+            "options": [
+              "Whether an IP route was added on the client",
+              "Whether the attached switch sent an unexpected BPDU",
+              "Whether the switch clocks disagree",
+              "Whether the interface was renamed"
+            ],
+            "videoRef": "4q68zgtTrHI"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q04",
+            "text": "An IOS Root Guard port stops receiving the superior BPDUs that caused its root-inconsistent state. What recovery is expected?",
+            "options": [
+              "It remains err-disabled until a reboot",
+              "It automatically becomes a router port",
+              "It must be deleted from the VLAN",
+              "It can return to standard spanning-tree operation automatically"
+            ],
+            "videoRef": "4q68zgtTrHI"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q05",
+            "text": "What distinguishes BPDU Filter from BPDU Guard?",
+            "options": [
+              "Filtering suppresses BPDU exchange whereas guard reacts to receipt",
+              "Filtering always disables a port on receipt",
+              "Guard sets the default gateway",
+              "Both have identical triggers and actions"
+            ],
+            "videoRef": "4q68zgtTrHI"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q06",
+            "text": "A redundant IOS port reports loop-inconsistent while carrier remains up. What does this indicate?",
+            "options": [
+              "A successful trunk negotiation was detected",
+              "Expected BPDUs stopped and the port is held from forwarding",
+              "The VLAN has become a routed interface",
+              "The root bridge changed its IP address"
+            ],
+            "videoRef": "ZHRsnu6PkDo"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q07",
+            "text": "In an authorized fiber lab, frames arrive from A at B but none return. Which evidence best supports a one-way link diagnosis?",
+            "options": [
+              "UDLD reports a directional peer failure",
+              "A firewall policy revision changed",
+              "A DHCP client received a lease",
+              "The device clocks show the same time"
+            ],
+            "videoRef": "ZHRsnu6PkDo"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q08",
+            "text": "What suppresses OSPF adjacency formation on an endpoint-only subnet?",
+            "options": [
+              "Assign both peers the same router ID",
+              "Make the OSPF interface passive",
+              "Set a different DNS suffix",
+              "Add a host route to the gateway"
+            ],
+            "videoRef": "_or-yB3R6e0"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q09",
+            "text": "An approved routing adjacency fails immediately after a key change. What should be checked?",
+            "options": [
+              "Client DNS lease time",
+              "Interface naming only",
+              "The syslog collector's VLAN name",
+              "Peer authentication compatibility"
+            ],
+            "videoRef": "_or-yB3R6e0"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q10",
+            "text": "Which content is protected by OSPF authentication?",
+            "options": [
+              "Every user packet traversing the router",
+              "The routing protocol message exchange",
+              "All application credentials on the LAN",
+              "Every system log record"
+            ],
+            "videoRef": "_or-yB3R6e0"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q11",
+            "text": "Which traffic does CoPP directly address?",
+            "options": [
+              "All switched transit payloads by definition",
+              "Selected packets destined to device control processing",
+              "Only traffic from a physical cable tester",
+              "Only backups stored offline"
+            ],
+            "videoRef": "aDB6otUg1EA"
+          },
+          {
+            "id": "networking-ccnp-scor.resilient-control-plane.q12",
+            "text": "What should be checked after adding control-plane policing to a lab router?",
+            "options": [
+              "Every DHCP address has changed",
+              "Every port now forwards BPDUs",
+              "Legitimate routing hellos and adjacencies still work",
+              "User payloads are automatically encrypted"
+            ],
+            "videoRef": "aDB6otUg1EA"
+          }
+        ]
+      },
+      "project": {
+        "title": "Spanning tree and control-plane safeguards lab",
+        "description": "Inspect STP protection and route adjacency during a normal link change. Objective. Explain control-plane safeguards and verify a defensive baseline. Expected deliverables. Control inventory, adjacency output and timeline. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. STP, routing protocol basics and LAN defense. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "security-monitoring",
+      "order": 3,
+      "title": "Logging, monitoring and time",
+      "goal": "Correlate common telemetry and time signals in an isolated network",
+      "prerequisiteStageIds": [
+        "resilient-control-plane"
+      ],
+      "estimatedHours": 5.5,
+      "prerequisites": "Routing, switching and monitoring vocabulary",
+      "coverageNotes": "Encrypted telemetry and detailed SIEM workflows are not evidenced",
+      "videos": [
+        {
+          "id": "lesson-BrElfVkl_SM",
+          "title": "17- CCNP SCOR 350-701 | System Logging",
+          "youtubeId": "BrElfVkl_SM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=BrElfVkl_SM",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1571,
+          "durationMin": 26,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 18
+        },
+        {
+          "id": "lesson-ym8r7aUjwnc",
+          "title": "18- CCNP SCOR 350-701 | SNMP Protocol",
+          "youtubeId": "ym8r7aUjwnc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ym8r7aUjwnc",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2273,
+          "durationMin": 38,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-kKlcDC9hVD4",
+          "title": "19- CCNP SCOR 350-701 | Net Flow",
+          "youtubeId": "kKlcDC9hVD4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kKlcDC9hVD4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1703,
+          "durationMin": 28,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 20
+        },
+        {
+          "id": "lesson-nopxeoWNKRA",
+          "title": "20- CCNP SCOR 350-701 | NetFlow top talkers",
+          "youtubeId": "nopxeoWNKRA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nopxeoWNKRA",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 695,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 21
+        },
+        {
+          "id": "lesson-AzZN4NgM43k",
+          "title": "21- CCNP SCOR 350-701 | NTP Protocol",
+          "youtubeId": "AzZN4NgM43k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=AzZN4NgM43k",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1664,
+          "durationMin": 28,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 22
+        },
+        {
+          "id": "lesson-TaPFz1jbNuU",
+          "title": "22- CCNP SCOR 350-701 | SPAN And RSPAN",
+          "youtubeId": "TaPFz1jbNuU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TaPFz1jbNuU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1475,
+          "durationMin": 25,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 23
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q01",
+            "text": "What helps identify which device first recorded a shared outage?",
+            "options": [
+              "One device's hostname",
+              "A list of DHCP reservations",
+              "Synchronized timestamped event logs",
+              "Packet capture sizes alone"
+            ],
+            "videoRef": "BrElfVkl_SM"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q02",
+            "text": "How are syslog severities ordered numerically?",
+            "options": [
+              "Higher numbers always denote higher severity",
+              "Severity equals the source port",
+              "All numbers mean the same urgency",
+              "Lower numbers denote higher severity"
+            ],
+            "videoRef": "BrElfVkl_SM"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q03",
+            "text": "Which SNMP version supports both authentication and encryption when configured for them?",
+            "options": [
+              "SNMPv3",
+              "SNMPv1",
+              "SNMPv2c",
+              "Any plain community-based version"
+            ],
+            "videoRef": "ym8r7aUjwnc"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q04",
+            "text": "How can an SNMP manager periodically obtain interface error counts?",
+            "options": [
+              "Request a new client lease",
+              "Poll the appropriate managed counter objects",
+              "Query the STP root timer only",
+              "Reflect data frames to a monitor port"
+            ],
+            "videoRef": "ym8r7aUjwnc"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q05",
+            "text": "How does a normal flow record differ from a full packet capture?",
+            "options": [
+              "It stores every application byte by definition",
+              "It never stores an address",
+              "It stores only the administrator login",
+              "It summarizes traffic attributes and counters"
+            ],
+            "videoRef": "kKlcDC9hVD4"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q06",
+            "text": "What commonly forms an IPv4 flow key?",
+            "options": [
+              "Source, destination and protocol fields",
+              "Only the operator's username",
+              "Only the start timestamp",
+              "Only the cable type"
+            ],
+            "videoRef": "kKlcDC9hVD4"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q07",
+            "text": "Which metric ranks top senders by traffic volume for a fixed interval?",
+            "options": [
+              "Number of assigned hostnames",
+              "Bytes sent",
+              "Length of interface labels",
+              "Numerical rank of source IP"
+            ],
+            "videoRef": "nopxeoWNKRA"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q08",
+            "text": "How should an analyst interpret a single unusually high top-talker value?",
+            "options": [
+              "Declare an incident based on volume alone",
+              "Check the host's expected role and traffic context",
+              "Delete the baseline",
+              "Assume the host is unreachable"
+            ],
+            "videoRef": "nopxeoWNKRA"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q09",
+            "text": "Why confirm NTP before comparing firewall and switch events?",
+            "options": [
+              "NTP assigns switch MAC addresses",
+              "NTP changes the event source address",
+              "NTP selects the capture VLAN",
+              "Clock skew can make cause and effect appear reversed"
+            ],
+            "videoRef": "AzZN4NgM43k"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q10",
+            "text": "What shows a configured NTP server is actually being used?",
+            "options": [
+              "A configured server address alone",
+              "A device connected by Ethernet",
+              "An approved host account",
+              "A synchronized state with a selected peer"
+            ],
+            "videoRef": "AzZN4NgM43k"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q11",
+            "text": "Which feature copies selected local switch traffic to an analyzer port?",
+            "options": [
+              "NTP",
+              "SNMP polling",
+              "DHCP relay",
+              "SPAN"
+            ],
+            "videoRef": "TaPFz1jbNuU"
+          },
+          {
+            "id": "networking-ccnp-scor.security-monitoring.q12",
+            "text": "How does RSPAN carry mirrored traffic between switches?",
+            "options": [
+              "Through an NTP peer relationship",
+              "Through a DNS zone transfer",
+              "Through a client address lease",
+              "Through a designated RSPAN VLAN"
+            ],
+            "videoRef": "TaPFz1jbNuU"
+          }
+        ]
+      },
+      "project": {
+        "title": "Logging, monitoring and time lab",
+        "description": "Use benign traffic and a normal admin event to compare log, flow and capture records. Objective. Correlate common telemetry and time signals in an isolated network. Expected deliverables. Timestamped event notes and sample telemetry. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. Routing, switching and monitoring vocabulary. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "identity-platform",
+      "order": 4,
+      "title": "Device privileges and the Cisco ISE platform",
+      "goal": "Explain device privileges and establish trust for a lab identity platform",
+      "prerequisiteStageIds": [
+        "security-monitoring"
+      ],
+      "estimatedHours": 5.5,
+      "prerequisites": "CLI, AAA, VM administration and certificates",
+      "coverageNotes": "Exact ISE version and deployment sizing need verification",
+      "videos": [
+        {
+          "id": "lesson-S3srebUlIQ8",
+          "title": "24- CCNP SCOR 350-701 | Privilege Level and Role Based CLI",
+          "youtubeId": "S3srebUlIQ8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=S3srebUlIQ8",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 3008,
+          "durationMin": 50,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 25
+        },
+        {
+          "id": "lesson-c5P9SWyPIlU",
+          "title": "25- CCNP SCOR 350-701 | ISE installation",
+          "youtubeId": "c5P9SWyPIlU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=c5P9SWyPIlU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 3132,
+          "durationMin": 52,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 26
+        },
+        {
+          "id": "lesson-bLE9UYQdPVY",
+          "title": "26- CCNP SCOR 350-701 | ISE Certificate Enrollment",
+          "youtubeId": "bLE9UYQdPVY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bLE9UYQdPVY",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2140,
+          "durationMin": 36,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 27
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-scor.identity-platform.q01",
+            "text": "Why assign a limited IOS operator role?",
+            "options": [
+              "Give all operators unrestricted configuration",
+              "Grant only the commands needed for the job",
+              "Set the route metric per operator",
+              "Avoid audit records"
+            ],
+            "videoRef": "S3srebUlIQ8"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-platform.q02",
+            "text": "Which test verifies a read-only IOS role?",
+            "options": [
+              "Both kinds of commands work",
+              "Only an unrestricted admin logs in",
+              "The role name appears in a file",
+              "An approved show command works and a configuration command is denied"
+            ],
+            "videoRef": "S3srebUlIQ8"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-platform.q03",
+            "text": "An operator can run a disallowed command. What should be reviewed?",
+            "options": [
+              "DNS order for the network",
+              "Effective role assignments and permitted commands",
+              "Unused IP routes",
+              "Switch hardware vendor ID"
+            ],
+            "videoRef": "S3srebUlIQ8"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-platform.q04",
+            "text": "What should be established before installing an ISE lab appliance?",
+            "options": [
+              "Supported image, computing resources and network identity",
+              "A production IP borrowed without changes",
+              "The same address for every appliance",
+              "Client passwords pasted into inventory"
+            ],
+            "videoRef": "c5P9SWyPIlU"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-platform.q05",
+            "text": "What verifies ISE readiness beyond hypervisor power state?",
+            "options": [
+              "A green virtual power icon only",
+              "A lab host's local MAC table",
+              "A short VM name",
+              "Healthy application services"
+            ],
+            "videoRef": "c5P9SWyPIlU"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-platform.q06",
+            "text": "Why plan stable reachability for the ISE lab node?",
+            "options": [
+              "It eliminates certificate checks",
+              "Peers must consistently reach the expected service",
+              "It changes every client address automatically",
+              "It guarantees every login will pass"
+            ],
+            "videoRef": "c5P9SWyPIlU"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-platform.q07",
+            "text": "What should a certificate signing request present to a CA?",
+            "options": [
+              "A private signing key to publish",
+              "The administrator's password",
+              "Subject identity and public key",
+              "A new IP route"
+            ],
+            "videoRef": "bLE9UYQdPVY"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-platform.q08",
+            "text": "A trusted ISE server certificate fails hostname verification. What field should be checked?",
+            "options": [
+              "VLAN description",
+              "Default-route distance",
+              "Syslog message ID",
+              "Subject Alternative Name"
+            ],
+            "videoRef": "bLE9UYQdPVY"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-platform.q09",
+            "text": "What does a configured intermediate CA certificate support?",
+            "options": [
+              "An automatic password rotation",
+              "A chain from leaf certificate to trusted root",
+              "A different default route",
+              "An administrator account assignment"
+            ],
+            "videoRef": "bLE9UYQdPVY"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-platform.q10",
+            "text": "How should the ISE server's private key be handled?",
+            "options": [
+              "Share it with all endpoints",
+              "Put it in general packet capture notes",
+              "Publish it beside the public certificate",
+              "Restrict it to authorized system access"
+            ],
+            "videoRef": "bLE9UYQdPVY"
+          }
+        ]
+      },
+      "project": {
+        "title": "Device privileges and the Cisco ISE platform lab",
+        "description": "Map lab CLI roles and document trust for an isolated ISE deployment. Objective. Explain device privileges and establish trust for a lab identity platform. Expected deliverables. Role matrix, VM inventory and certificate trust diagram. Tools. Authorized Cisco ISE and Windows Server images/licenses, a hypervisor and isolated VM networking. Allocate vendor-specified vCPU, RAM and disk for ISE plus a separate AD VM. Use an instructor-provided sanitized configuration review if the appliance is unavailable. Prerequisites. CLI, AAA, VM administration and certificates. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "identity-administration",
+      "order": 5,
+      "title": "ISE directory integration and AAA",
+      "goal": "Connect identity policies to directory users and authorization outcomes",
+      "prerequisiteStageIds": [
+        "identity-platform"
+      ],
+      "estimatedHours": 5.75,
+      "prerequisites": "ISE baseline, AAA and basic AD concepts",
+      "coverageNotes": "802.1X deployment depth is unverified",
+      "videos": [
+        {
+          "id": "lesson--l5c81gmX7Q",
+          "title": "27- CCNP SCOR 350-701 | Integrating Active Directory with Cisco ISE",
+          "youtubeId": "-l5c81gmX7Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-l5c81gmX7Q",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 810,
+          "durationMin": 14,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 28
+        },
+        {
+          "id": "lesson-HJKElmC3AkU",
+          "title": "28- CCNP SCOR 350-701 | ISE general and password settings",
+          "youtubeId": "HJKElmC3AkU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=HJKElmC3AkU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 4279,
+          "durationMin": 71,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 29
+        },
+        {
+          "id": "lesson-2Fs2JxbmbA8",
+          "title": "29- CCNP SCOR 350-701 | AAA authorization",
+          "youtubeId": "2Fs2JxbmbA8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2Fs2JxbmbA8",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 3805,
+          "durationMin": 63,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 30
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-scor.identity-administration.q01",
+            "text": "What should be verified before applying ISE authorization based on a directory group?",
+            "options": [
+              "Every client is a domain controller",
+              "All accounts have domain admin access",
+              "ISE displays each user's password",
+              "ISE resolves the test identity and its group membership"
+            ],
+            "videoRef": "-l5c81gmX7Q"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q02",
+            "text": "Why test a narrowly scoped directory user rather than a domain admin?",
+            "options": [
+              "Admins have no group membership",
+              "Privilege guarantees a negative outcome",
+              "Its entitlements represent the intended learner lab case",
+              "The test then needs no evidence"
+            ],
+            "videoRef": "-l5c81gmX7Q"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q03",
+            "text": "Two users authenticate but only one group should receive access. Which ISE result differs?",
+            "options": [
+              "Packet checksum",
+              "DNS record order",
+              "Authorization result",
+              "Certificate serial number"
+            ],
+            "videoRef": "-l5c81gmX7Q"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q04",
+            "text": "A rule refers to a directory group that ISE cannot retrieve. Which dependency should be inspected?",
+            "options": [
+              "Group lookup and visibility in the identity integration",
+              "MAC aging timers",
+              "WAN circuit cable type",
+              "Client battery status"
+            ],
+            "videoRef": "-l5c81gmX7Q"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q05",
+            "text": "How should a minimum-length password rule be tested in the lab?",
+            "options": [
+              "Use synthetic values just below and at the boundary",
+              "Publish a real password in the report",
+              "Test only an already active session",
+              "Disable the rule and accept any value"
+            ],
+            "videoRef": "HJKElmC3AkU"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q06",
+            "text": "What evidence should be saved from a password-policy test?",
+            "options": [
+              "Reusable passwords",
+              "Unrelated directory exports",
+              "Unfiltered application payloads",
+              "Expected policy and sanitized observed result"
+            ],
+            "videoRef": "HJKElmC3AkU"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q07",
+            "text": "Why distinguish local ISE and external directory identities when testing passwords?",
+            "options": [
+              "All policy scopes are always identical",
+              "Every directory credential belongs to the switch",
+              "Their password rules may be enforced by different systems",
+              "Scope defines the Ethernet frame size"
+            ],
+            "videoRef": "HJKElmC3AkU"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q08",
+            "text": "A synthetic account shows a lockout response. What should be reviewed?",
+            "options": [
+              "Switch uplink count",
+              "STP instance names",
+              "IPv6 prefix length",
+              "Account state and applicable lockout settings"
+            ],
+            "videoRef": "HJKElmC3AkU"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q09",
+            "text": "Credentials are accepted but the test operator is intentionally limited to read-only commands. What most directly explains the restriction?",
+            "options": [
+              "The password hash format",
+              "The accounting retention window",
+              "The ARP timeout",
+              "The returned authorization profile"
+            ],
+            "videoRef": "2Fs2JxbmbA8"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q10",
+            "text": "Which record is most relevant when an unexpected ISE policy rule wins?",
+            "options": [
+              "Unrelated DHCP usage",
+              "Entire production credential inventory",
+              "A copy of router firmware",
+              "Matched rule and evaluated identity attributes"
+            ],
+            "videoRef": "2Fs2JxbmbA8"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q11",
+            "text": "How should a restrictive default authorization rule be tested?",
+            "options": [
+              "Use only an identity that matches the first allow",
+              "Turn policy off and accept the result",
+              "Use a lab identity that matches no explicit allow",
+              "Use an unrelated public account"
+            ],
+            "videoRef": "2Fs2JxbmbA8"
+          },
+          {
+            "id": "networking-ccnp-scor.identity-administration.q12",
+            "text": "Why can two successfully authenticated users receive different permissions?",
+            "options": [
+              "Authentication must have failed for one",
+              "Their authorization conditions differ",
+              "Accounting changes all routes",
+              "Both must use different switches"
+            ],
+            "videoRef": "2Fs2JxbmbA8"
+          }
+        ]
+      },
+      "project": {
+        "title": "ISE directory integration and AAA lab",
+        "description": "Use disposable lab identities to verify expected access in a private sandbox. Objective. Connect identity policies to directory users and authorization outcomes. Expected deliverables. Directory integration diagram and authorization evidence. Tools. Authorized Cisco ISE and Windows Server images/licenses, a hypervisor and isolated VM networking. Allocate vendor-specified vCPU, RAM and disk for ISE plus a separate AD VM. Use an instructor-provided sanitized configuration review if the appliance is unavailable. Prerequisites. ISE baseline, AAA and basic AD concepts. Isolated authorized lab using disposable assets and benign test traffic."
+      },
+      "optionalVideos": [
+        {
+          "id": "optional-WeoRsZ1Wvgk",
+          "title": "1- Active Directory Installation",
+          "youtubeId": "WeoRsZ1Wvgk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=WeoRsZ1Wvgk",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1424,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLped9VG7STA9IOYfge1msnM_bULREyNS-",
+          "sourcePlaylistPosition": 1,
+          "sharedLessonId": "foundation-networking-ad-ds-installation-v1",
+          "timing": "Before SCOR position 28",
+          "prerequisites": "VM setup, IP and DNS basics"
+        }
+      ]
+    },
+    {
+      "id": "firewall-infrastructure",
+      "order": 6,
+      "title": "Zone-based firewall and ASA policy",
+      "goal": "Compare zone policies and validate basic ASA policy outcomes",
+      "prerequisiteStageIds": [
+        "identity-administration"
+      ],
+      "estimatedHours": 6,
+      "prerequisites": "IP routing, security zones and policy basics",
+      "coverageNotes": "ASA and IOS versions affect supported options",
+      "videos": [
+        {
+          "id": "lesson-CUyFASa1lis",
+          "title": "31- CCNP SCOR 350-701 | ZBF (Zone-based Firewall)",
+          "youtubeId": "CUyFASa1lis",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CUyFASa1lis",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 3047,
+          "durationMin": 51,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 31
+        },
+        {
+          "id": "lesson-r-cAS0smwS8",
+          "title": "33- CCNP SCOR 350-701 | Adaptive Security Appliance ASA Overview",
+          "youtubeId": "r-cAS0smwS8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=r-cAS0smwS8",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1256,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 33
+        },
+        {
+          "id": "lesson-mWkv1h3mq1Q",
+          "title": "34- CCNP SCOR 350-701 | ASA Config part1",
+          "youtubeId": "mWkv1h3mq1Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mWkv1h3mq1Q",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2105,
+          "durationMin": 35,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 34
+        },
+        {
+          "id": "lesson-NlNtW2dIk1A",
+          "title": "35- CCNP SCOR 350-701 | ASA Config part2",
+          "youtubeId": "NlNtW2dIk1A",
+          "youtubeUrl": "https://www.youtube.com/watch?v=NlNtW2dIk1A",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2719,
+          "durationMin": 45,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 35
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q01",
+            "text": "What does Cisco IOS zone-based inspect ordinarily supply beyond pass?",
+            "options": [
+              "State tracking for permitted sessions",
+              "A different physical interface per flow",
+              "Automatic DNS updates",
+              "A newly assigned operator role"
+            ],
+            "videoRef": "CUyFASa1lis"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q02",
+            "text": "What does a Cisco zone pair specify?",
+            "options": [
+              "Two DNS aliases",
+              "Two router IDs without direction",
+              "Two private keys for a VPN",
+              "Source and destination zones for directional policy"
+            ],
+            "videoRef": "CUyFASa1lis"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q03",
+            "text": "How can a lab confirm stateful return handling?",
+            "options": [
+              "Observe a new unrelated reverse connection succeed",
+              "Check for a DNS record only",
+              "Check a native VLAN name only",
+              "Find the connection and observe its legitimate reply succeed"
+            ],
+            "videoRef": "CUyFASa1lis"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q04",
+            "text": "What role does an ASA firewall provide in routed mode?",
+            "options": [
+              "Act as an endpoint network cable",
+              "Replace a clock source",
+              "Set client MAC addresses",
+              "Enforce policy on traffic between networks"
+            ],
+            "videoRef": "r-cAS0smwS8"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q05",
+            "text": "Which case illustrates a firewall tracking connection state?",
+            "options": [
+              "Every unrelated inbound flow is allowed",
+              "A client has an IP address",
+              "A response matches an existing allowed connection",
+              "An interface reports link"
+            ],
+            "videoRef": "r-cAS0smwS8"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q06",
+            "text": "Why document where and in which direction an ASA ACL is applied?",
+            "options": [
+              "All ACLs apply globally as soon as created",
+              "Direction matters only to DNS",
+              "The interface name sets the rule contents",
+              "It defines which traffic encounters that enforcement point"
+            ],
+            "videoRef": "mWkv1h3mq1Q"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q07",
+            "text": "How can a lab distinguish a deliberately denied flow from a dead firewall link?",
+            "options": [
+              "The denied flow is retested with no positive control",
+              "The policy is displayed by name only",
+              "The client can ping itself",
+              "A comparable allowed flow succeeds across the same path"
+            ],
+            "videoRef": "mWkv1h3mq1Q"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q08",
+            "text": "Which ASA command shows tracked connections?",
+            "options": [
+              "show conn",
+              "show vlan brief",
+              "show ip ospf neighbor",
+              "show spanning-tree"
+            ],
+            "videoRef": "mWkv1h3mq1Q"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q09",
+            "text": "An ASA rule gets no hits for a known test flow. What should be examined first?",
+            "options": [
+              "NTP timezone only",
+              "Actual packet path, ACL binding and match fields",
+              "Unrelated router role names",
+              "The firewall's VM directory path"
+            ],
+            "videoRef": "NlNtW2dIk1A"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q10",
+            "text": "Why record original and translated addresses when checking firewall policy?",
+            "options": [
+              "Only hostnames are available to firewalls",
+              "Policy interpretation can depend on address representation and processing stage",
+              "NAT always authorizes all connections",
+              "Every translated address is a route metric"
+            ],
+            "videoRef": "NlNtW2dIk1A"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q11",
+            "text": "What establishes that a particular rule handled a controlled flow?",
+            "options": [
+              "The lab diagram alone",
+              "A related policy event or matched hit evidence",
+              "The device uptime",
+              "A DHCP lease on an unrelated host"
+            ],
+            "videoRef": "NlNtW2dIk1A"
+          },
+          {
+            "id": "networking-ccnp-scor.firewall-infrastructure.q12",
+            "text": "How should an authorized team trial a narrowly scoped policy?",
+            "options": [
+              "Place a blanket allow in production",
+              "Turn off all logging during validation",
+              "Send synthetic allowed and denied traffic in isolation",
+              "Use unrelated administrator credentials"
+            ],
+            "videoRef": "NlNtW2dIk1A"
+          }
+        ]
+      },
+      "project": {
+        "title": "Zone-based firewall and ASA policy lab",
+        "description": "Test expected allow and deny cases using benign simulated flows. Objective. Compare zone policies and validate basic ASA policy outcomes. Expected deliverables. Zone policy matrix and sanitized event output. Tools. Authorized ASA/FTD/FMC lab images and licenses as applicable, a supported hypervisor, isolated networks and resources sized to the specific appliances. Use sanitized policy or state artifacts when matching images are unavailable. Prerequisites. IP routing, security zones and policy basics. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "managed-firewall",
+      "order": 7,
+      "title": "Firepower and FMC administration",
+      "goal": "Explain how a managed firewall applies and reports policy",
+      "prerequisiteStageIds": [
+        "firewall-infrastructure"
+      ],
+      "estimatedHours": 6,
+      "prerequisites": "Firewall policy and local virtualization",
+      "coverageNotes": "Exact versions and FMC/FTD features require review",
+      "videos": [
+        {
+          "id": "lesson-dnJgXQKdW0Y",
+          "title": "36- CCNP SCOR 350-701 | FirePower Overview",
+          "youtubeId": "dnJgXQKdW0Y",
+          "youtubeUrl": "https://www.youtube.com/watch?v=dnJgXQKdW0Y",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1375,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 36
+        },
+        {
+          "id": "lesson-wXilQCEXWzs",
+          "title": "37- CCNP SCOR 350-701 | FirePower Configuration",
+          "youtubeId": "wXilQCEXWzs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wXilQCEXWzs",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 3649,
+          "durationMin": 61,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 37
+        },
+        {
+          "id": "lesson-5vXowhvtRLE",
+          "title": "38- CCNP SCOR 350-701 | FMC Configuration",
+          "youtubeId": "5vXowhvtRLE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5vXowhvtRLE",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 4396,
+          "durationMin": 73,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 38
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q01",
+            "text": "What are the separate roles of Cisco FTD and FMC?",
+            "options": [
+              "FMC forwards every client packet while FTD only names zones",
+              "FTD enforces traffic policy and FMC centrally manages it",
+              "Both are DNS services",
+              "They perform identical roles in all deployments"
+            ],
+            "videoRef": "dnJgXQKdW0Y"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q02",
+            "text": "Why group firewall interfaces into security zones?",
+            "options": [
+              "Bypass all policy checks",
+              "Assign all interfaces one IP",
+              "Require all traffic to use one VLAN",
+              "Use traffic direction and interface groups for policy matching"
+            ],
+            "videoRef": "dnJgXQKdW0Y"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q03",
+            "text": "What demonstrates active firewall enforcement?",
+            "options": [
+              "A powered-on virtual appliance alone",
+              "Device policy status and matching traffic results",
+              "A catalog of DNS records",
+              "The device model number"
+            ],
+            "videoRef": "dnJgXQKdW0Y"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q04",
+            "text": "What should be recorded before comparing two FTD lab demonstrations?",
+            "options": [
+              "Only the management screen colors",
+              "Version and enabled capabilities",
+              "The number of hostname letters",
+              "Only the first octet of the gateway"
+            ],
+            "videoRef": "dnJgXQKdW0Y"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q05",
+            "text": "An allow rule has the correct address match but specifies a different ingress zone. What can happen?",
+            "options": [
+              "Routing forces the rule to match",
+              "The source address changes automatically",
+              "The zone is ignored by every policy",
+              "The flow misses the rule"
+            ],
+            "videoRef": "wXilQCEXWzs"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q06",
+            "text": "An event names a rule other than the intended one. What should you inspect?",
+            "options": [
+              "The operating system clock display only",
+              "The device purchase date",
+              "The evaluated conditions and competing rule matches",
+              "The subnet's name capitalization only"
+            ],
+            "videoRef": "wXilQCEXWzs"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q07",
+            "text": "Why send a single identifiable test flow when validating an access rule?",
+            "options": [
+              "Connect the event to a specific source and destination",
+              "Avoid deploying the rule",
+              "Avoid recording any traffic attributes",
+              "Assume every flow encountered the rule"
+            ],
+            "videoRef": "wXilQCEXWzs"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q08",
+            "text": "What is the expected evidence for a controlled negative firewall test?",
+            "options": [
+              "Every service and physical link fails",
+              "The capture is stopped before the test",
+              "All flows take a new route",
+              "The prohibited flow fails and policy evidence attributes the decision"
+            ],
+            "videoRef": "wXilQCEXWzs"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q09",
+            "text": "A rule edited in FMC has not affected the intended FTD appliance. What step may be missing?",
+            "options": [
+              "Rename the management appliance",
+              "Set every client to DHCP",
+              "Deploy the change to that device",
+              "Force a new STP election"
+            ],
+            "videoRef": "5vXowhvtRLE"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q10",
+            "text": "What FMC observation best confirms a change reached the test device?",
+            "options": [
+              "An unrelated router responds to ping",
+              "The intended device shows successful deployment and the expected revision",
+              "A user account exists in DNS",
+              "The interface descriptions have not changed"
+            ],
+            "videoRef": "5vXowhvtRLE"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q11",
+            "text": "A deployment failed. What should be collected before retry?",
+            "options": [
+              "An unrelated packet capture",
+              "All administrator passwords",
+              "Deployment diagnostics and current device state",
+              "An invented success status"
+            ],
+            "videoRef": "5vXowhvtRLE"
+          },
+          {
+            "id": "networking-ccnp-scor.managed-firewall.q12",
+            "text": "Why test a flow even when deployment succeeds?",
+            "options": [
+              "A deployment always runs every user test automatically",
+              "The manager eliminates enforcement",
+              "Deployment does not establish correct policy matching",
+              "Successful pushes cannot be recorded"
+            ],
+            "videoRef": "5vXowhvtRLE"
+          }
+        ]
+      },
+      "project": {
+        "title": "Firepower and FMC administration lab",
+        "description": "Review policy deployment and validate expected traffic outcomes in an isolated lab. Objective. Explain how a managed firewall applies and reports policy. Expected deliverables. Policy inventory, deployment status and sanitized event output. Tools. Authorized ASA/FTD/FMC lab images and licenses as applicable, a supported hypervisor, isolated networks and resources sized to the specific appliances. Use sanitized policy or state artifacts when matching images are unavailable. Prerequisites. Firewall policy and local virtualization. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "vpn-infrastructure",
+      "order": 8,
+      "title": "Cryptography and VPN architecture",
+      "goal": "Explain VPN trust models and validate private site connectivity",
+      "prerequisiteStageIds": [
+        "managed-firewall"
+      ],
+      "estimatedHours": 8,
+      "prerequisites": "Routing, firewall policies and certificates",
+      "coverageNotes": "Clientless workflows are version-dependent; platform-specific details require review",
+      "videos": [
+        {
+          "id": "lesson-3GFQPVGL8e0",
+          "title": "39- CCNP SCOR 350-701 | Cryptography",
+          "youtubeId": "3GFQPVGL8e0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3GFQPVGL8e0",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2798,
+          "durationMin": 47,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 39
+        },
+        {
+          "id": "lesson-26vM8-ccye8",
+          "title": "41- CCNP SCOR 350-701 | Site to Site VPN using Router Cisco CLI (part1)",
+          "youtubeId": "26vM8-ccye8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=26vM8-ccye8",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2072,
+          "durationMin": 35,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 40
+        },
+        {
+          "id": "lesson-vEUXhUDqJsU",
+          "title": "42- CCNP SCOR 350-701 | Site to Site VPN lab using Router Cisco CLI (part2)",
+          "youtubeId": "vEUXhUDqJsU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vEUXhUDqJsU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2462,
+          "durationMin": 41,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 41
+        },
+        {
+          "id": "lesson-wGeg4LCSaKE",
+          "title": "43- CCNP SCOR 350-701 | Site to Site VPN using ASA Firewall (Lab1)",
+          "youtubeId": "wGeg4LCSaKE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wGeg4LCSaKE",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1359,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 42
+        },
+        {
+          "id": "lesson-l507qFmetUU",
+          "title": "44- CCNP SCOR 350-701 | Site to Site VPN using ASA firewall (Lab2-Part1)",
+          "youtubeId": "l507qFmetUU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=l507qFmetUU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2760,
+          "durationMin": 46,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 43
+        },
+        {
+          "id": "lesson-fNNghq9IfgU",
+          "title": "45- CCNP SCOR 350-701 | Site to Site VPN using ASA firewall Lab2 (Part2)",
+          "youtubeId": "fNNghq9IfgU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fNNghq9IfgU",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1423,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 44
+        },
+        {
+          "id": "lesson-tzpVghcmdGc",
+          "title": "47- CCNP SCOR 350-701 | Remote Access VPN using SSL protocol (Full Access)",
+          "youtubeId": "tzpVghcmdGc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=tzpVghcmdGc",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 942,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 46
+        },
+        {
+          "id": "lesson-hxTioHYdqA4",
+          "title": "48- CCNP SCOR 350-701 | Remote Access VPN using IPSec protocol (Full Access)",
+          "youtubeId": "hxTioHYdqA4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hxTioHYdqA4",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 499,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 47
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q01",
+            "text": "Which primitive protects message confidentiality when applied correctly?",
+            "options": [
+              "A bare checksum",
+              "An IP lookup",
+              "Encryption",
+              "A public hostname"
+            ],
+            "videoRef": "3GFQPVGL8e0"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q02",
+            "text": "What can a validated digital signature establish?",
+            "options": [
+              "Guaranteed availability during outages",
+              "Automatic content encryption",
+              "Message integrity and authenticity bound to the signing key",
+              "A replacement default route"
+            ],
+            "videoRef": "3GFQPVGL8e0"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q03",
+            "text": "Why keep a symmetric encryption key private?",
+            "options": [
+              "The same secret supports protection and decryption",
+              "It is designed for public distribution",
+              "It identifies the connection VLAN",
+              "It advertises a route to both endpoints"
+            ],
+            "videoRef": "3GFQPVGL8e0"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q04",
+            "text": "What should site-to-site VPN traffic selectors identify?",
+            "options": [
+              "Both sites' password policies",
+              "All possible local interface names",
+              "The intended protected flows or subnets",
+              "Only the physical circuit type"
+            ],
+            "videoRef": "26vM8-ccye8"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q05",
+            "text": "What should compatible site-to-site peers agree on during negotiation?",
+            "options": [
+              "Identical Ethernet MAC addresses",
+              "The same host name by definition",
+              "A shared management VLAN ID",
+              "Suitable protection proposals and authentication"
+            ],
+            "videoRef": "26vM8-ccye8"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q06",
+            "text": "Which evidence verifies that a successful flow used its IPsec tunnel?",
+            "options": [
+              "A physical link alert",
+              "A gateway ping to itself",
+              "A valid DNS record only",
+              "Expected connectivity plus matching encrypted-packet counters"
+            ],
+            "videoRef": "vEUXhUDqJsU"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q07",
+            "text": "IKE is established but intended traffic does not increase IPsec counters. What should be checked?",
+            "options": [
+              "The peer console speed",
+              "A remote WLAN name",
+              "Routing and selection of protected traffic",
+              "The DNS server hostname capitalization"
+            ],
+            "videoRef": "vEUXhUDqJsU"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q08",
+            "text": "What should be established before diagnosing site-to-site ASA policy?",
+            "options": [
+              "Unique VLAN name lengths",
+              "Matching local passwords for all devices",
+              "That both private sites have identical subnets",
+              "Transport connectivity between VPN peers"
+            ],
+            "videoRef": "wGeg4LCSaKE"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q09",
+            "text": "Why is a VPN peer's public IP replying to ping insufficient to demonstrate success?",
+            "options": [
+              "It tests every protected subnet",
+              "It validates both peers' entire VPN policy",
+              "It establishes that all application flows are encrypted",
+              "It tests the underlay, not private tunneled communication"
+            ],
+            "videoRef": "l507qFmetUU"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q10",
+            "text": "Transmit counters increase at one ASA gateway but the peer shows no matching decrypt activity. What should be compared?",
+            "options": [
+              "Peer security association and transport evidence",
+              "Unrelated directory user group names",
+              "The native VLAN of an unrelated switch",
+              "The names of DNS search domains only"
+            ],
+            "videoRef": "fNNghq9IfgU"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q11",
+            "text": "What does TLS provide in a full-access remote VPN?",
+            "options": [
+              "A protected transport channel between client and gateway",
+              "A replacement for all account checks",
+              "A different wired port for each packet",
+              "A private cable between endpoints"
+            ],
+            "videoRef": "tzpVghcmdGc"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q12",
+            "text": "How can an authorized client show the remote-access VPN is usable after login?",
+            "options": [
+              "See the sign-in page only",
+              "Read the public website",
+              "Reach the intended internal service through the established VPN",
+              "Ping its own loopback"
+            ],
+            "videoRef": "tzpVghcmdGc"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q13",
+            "text": "What distinguishes a remote-access IPsec client from a site-to-site peer?",
+            "options": [
+              "It connects an individual endpoint rather than a network gateway",
+              "It never encrypts packets",
+              "It cannot apply traffic policy",
+              "It necessarily uses the same LAN as the gateway"
+            ],
+            "videoRef": "hxTioHYdqA4"
+          },
+          {
+            "id": "networking-ccnp-scor.vpn-infrastructure.q14",
+            "text": "Which additional result should be checked after remote-access authentication succeeds?",
+            "options": [
+              "Every internal prefix becomes reachable",
+              "User passwords appear in event logs",
+              "Only the intended destinations are reachable",
+              "Every client uses the gateway's IP address"
+            ],
+            "videoRef": "hxTioHYdqA4"
+          }
+        ]
+      },
+      "project": {
+        "title": "Cryptography and VPN architecture lab",
+        "description": "Connect two isolated sites with supported VPN profiles and document permitted traffic. Objective. Explain VPN trust models and validate private site connectivity. Expected deliverables. Trust diagram, tunnel status and traffic matrix. Tools. Authorized ASA/FTD/FMC lab images and licenses as applicable, a supported hypervisor, isolated networks and resources sized to the specific appliances. Use sanitized policy or state artifacts when matching images are unavailable. Prerequisites. Routing, firewall policies and certificates. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "secure-routing-contexts",
+      "order": 9,
+      "title": "VRF and tunnel design",
+      "goal": "Explain route isolation and the role of GRE and IPsec in a lab design",
+      "prerequisiteStageIds": [
+        "vpn-infrastructure"
+      ],
+      "estimatedHours": 3.5,
+      "prerequisites": "Routing, IPsec concepts and troubleshooting",
+      "coverageNotes": "DMVPN enrichment needs image support; cloud security and endpoint protections unverified",
+      "videos": [
+        {
+          "id": "lesson-Zgug89Brzdk",
+          "title": "51- CCNP SCOR 350-701 | VRF lite",
+          "youtubeId": "Zgug89Brzdk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Zgug89Brzdk",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 1375,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 50
+        },
+        {
+          "id": "lesson-BroN_XqY0mk",
+          "title": "52- CCNP SCOR 350-701 | GRE and IPSec over GRE",
+          "youtubeId": "BroN_XqY0mk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=BroN_XqY0mk",
+          "channel": "Abeer Hosni",
+          "channelId": "UCybM_tqY60_g8d_VCH9AZfQ",
+          "language": "ar",
+          "durationSeconds": 2810,
+          "durationMin": 47,
+          "sourcePlaylistId": "PLped9VG7STA__t97rUwCaJc9Ptz77cU8j",
+          "sourcePlaylistPosition": 51
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q01",
+            "text": "What state does a VRF separate?",
+            "options": [
+              "Physical network connector styles",
+              "IP packet length",
+              "Global syslog severity values",
+              "Routing and forwarding tables"
+            ],
+            "videoRef": "Zgug89Brzdk"
+          },
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q02",
+            "text": "Why can two lab VRFs both use 192.0.2.0/24?",
+            "options": [
+              "Their route lookups use separate tables",
+              "Their TCP ports must be equal",
+              "Each address is universally unique",
+              "Every packet is sent through a shared global route"
+            ],
+            "videoRef": "Zgug89Brzdk"
+          },
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q03",
+            "text": "What happens to a route in global IOS routing when VRF BLUE lacks it?",
+            "options": [
+              "BLUE needs an explicit route or intentional leak to use it",
+              "BLUE always falls back to the global table",
+              "BLUE copies every global route",
+              "BLUE resolves it from the route's name"
+            ],
+            "videoRef": "Zgug89Brzdk"
+          },
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q04",
+            "text": "What combination best verifies isolation of two approved VRFs?",
+            "options": [
+              "Distinct table output and failed unintended reachability",
+              "Matching interface descriptions",
+              "Successful global DNS queries alone",
+              "Identical NOS version strings"
+            ],
+            "videoRef": "Zgug89Brzdk"
+          },
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q05",
+            "text": "Which IOS command displays the IPv4 routes for VRF BLUE?",
+            "options": [
+              "show ip route global BLUE",
+              "show ip route vrf BLUE",
+              "show vlan brief BLUE",
+              "show ip ospf neighbor BLUE"
+            ],
+            "videoRef": "Zgug89Brzdk"
+          },
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q06",
+            "text": "What does GRE provide without additional protection?",
+            "options": [
+              "Encryption",
+              "Directory authentication",
+              "Automatic route leaking",
+              "Generic encapsulation"
+            ],
+            "videoRef": "BroN_XqY0mk"
+          },
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q07",
+            "text": "Why combine GRE with IPsec when confidentiality is needed?",
+            "options": [
+              "IPsec can protect GRE-carried traffic",
+              "GRE already encrypts only the keys",
+              "IPsec makes physical links unnecessary",
+              "GRE is a replacement for all key agreement"
+            ],
+            "videoRef": "BroN_XqY0mk"
+          },
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q08",
+            "text": "What IP destination is used by the underlay to route GRE traffic?",
+            "options": [
+              "The inner application's port",
+              "The local gateway's hostname",
+              "The inner Ethernet source address",
+              "The outer tunnel endpoint address"
+            ],
+            "videoRef": "BroN_XqY0mk"
+          },
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q09",
+            "text": "Which reachability is essential when a GRE tunnel to an endpoint goes down?",
+            "options": [
+              "An underlay path to the endpoint itself",
+              "A route to the endpoint only through the failed tunnel",
+              "A DNS address for the inner application",
+              "The source application's HTTP path"
+            ],
+            "videoRef": "BroN_XqY0mk"
+          },
+          {
+            "id": "networking-ccnp-scor.secure-routing-contexts.q10",
+            "text": "What explains lower effective payload MTU over GRE protected by IPsec?",
+            "options": [
+              "Added encapsulation and security overhead",
+              "Every physical link increases its MTU automatically",
+              "The router removes the outer header before transit",
+              "The tunnel resets each client's subnet mask"
+            ],
+            "videoRef": "BroN_XqY0mk"
+          }
+        ]
+      },
+      "project": {
+        "title": "VRF and tunnel design lab",
+        "description": "Validate isolation of two lab routing contexts and document a tunnel design. Objective. Explain route isolation and the role of GRE and IPsec in a lab design. Expected deliverables. Route table comparison and design diagram. Tools. GNS3 with legally licensed Cisco images or an authorized Cisco lab, hardware virtualization when the images need it, and CPU/RAM/disk sized for each node. Use Packet Tracer where it supports every required feature. Prerequisites. Routing, IPsec concepts and troubleshooting. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    }
+  ]
+}

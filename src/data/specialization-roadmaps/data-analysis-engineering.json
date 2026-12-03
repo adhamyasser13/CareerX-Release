@@ -1,0 +1,310 @@
+{
+  "id": "data-analysis-engineering",
+  "title": "Data Engineering foundations through Hadoop",
+  "level": "beginner",
+  "description": "Data Engineering foundations through Hadoop",
+  "prerequisites": "Command-line basics and a compatible Java/Linux or VM environment for optional lab setup.",
+  "coverageNotes": "Hadoop, MapReduce, HDFS, YARN and Hadoop I/O are supported. Confirm the tutorial stack and use an isolated lab. The unrelated long Python EDA video is excluded. No dedicated SQL/Python engineering, ETL orchestration, Airflow, dbt, Spark, Kafka, cloud, CI/CD or monitoring coverage.",
+  "stages": [
+    {
+      "id": "hadoop-foundations",
+      "order": 1,
+      "title": "Hadoop and MapReduce",
+      "goal": "Explain the Hadoop ecosystem and the MapReduce processing model.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 4.2,
+      "videos": [
+        {
+          "id": "lesson-3PAl0y067Ag",
+          "title": "1. Meet Hadoop | أهلاً هادووب",
+          "youtubeId": "3PAl0y067Ag",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3PAl0y067Ag",
+          "channel": "بالعربي Big Data",
+          "channelId": "UCFEnFy6vRzxYXslnY6mEweQ",
+          "language": null,
+          "durationSeconds": 1949,
+          "durationMin": 32,
+          "sourcePlaylistId": "PLrooD4hY1QqAK5pbBpcthLuMa-cXnXJLE",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-aAF67Px2euQ",
+          "title": "2. MapReduce | خطط واختصر",
+          "youtubeId": "aAF67Px2euQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=aAF67Px2euQ",
+          "channel": "بالعربي Big Data",
+          "channelId": "UCFEnFy6vRzxYXslnY6mEweQ",
+          "language": null,
+          "durationSeconds": 2375,
+          "durationMin": 40,
+          "sourcePlaylistId": "PLrooD4hY1QqAK5pbBpcthLuMa-cXnXJLE",
+          "sourcePlaylistPosition": 6
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-engineering.hadoop-foundations.q01",
+            "text": "Why split a large Hadoop workload across machines?",
+            "options": [
+              "A cluster eliminates all disk use",
+              "Every machine must repeat all calculations on identical data",
+              "Multiple workers can process different partitions in parallel",
+              "A master must load all source data into one process"
+            ],
+            "videoRef": "3PAl0y067Ag",
+            "kind": "conceptual",
+            "videoTitle": "1. Meet Hadoop | أهلاً هادووب"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-foundations.q02",
+            "text": "What is an example of a workload suitable for introductory Hadoop batch processing?",
+            "options": [
+              "Counting terms across a large collection of stored files",
+              "Updating one screen pixel per click",
+              "Rendering a small local menu",
+              "Handling an individual keyboard event instantly"
+            ],
+            "videoRef": "3PAl0y067Ag",
+            "kind": "conceptual",
+            "videoTitle": "1. Meet Hadoop | أهلاً هادووب"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-foundations.q03",
+            "text": "Why move processing near distributed data when possible?",
+            "options": [
+              "To shrink every source file to zero bytes",
+              "To increase transfers across every worker",
+              "To guarantee that no worker can fail",
+              "To reduce large transfers over the network"
+            ],
+            "videoRef": "3PAl0y067Ag",
+            "kind": "analytical-reasoning",
+            "videoTitle": "1. Meet Hadoop | أهلاً هادووب"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-foundations.q04",
+            "text": "In map-side word counting, what should the mapper emit for each occurrence of word cat?",
+            "options": [
+              "A pair (1, cat) as the required grouping key",
+              "A single final global count",
+              "One total per worker with no word key",
+              "A pair (cat, 1)"
+            ],
+            "videoRef": "aAF67Px2euQ",
+            "kind": "code-interpretation",
+            "videoTitle": "2. MapReduce | خطط واختصر"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-foundations.q05",
+            "text": "What happens to intermediate records with the same key before reduce?",
+            "options": [
+              "They are delivered only to their original mapper",
+              "They are grouped for processing by the reducer responsible for that key",
+              "They are converted to raw files with no key",
+              "They are deleted as duplicates"
+            ],
+            "videoRef": "aAF67Px2euQ",
+            "kind": "conceptual",
+            "videoTitle": "2. MapReduce | خطط واختصر"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-foundations.q06",
+            "text": "A reducer receives values [1, 1, 1, 1] for one word. What count should it emit?",
+            "options": [
+              "4",
+              "3",
+              "1",
+              "16"
+            ],
+            "videoRef": "aAF67Px2euQ",
+            "kind": "code-output",
+            "videoTitle": "2. MapReduce | خطط واختصر"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-foundations.q07",
+            "text": "You want one result per distinct word, but your mapper uses line number as the key. What should change?",
+            "options": [
+              "Emit every file name as the key",
+              "Emit the word as the key",
+              "Use each mapper's machine name as the key",
+              "Remove all intermediate keys"
+            ],
+            "videoRef": "aAF67Px2euQ",
+            "kind": "debugging",
+            "videoTitle": "2. MapReduce | خطط واختصر"
+          }
+        ]
+      },
+      "project": {
+        "title": "Hadoop and MapReduce",
+        "description": "Design a mapper/reducer word-count flow on paper or in pseudocode."
+      }
+    },
+    {
+      "id": "hadoop-storage",
+      "order": 2,
+      "title": "HDFS, YARN and Hadoop I/O",
+      "goal": "Explain distributed storage, resource allocation and I/O.",
+      "prerequisiteStageIds": [
+        "hadoop-foundations"
+      ],
+      "estimatedHours": 4.76,
+      "videos": [
+        {
+          "id": "lesson-lNWdauMuV9Q",
+          "title": "3. The Hadoop Distributed File System | غرائب وعجائب هادووب في تخزين الملفات والحاجات",
+          "youtubeId": "lNWdauMuV9Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lNWdauMuV9Q",
+          "channel": "بالعربي Big Data",
+          "channelId": "UCFEnFy6vRzxYXslnY6mEweQ",
+          "language": null,
+          "durationSeconds": 3441,
+          "durationMin": 57,
+          "sourcePlaylistId": "PLrooD4hY1QqAK5pbBpcthLuMa-cXnXJLE",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-pUrGBkxpgZA",
+          "title": "4. YARN | توزيع الأرزاق",
+          "youtubeId": "pUrGBkxpgZA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pUrGBkxpgZA",
+          "channel": "بالعربي Big Data",
+          "channelId": "UCFEnFy6vRzxYXslnY6mEweQ",
+          "language": null,
+          "durationSeconds": 1651,
+          "durationMin": 28,
+          "sourcePlaylistId": "PLrooD4hY1QqAK5pbBpcthLuMa-cXnXJLE",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-RzOE7xGbUIs",
+          "title": "5. Hadoop I/O | الملفات المفعوصة في الحفظ والصون",
+          "youtubeId": "RzOE7xGbUIs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RzOE7xGbUIs",
+          "channel": "بالعربي Big Data",
+          "channelId": "UCFEnFy6vRzxYXslnY6mEweQ",
+          "language": null,
+          "durationSeconds": 1251,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLrooD4hY1QqAK5pbBpcthLuMa-cXnXJLE",
+          "sourcePlaylistPosition": 10
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-engineering.hadoop-storage.q01",
+            "text": "What is the main role of HDFS DataNodes?",
+            "options": [
+              "Render dashboard charts",
+              "Store and serve file block data",
+              "Maintain only the global directory namespace",
+              "Schedule all cluster computations"
+            ],
+            "videoRef": "lNWdauMuV9Q",
+            "kind": "conceptual",
+            "videoTitle": "3. The Hadoop Distributed File System | غرائب وعجائب هادووب في تخزين الملفات والحاجات"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-storage.q02",
+            "text": "What does an HDFS NameNode primarily maintain?",
+            "options": [
+              "Filesystem namespace and block-location metadata",
+              "The contents of every block in local memory",
+              "The reduce function's intermediate counters",
+              "Application containers' CPU scheduling"
+            ],
+            "videoRef": "lNWdauMuV9Q",
+            "kind": "conceptual",
+            "videoTitle": "3. The Hadoop Distributed File System | غرائب وعجائب هادووب في تخزين الملفات والحاجات"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-storage.q03",
+            "text": "What does block replication help HDFS tolerate?",
+            "options": [
+              "A defect in an analytics formula",
+              "Removal of the entire namespace with no backup",
+              "Deletion of every copy of the data",
+              "Loss of a DataNode holding one copy"
+            ],
+            "videoRef": "lNWdauMuV9Q",
+            "kind": "analytical-reasoning",
+            "videoTitle": "3. The Hadoop Distributed File System | غرائب وعجائب هادووب في تخزين الملفات والحاجات"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-storage.q04",
+            "text": "Which workload best fits the HDFS access model?",
+            "options": [
+              "Frequent edits to one character in a shared file",
+              "Streaming large files for batch analysis",
+              "Storing a single interactive button's state",
+              "Repeated tiny random in-place updates"
+            ],
+            "videoRef": "lNWdauMuV9Q",
+            "kind": "best-practice",
+            "videoTitle": "3. The Hadoop Distributed File System | غرائب وعجائب هادووب في تخزين الملفات والحاجات"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-storage.q05",
+            "text": "What does YARN manage for cluster applications?",
+            "options": [
+              "Only dashboard permissions",
+              "Schema names for a relational database",
+              "HDFS file content bytes",
+              "Computing resources and application execution"
+            ],
+            "videoRef": "pUrGBkxpgZA",
+            "kind": "conceptual",
+            "videoTitle": "4. YARN | توزيع الأرزاق"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-storage.q06",
+            "text": "Which YARN component manages containers on an individual worker node?",
+            "options": [
+              "ResourceManager",
+              "NameNode",
+              "NodeManager",
+              "ApplicationMaster alone"
+            ],
+            "videoRef": "pUrGBkxpgZA",
+            "kind": "code-interpretation",
+            "videoTitle": "4. YARN | توزيع الأرزاق"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-storage.q07",
+            "text": "What is a YARN container in resource allocation terms?",
+            "options": [
+              "An HDFS block replica",
+              "A folder with only input files",
+              "An allocated bundle of resources for execution on a node",
+              "A group of rows in a table"
+            ],
+            "videoRef": "pUrGBkxpgZA",
+            "kind": "conceptual",
+            "videoTitle": "4. YARN | توزيع الأرزاق"
+          },
+          {
+            "id": "data-analysis-engineering.hadoop-storage.q08",
+            "text": "Why can input compression help a Hadoop I/O workload?",
+            "options": [
+              "It can reduce bytes read or transferred, at a CPU cost",
+              "It removes all CPU work",
+              "It prevents all disk failures",
+              "It guarantees every job reads the same number of bytes"
+            ],
+            "videoRef": "RzOE7xGbUIs",
+            "kind": "analytical-reasoning",
+            "videoTitle": "5. Hadoop I/O | الملفات المفعوصة في الحفظ والصون"
+          }
+        ]
+      },
+      "project": {
+        "title": "HDFS, YARN and Hadoop I/O",
+        "description": "Design a small Hadoop batch job and trace its data and resource flow; optionally run it after validating lab setup."
+      }
+    }
+  ]
+}

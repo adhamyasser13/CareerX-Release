@@ -1,0 +1,65 @@
+.section {
+  margin-top: calc(var(--space) * 3);
+  padding: calc(var(--space) * 2);
+  background: var(--surface-card);
+  border: 2px solid var(--border-strong);
+  box-shadow: 4px 4px 0 var(--hard-shadow);
+}
+
+.heading {
+  margin: 0 0 var(--space);
+  scroll-margin-top: calc(var(--space) * 2);
+}
+
+.fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.fieldset + .fieldset { margin-block-start: calc(var(--space) * 2); }
+
+.legend {
+  padding: 0;
+  font-weight: 700;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space);
+  margin-top: var(--space);
+}
+
+.option {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space);
+  min-block-size: 36px;
+  padding: 0.25rem 0.65rem;
+  border: 2px solid var(--input-border);
+  background: var(--input-bg);
+  color: var(--input-text);
+  cursor: pointer;
+}
+
+.option:hover {
+  background: var(--secondary-hover);
+}
+
+.option:has(:checked) {
+  border-color: var(--text-accent);
+  background: var(--surface-selected);
+  color: var(--text-selected);
+}
+
+.option input {
+  margin: 0;
+  accent-color: var(--input-accent);
+}
+
+.system {
+  margin: var(--space) 0 0;
+  color: var(--text-secondary);
+}

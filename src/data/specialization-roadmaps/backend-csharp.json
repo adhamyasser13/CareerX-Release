@@ -1,0 +1,2731 @@
+{
+  "id": "backend-csharp",
+  "title": "C# / ASP.NET Core",
+  "level": "beginner",
+  "description": "C# / ASP.NET Core",
+  "prerequisites": "Basic HTML for views; confirm the supported SDK and SQL Server tooling before reproducing the project.",
+  "coverageNotes": "C# and ASP.NET Core MVC are supported, including SQL, EF migrations, DI, LINQ application, controllers, Razor views and upload. Startup.cs indicates older hosting conventions; exact runtime/EF versions are unverified. Web API, auth, automated testing and deployment remain gaps. MVC action verbs and return types alone do not prove JSON API coverage.",
+  "stages": [
+    {
+      "id": "csharp-basics",
+      "order": 1,
+      "title": "C# projects, types and control flow",
+      "goal": "Create a solution and work with values, arrays, expressions and conversions.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 7.68,
+      "videos": [
+        {
+          "id": "lesson-TxaZYXtZWCM",
+          "title": "#001 Introduction to C#.NET  [ شرح بالعربي ]  #metigator #csharp",
+          "youtubeId": "TxaZYXtZWCM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TxaZYXtZWCM",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 1764,
+          "durationMin": 29,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-t2aMZFzV3jI",
+          "title": "#002 Solution And Project in C#  [ شرح بالعربي ]   #metigator #solution #project #csproj #sln",
+          "youtubeId": "t2aMZFzV3jI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=t2aMZFzV3jI",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 2323,
+          "durationMin": 39,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-j87UkenRf7k",
+          "title": "#003  Variables in C# [ شرح بالعربي ]  #variables #local #global #metigator",
+          "youtubeId": "j87UkenRf7k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=j87UkenRf7k",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 1665,
+          "durationMin": 28,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-D9VD0mn6mss",
+          "title": "#004  Boolean Types & Operators in C# [ شرح بالعربي ]  #metigator #bool #logicaloperators",
+          "youtubeId": "D9VD0mn6mss",
+          "youtubeUrl": "https://www.youtube.com/watch?v=D9VD0mn6mss",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 2157,
+          "durationMin": 36,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-XTB3V6R1L-c",
+          "title": "#005 Arrays in C#  [ شرح بالعربي ]",
+          "youtubeId": "XTB3V6R1L-c",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XTB3V6R1L-c",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 1462,
+          "durationMin": 24,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-eOqTJWuCXho",
+          "title": "#006 Expressions in C# [ شرح بالعربي ]  #metigator  #expression",
+          "youtubeId": "eOqTJWuCXho",
+          "youtubeUrl": "https://www.youtube.com/watch?v=eOqTJWuCXho",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 4272,
+          "durationMin": 71,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-ByIQf4VS2d4",
+          "title": "#007 Casting / Type Conversion in C# [ شرح بالعربي ]  #casting #boxing #convert #parse",
+          "youtubeId": "ByIQf4VS2d4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ByIQf4VS2d4",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 3198,
+          "durationMin": 53,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 8
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.csharp-basics.q01",
+            "text": "Which part of .NET executes managed C# programs?",
+            "options": [
+              "The C# source editor",
+              "The NuGet feed",
+              "The common language runtime",
+              "The solution file"
+            ],
+            "videoRef": "TxaZYXtZWCM",
+            "kind": "conceptual",
+            "videoTitle": "#001 Introduction to C#.NET  [ شرح بالعربي ]  #metigator #csharp"
+          },
+          {
+            "id": "backend-csharp.csharp-basics.q02",
+            "text": "What can a Visual Studio solution group together?",
+            "options": [
+              "Only files in an array",
+              "Only one C# statement",
+              "Only built executable files",
+              "Several related projects"
+            ],
+            "videoRef": "t2aMZFzV3jI",
+            "kind": "conceptual",
+            "videoTitle": "#002 Solution And Project in C#  [ شرح بالعربي ]   #metigator #solution #project #csproj #sln"
+          },
+          {
+            "id": "backend-csharp.csharp-basics.q03",
+            "text": "What type is inferred for var points = 12; in C#?",
+            "options": [
+              "bool",
+              "string",
+              "int",
+              "double"
+            ],
+            "videoRef": "j87UkenRf7k",
+            "kind": "code-interpretation",
+            "videoTitle": "#003  Variables in C# [ شرح بالعربي ]  #variables #local #global #metigator"
+          },
+          {
+            "id": "backend-csharp.csharp-basics.q04",
+            "text": "After var total = 5;, why does total = \"five\"; fail compilation?",
+            "options": [
+              "var variables are always constant",
+              "The literal is interpreted as char",
+              "The assignment needs parentheses",
+              "total was inferred as int"
+            ],
+            "videoRef": "j87UkenRf7k",
+            "kind": "debugging",
+            "videoTitle": "#003  Variables in C# [ شرح بالعربي ]  #variables #local #global #metigator"
+          },
+          {
+            "id": "backend-csharp.csharp-basics.q05",
+            "text": "What does true && false evaluate to?",
+            "options": [
+              "true",
+              "false",
+              "null",
+              "0"
+            ],
+            "videoRef": "D9VD0mn6mss",
+            "kind": "code-output",
+            "videoTitle": "#004  Boolean Types & Operators in C# [ شرح بالعربي ]  #metigator #bool #logicaloperators"
+          },
+          {
+            "id": "backend-csharp.csharp-basics.q06",
+            "text": "What is !false in C#?",
+            "options": [
+              "false",
+              "true",
+              "null",
+              "0"
+            ],
+            "videoRef": "D9VD0mn6mss",
+            "kind": "code-output",
+            "videoTitle": "#004  Boolean Types & Operators in C# [ شرح بالعربي ]  #metigator #bool #logicaloperators"
+          },
+          {
+            "id": "backend-csharp.csharp-basics.q07",
+            "text": "What is the Length of new int[4]?",
+            "options": [
+              "5",
+              "0",
+              "3",
+              "4"
+            ],
+            "videoRef": "XTB3V6R1L-c",
+            "kind": "conceptual",
+            "videoTitle": "#005 Arrays in C#  [ شرح بالعربي ]"
+          },
+          {
+            "id": "backend-csharp.csharp-basics.q08",
+            "text": "What is the value of new int[] { 4, 6, 8 }[1]?",
+            "options": [
+              "6",
+              "1",
+              "8",
+              "4"
+            ],
+            "videoRef": "XTB3V6R1L-c",
+            "kind": "code-output",
+            "videoTitle": "#005 Arrays in C#  [ شرح بالعربي ]"
+          },
+          {
+            "id": "backend-csharp.csharp-basics.q09",
+            "text": "What is the C# integer result of (2 + 3) * 2?",
+            "options": [
+              "14",
+              "12",
+              "10",
+              "8"
+            ],
+            "videoRef": "eOqTJWuCXho",
+            "kind": "code-output",
+            "videoTitle": "#006 Expressions in C# [ شرح بالعربي ]  #metigator  #expression"
+          },
+          {
+            "id": "backend-csharp.csharp-basics.q10",
+            "text": "What is the result of (int)7.9 in C#?",
+            "options": [
+              "7",
+              "A parse exception",
+              "7.9",
+              "8"
+            ],
+            "videoRef": "ByIQf4VS2d4",
+            "kind": "code-interpretation",
+            "videoTitle": "#007 Casting / Type Conversion in C# [ شرح بالعربي ]  #casting #boxing #convert #parse"
+          }
+        ]
+      },
+      "project": {
+        "title": "C# projects, types and control flow",
+        "description": "Build a grade conversion utility; use the MVC prerequisite bridge for branching and loops."
+      }
+    },
+    {
+      "id": "csharp-flow",
+      "order": 2,
+      "title": "C# branching and loops bridge",
+      "goal": "Use branching and loops in the console before moving into application classes.",
+      "prerequisiteStageIds": [
+        "csharp-basics"
+      ],
+      "estimatedHours": 2.61,
+      "videos": [
+        {
+          "id": "lesson-U0Kbr3QuLXw",
+          "title": "7. Decision making in C#, If Else, Switch Case بالعربي",
+          "youtubeId": "U0Kbr3QuLXw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=U0Kbr3QuLXw",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 453,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-I_6LHSekFos",
+          "title": "9. تطبيق: Decision Making in C#, IF Else & Switch Case , How to debug the code",
+          "youtubeId": "I_6LHSekFos",
+          "youtubeUrl": "https://www.youtube.com/watch?v=I_6LHSekFos",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 710,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-lgvoBYw9zfs",
+          "title": "10. Introduction about loops in C#",
+          "youtubeId": "lgvoBYw9zfs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lgvoBYw9zfs",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 67,
+          "durationMin": 1,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-2Yo81KCh1EI",
+          "title": "11. For loop, While Loop, Do While Loop in C#",
+          "youtubeId": "2Yo81KCh1EI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2Yo81KCh1EI",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 336,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-PRTva0WzT9Y",
+          "title": "13. تطبيق: Loops in C# with debug",
+          "youtubeId": "PRTva0WzT9Y",
+          "youtubeUrl": "https://www.youtube.com/watch?v=PRTva0WzT9Y",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 635,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 14
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.csharp-flow.q01",
+            "text": "An if checks price > 100, followed by else if price > 50. For price 120, which branch runs?",
+            "options": [
+              "Only the else if branch",
+              "Both branches",
+              "Only the first branch",
+              "The final else branch"
+            ],
+            "videoRef": "U0Kbr3QuLXw",
+            "kind": "code-interpretation",
+            "videoTitle": "7. Decision making in C#, If Else, Switch Case بالعربي"
+          },
+          {
+            "id": "backend-csharp.csharp-flow.q02",
+            "text": "A discount should apply when total is exactly 100 or higher. What fixes a condition written as total > 100?",
+            "options": [
+              "Use total <= 100",
+              "Use total < 100",
+              "Use total == 100",
+              "Use total >= 100"
+            ],
+            "videoRef": "I_6LHSekFos",
+            "kind": "debugging",
+            "videoTitle": "9. تطبيق: Decision Making in C#, IF Else & Switch Case , How to debug the code"
+          },
+          {
+            "id": "backend-csharp.csharp-flow.q03",
+            "text": "Why use a loop when adding five successive readings?",
+            "options": [
+              "To repeat the same operation with changing readings",
+              "To convert every reading into a new type",
+              "To select one case without repeating it",
+              "To create five unrelated programs"
+            ],
+            "videoRef": "lgvoBYw9zfs",
+            "kind": "conceptual",
+            "videoTitle": "10. Introduction about loops in C#"
+          },
+          {
+            "id": "backend-csharp.csharp-flow.q04",
+            "text": "What values does i take inside for (int i = 1; i <= 3; i++)?",
+            "options": [
+              "1, 2",
+              "1, 2, 3",
+              "0, 1, 2",
+              "1, 2, 3, 4"
+            ],
+            "videoRef": "2Yo81KCh1EI",
+            "kind": "code-output",
+            "videoTitle": "11. For loop, While Loop, Do While Loop in C#"
+          },
+          {
+            "id": "backend-csharp.csharp-flow.q05",
+            "text": "Which loop checks its condition after its body runs?",
+            "options": [
+              "while",
+              "do-while",
+              "foreach",
+              "for"
+            ],
+            "videoRef": "2Yo81KCh1EI",
+            "kind": "conceptual",
+            "videoTitle": "11. For loop, While Loop, Do While Loop in C#"
+          },
+          {
+            "id": "backend-csharp.csharp-flow.q06",
+            "text": "A while loop uses idx < readings.Length but never changes idx inside. Why can it hang?",
+            "options": [
+              "The same true condition can be evaluated forever",
+              "The array adds an element on every pass",
+              "Length decreases automatically",
+              "The condition uses floating-point division"
+            ],
+            "videoRef": "PRTva0WzT9Y",
+            "kind": "debugging",
+            "videoTitle": "13. تطبيق: Loops in C# with debug"
+          },
+          {
+            "id": "backend-csharp.csharp-flow.q07",
+            "text": "How can you inspect which discount branch ran without changing its condition?",
+            "options": [
+              "Set the input to zero inside the branch",
+              "Delete the else branch",
+              "Replace all branches with unconditional code",
+              "Set a breakpoint in each branch and run the same input"
+            ],
+            "videoRef": "I_6LHSekFos",
+            "kind": "practical",
+            "videoTitle": "9. تطبيق: Decision Making in C#, IF Else & Switch Case , How to debug the code"
+          }
+        ]
+      },
+      "project": {
+        "title": "C# branching and loops bridge",
+        "description": "Extend the grade utility to process a class list."
+      }
+    },
+    {
+      "id": "csharp-class-design",
+      "order": 3,
+      "title": "Classes, methods and object construction",
+      "goal": "Define fields, methods, constructors and properties.",
+      "prerequisiteStageIds": [
+        "csharp-flow"
+      ],
+      "estimatedHours": 4.89,
+      "videos": [
+        {
+          "id": "lesson-LEhv_owDo0o",
+          "title": "#008 OOP - Field & Constant in C# [ شرح بالعربي ]  #field #constant",
+          "youtubeId": "LEhv_owDo0o",
+          "youtubeUrl": "https://www.youtube.com/watch?v=LEhv_owDo0o",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 2565,
+          "durationMin": 43,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-GkmlPDc_5Dc",
+          "title": "#009 OOP - Methods in C# [ شرح بالعربي ]  #methods #byvalue #byreference",
+          "youtubeId": "GkmlPDc_5Dc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GkmlPDc_5Dc",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 3638,
+          "durationMin": 61,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-pkQHHS3XAa8",
+          "title": "#010 OOP - Constructor in C# [ شرح بالعربي ] #constructor",
+          "youtubeId": "pkQHHS3XAa8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pkQHHS3XAa8",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 3645,
+          "durationMin": 61,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-2LXzNQSTHTc",
+          "title": "#011  OOP -  Properties in C# [ شرح بالعربي ] #property",
+          "youtubeId": "2LXzNQSTHTc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2LXzNQSTHTc",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 2353,
+          "durationMin": 39,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 12
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.csharp-class-design.q01",
+            "text": "When is a field declared const appropriate?",
+            "options": [
+              "When it must be assigned from runtime input",
+              "When each object needs a different value",
+              "When its value is known at compile time and never changes",
+              "When it is updated whenever a property is read"
+            ],
+            "videoRef": "LEhv_owDo0o",
+            "kind": "conceptual",
+            "videoTitle": "#008 OOP - Field & Constant in C# [ شرح بالعربي ]  #field #constant"
+          },
+          {
+            "id": "backend-csharp.csharp-class-design.q02",
+            "text": "What allows a C# method to assign a new int value directly to the caller's variable?",
+            "options": [
+              "Returning void",
+              "Using static on the method",
+              "Passing that variable with ref in both declaration and call",
+              "Passing its value normally"
+            ],
+            "videoRef": "GkmlPDc_5Dc",
+            "kind": "code-interpretation",
+            "videoTitle": "#009 OOP - Methods in C# [ شرح بالعربي ]  #methods #byvalue #byreference"
+          },
+          {
+            "id": "backend-csharp.csharp-class-design.q03",
+            "text": "Which member can initialize instance state as new Product(...) runs?",
+            "options": [
+              "A constructor",
+              "A namespace declaration",
+              "A property getter",
+              "A final constant"
+            ],
+            "videoRef": "pkQHHS3XAa8",
+            "kind": "conceptual",
+            "videoTitle": "#010 OOP - Constructor in C# [ شرح بالعربي ] #constructor"
+          },
+          {
+            "id": "backend-csharp.csharp-class-design.q04",
+            "text": "A property may be read by other classes, but only the declaring class may set it. Which declaration fits?",
+            "options": [
+              "public int Count { get; set; }",
+              "public int Count { private get; set; }",
+              "private int Count { get; set; }",
+              "public int Count { get; private set; }"
+            ],
+            "videoRef": "2LXzNQSTHTc",
+            "kind": "practical",
+            "videoTitle": "#011  OOP -  Properties in C# [ شرح بالعربي ] #property"
+          },
+          {
+            "id": "backend-csharp.csharp-class-design.q05",
+            "text": "How should a method expose a computed total for its caller to use without printing it?",
+            "options": [
+              "Declare void and call Console.WriteLine",
+              "Declare its return type and return the total",
+              "Use a constructor instead of returning a value",
+              "Make the total a local variable and finish"
+            ],
+            "videoRef": "GkmlPDc_5Dc",
+            "kind": "practical",
+            "videoTitle": "#009 OOP - Methods in C# [ شرح بالعربي ]  #methods #byvalue #byreference"
+          }
+        ]
+      },
+      "project": {
+        "title": "Classes, methods and object construction",
+        "description": "Create Student and Course classes and instantiate valid records."
+      }
+    },
+    {
+      "id": "csharp-debug-value-types",
+      "order": 4,
+      "title": "Debugging, structs and enums",
+      "goal": "Debug execution and distinguish structs and enums in the domain model.",
+      "prerequisiteStageIds": [
+        "csharp-class-design"
+      ],
+      "estimatedHours": 2.83,
+      "videos": [
+        {
+          "id": "lesson-KM7oJW_XW8I",
+          "title": "#018  Debugging in C#  [ شرح بالعربي ]  #debugging  #logical  #runtime #syntax",
+          "youtubeId": "KM7oJW_XW8I",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KM7oJW_XW8I",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 1813,
+          "durationMin": 30,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-rhupFUHBwvY",
+          "title": "#019 Struct in C#  [ شرح بالعربي ]  #struct #valuetype",
+          "youtubeId": "rhupFUHBwvY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rhupFUHBwvY",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 2788,
+          "durationMin": 46,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 20
+        },
+        {
+          "id": "lesson-3pbfQ-ZDoyc",
+          "title": "#020 Enums in C# [ شرح بالعربي ]  #enum",
+          "youtubeId": "3pbfQ-ZDoyc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3pbfQ-ZDoyc",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 1967,
+          "durationMin": 33,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 21
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.csharp-debug-value-types.q01",
+            "text": "What debugger action executes the current line without entering a called method's body?",
+            "options": [
+              "Stop Debugging",
+              "Step Over",
+              "Step Into",
+              "Continue without a breakpoint"
+            ],
+            "videoRef": "KM7oJW_XW8I",
+            "kind": "debugging",
+            "videoTitle": "#018  Debugging in C#  [ شرح بالعربي ]  #debugging  #logical  #runtime #syntax"
+          },
+          {
+            "id": "backend-csharp.csharp-debug-value-types.q02",
+            "text": "An ordinary mutable struct containing an int field is copied to another variable. Changing only the original field leaves the copy how?",
+            "options": [
+              "It keeps its earlier int value",
+              "It becomes an object reference to the original",
+              "It always reflects the original field",
+              "It becomes null"
+            ],
+            "videoRef": "rhupFUHBwvY",
+            "kind": "code-interpretation",
+            "videoTitle": "#019 Struct in C#  [ شرح بالعربي ]  #struct #valuetype"
+          },
+          {
+            "id": "backend-csharp.csharp-debug-value-types.q03",
+            "text": "Why choose an enum for Pending, Active, and Closed?",
+            "options": [
+              "It replaces state transitions automatically",
+              "It makes all strings valid status values",
+              "It models a list of changing users",
+              "It gives the fixed alternatives descriptive names"
+            ],
+            "videoRef": "3pbfQ-ZDoyc",
+            "kind": "practical",
+            "videoTitle": "#020 Enums in C# [ شرح بالعربي ]  #enum"
+          }
+        ]
+      },
+      "project": {
+        "title": "Debugging, structs and enums",
+        "description": "Debug sample registry records and model enrollment status with an enum and a small value-type record."
+      }
+    },
+    {
+      "id": "csharp-contracts-errors",
+      "order": 5,
+      "title": "Inheritance, interfaces, generics and exceptions",
+      "goal": "Use inheritance, interfaces and generics, and handle invalid operations with exceptions.",
+      "prerequisiteStageIds": [
+        "csharp-debug-value-types"
+      ],
+      "estimatedHours": 4.88,
+      "videos": [
+        {
+          "id": "lesson-cw1BXqkok1k",
+          "title": "#021 Inheritance in C# [ شرح بالعربي ]  #inheritance  #oop",
+          "youtubeId": "cw1BXqkok1k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=cw1BXqkok1k",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 5317,
+          "durationMin": 89,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 22
+        },
+        {
+          "id": "lesson-02EEtFtes_0",
+          "title": "#022 Interface in C# [ شرح بالعربي ]  #interface #oop",
+          "youtubeId": "02EEtFtes_0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=02EEtFtes_0",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 1670,
+          "durationMin": 28,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 23
+        },
+        {
+          "id": "lesson-xE6bS6EfKAc",
+          "title": "#023 Generics in C# [ شرح بالعربي ]  #generics",
+          "youtubeId": "xE6bS6EfKAc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xE6bS6EfKAc",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 2380,
+          "durationMin": 40,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 24
+        },
+        {
+          "id": "lesson-mA1pOrYAHCU",
+          "title": "#025 Exceptions in C# [ شرح بالعربي ]  #exceptionhandling",
+          "youtubeId": "mA1pOrYAHCU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mA1pOrYAHCU",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 2799,
+          "durationMin": 47,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 26
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.csharp-contracts-errors.q01",
+            "text": "In class Dog : Animal, where Animal is a class, what is Dog?",
+            "options": [
+              "A derived class",
+              "An interface",
+              "An instance of Animal",
+              "A type alias"
+            ],
+            "videoRef": "cw1BXqkok1k",
+            "kind": "conceptual",
+            "videoTitle": "#021 Inheritance in C# [ شرح بالعربي ]  #inheritance  #oop"
+          },
+          {
+            "id": "backend-csharp.csharp-contracts-errors.q02",
+            "text": "Two unrelated storage classes must both expose Save. What lets callers use the same contract?",
+            "options": [
+              "Two fields with the same label",
+              "A namespace containing both files",
+              "An interface that both classes implement",
+              "One static field shared by the classes"
+            ],
+            "videoRef": "02EEtFtes_0",
+            "kind": "practical",
+            "videoTitle": "#022 Interface in C# [ شرح بالعربي ]  #interface #oop"
+          },
+          {
+            "id": "backend-csharp.csharp-contracts-errors.q03",
+            "text": "What does a generic type parameter T enable?",
+            "options": [
+              "Remove all type checking",
+              "Store only string values in every construction",
+              "Force all callers to derive from one concrete collection",
+              "Reuse the type definition with different concrete types"
+            ],
+            "videoRef": "xE6bS6EfKAc",
+            "kind": "conceptual",
+            "videoTitle": "#023 Generics in C# [ شرح بالعربي ]  #generics"
+          },
+          {
+            "id": "backend-csharp.csharp-contracts-errors.q04",
+            "text": "A specific exception handler is needed along with a general Exception handler. Where should the specific catch go?",
+            "options": [
+              "Inside a finally block",
+              "Before the general catch",
+              "After the general catch",
+              "Before the try block"
+            ],
+            "videoRef": "mA1pOrYAHCU",
+            "kind": "debugging",
+            "videoTitle": "#025 Exceptions in C# [ شرح بالعربي ]  #exceptionhandling"
+          }
+        ]
+      },
+      "project": {
+        "title": "Inheritance, interfaces, generics and exceptions",
+        "description": "Give the in-memory registry a typed interface and handle invalid registration attempts."
+      }
+    },
+    {
+      "id": "csharp-collections-iteration",
+      "order": 6,
+      "title": "Iteration, extension methods and collections",
+      "goal": "Traverse and organize records using iterators, extension methods, lists and dictionaries.",
+      "prerequisiteStageIds": [
+        "csharp-contracts-errors"
+      ],
+      "estimatedHours": 3.6,
+      "videos": [
+        {
+          "id": "lesson-qvqp9qJnigs",
+          "title": "#026 Enumerators Iterators in C# [ شرح بالعربي ] #ienumerator #ienumerable #icomparable",
+          "youtubeId": "qvqp9qJnigs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qvqp9qJnigs",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 2392,
+          "durationMin": 40,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 27
+        },
+        {
+          "id": "lesson-AdperlFqPWQ",
+          "title": "#028 Extension Methods  in C# [ شرح بالعربي ]  #extension #methods",
+          "youtubeId": "AdperlFqPWQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=AdperlFqPWQ",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 2659,
+          "durationMin": 44,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 29
+        },
+        {
+          "id": "lesson-HNmAzIRfwoI",
+          "title": "C# [032] Lists And Dictionaries",
+          "youtubeId": "HNmAzIRfwoI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=HNmAzIRfwoI",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 3405,
+          "durationMin": 57,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 33
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.csharp-collections-iteration.q01",
+            "text": "Why can a yield return iterator produce items one at a time?",
+            "options": [
+              "Its execution resumes as the enumerator advances",
+              "Its method is called once per array allocation",
+              "All items must be copied before the call returns",
+              "It runs only after the last item is read"
+            ],
+            "videoRef": "qvqp9qJnigs",
+            "kind": "code-interpretation",
+            "videoTitle": "#026 Enumerators Iterators in C# [ شرح بالعربي ] #ienumerator #ienumerable #icomparable"
+          },
+          {
+            "id": "backend-csharp.csharp-collections-iteration.q02",
+            "text": "In a classic C# extension method, what marks the first parameter as the receiver?",
+            "options": [
+              "The override method modifier",
+              "The ref return type",
+              "The this modifier before its type",
+              "The out modifier on every parameter"
+            ],
+            "videoRef": "AdperlFqPWQ",
+            "kind": "conceptual",
+            "videoTitle": "#028 Extension Methods  in C# [ شرح بالعربي ]  #extension #methods"
+          },
+          {
+            "id": "backend-csharp.csharp-collections-iteration.q03",
+            "text": "Which collection best fits looking up a student by a unique string ID?",
+            "options": [
+              "Queue<Student>",
+              "Dictionary<string, Student>",
+              "List<string>",
+              "List<Student>"
+            ],
+            "videoRef": "HNmAzIRfwoI",
+            "kind": "practical",
+            "videoTitle": "C# [032] Lists And Dictionaries"
+          }
+        ]
+      },
+      "project": {
+        "title": "Iteration, extension methods and collections",
+        "description": "Index registry entries by ID and add a reusable query over active enrollments."
+      }
+    },
+    {
+      "id": "csharp-streams-packages",
+      "order": 7,
+      "title": "Stream I/O and NuGet packages",
+      "goal": "Read and write data with streams and manage packages with NuGet.",
+      "prerequisiteStageIds": [
+        "csharp-collections-iteration"
+      ],
+      "estimatedHours": 3.75,
+      "videos": [
+        {
+          "id": "lesson-XG3AY2MDj7M",
+          "title": "#035  Stream I/O in C#  [ شرح بالعربي ]  #io #stream #files",
+          "youtubeId": "XG3AY2MDj7M",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XG3AY2MDj7M",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 5295,
+          "durationMin": 88,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 36
+        },
+        {
+          "id": "lesson-gErOvEKLyz8",
+          "title": "#036 Nuget Packages and Packaging in C#[  شرح بالعربي ]  #nuget #packaging",
+          "youtubeId": "gErOvEKLyz8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=gErOvEKLyz8",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 3693,
+          "durationMin": 62,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 37
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.csharp-streams-packages.q01",
+            "text": "Why use a stream when processing a very large file sequentially?",
+            "options": [
+              "It skips file permissions",
+              "It always compresses all data before reading",
+              "It makes every read operation synchronous",
+              "It can read chunks without loading the entire file into memory"
+            ],
+            "videoRef": "XG3AY2MDj7M",
+            "kind": "conceptual",
+            "videoTitle": "#035  Stream I/O in C#  [ شرح بالعربي ]  #io #stream #files"
+          },
+          {
+            "id": "backend-csharp.csharp-streams-packages.q02",
+            "text": "What reliably disposes a file stream when control leaves the scope, including on exceptions?",
+            "options": [
+              "A comment at the end of the method",
+              "A loop that resets its position",
+              "A using statement or declaration",
+              "Assigning null to its name"
+            ],
+            "videoRef": "XG3AY2MDj7M",
+            "kind": "best-practice",
+            "videoTitle": "#035  Stream I/O in C#  [ شرح بالعربي ]  #io #stream #files"
+          },
+          {
+            "id": "backend-csharp.csharp-streams-packages.q03",
+            "text": "What does package restore do for a NuGet-based project?",
+            "options": [
+              "Rewrites each package into source files",
+              "Obtains the dependencies declared by the project",
+              "Publishes a new package to all users",
+              "Deletes unused C# methods"
+            ],
+            "videoRef": "gErOvEKLyz8",
+            "kind": "practical",
+            "videoTitle": "#036 Nuget Packages and Packaging in C#[  شرح بالعربي ]  #nuget #packaging"
+          }
+        ]
+      },
+      "project": {
+        "title": "Stream I/O and NuGet packages",
+        "description": "Add a stream-based local export and configure a package in the practice project."
+      }
+    },
+    {
+      "id": "csharp-async-serialization",
+      "order": 8,
+      "title": "Async, serialization and null handling",
+      "goal": "Use asynchronous operations, serialize records and handle nullable values.",
+      "prerequisiteStageIds": [
+        "csharp-streams-packages"
+      ],
+      "estimatedHours": 5.36,
+      "videos": [
+        {
+          "id": "lesson-kDUDX3VJFEc",
+          "title": "#038 Asynchronous Programming in C# [ شرح بالعربي ]  #async #await #thread #task",
+          "youtubeId": "kDUDX3VJFEc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kDUDX3VJFEc",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 6977,
+          "durationMin": 116,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 39
+        },
+        {
+          "id": "lesson-N_e_L5SM4nY",
+          "title": "#039  Serialization in C#.NET [ شرح بالعربي ]   #serialization",
+          "youtubeId": "N_e_L5SM4nY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=N_e_L5SM4nY",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 3022,
+          "durationMin": 50,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 40
+        },
+        {
+          "id": "lesson-6-AdjwK43hM",
+          "title": "#043 Working with NULL in C# [  شرح بالعربي ]   #nullable_reference_types",
+          "youtubeId": "6-AdjwK43hM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6-AdjwK43hM",
+          "channel": "Metigator | عصام عبدالنبي",
+          "channelId": "UC3LuAsAnBmvD8Uh2L90wzzA",
+          "language": null,
+          "durationSeconds": 3893,
+          "durationMin": 65,
+          "sourcePlaylistId": "PL4n1Qos4Tb6SWPbJNpiznp-Ok4A8J_23l",
+          "sourcePlaylistPosition": 44
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.csharp-async-serialization.q01",
+            "text": "In async code, what does await on an incomplete Task allow the method to do?",
+            "options": [
+              "Force the current thread to busy-wait",
+              "Start a dedicated thread for every await",
+              "Suspend until the task completes without blocking the current thread just to wait",
+              "Discard the Task result automatically"
+            ],
+            "videoRef": "kDUDX3VJFEc",
+            "kind": "code-interpretation",
+            "videoTitle": "#038 Asynchronous Programming in C# [ شرح بالعربي ]  #async #await #thread #task"
+          },
+          {
+            "id": "backend-csharp.csharp-async-serialization.q02",
+            "text": "When a DTO is serialized to JSON, what is produced?",
+            "options": [
+              "A text representation of its serializable data",
+              "A new database table",
+              "A running copy of the object",
+              "A compiled class definition"
+            ],
+            "videoRef": "N_e_L5SM4nY",
+            "kind": "conceptual",
+            "videoTitle": "#039  Serialization in C#.NET [ شرح بالعربي ]   #serialization"
+          },
+          {
+            "id": "backend-csharp.csharp-async-serialization.q03",
+            "text": "What does user?.Name evaluate to when user is null?",
+            "options": [
+              "An empty string",
+              "null",
+              "A null-reference exception",
+              "The text \"Name\""
+            ],
+            "videoRef": "6-AdjwK43hM",
+            "kind": "code-interpretation",
+            "videoTitle": "#043 Working with NULL in C# [  شرح بالعربي ]   #nullable_reference_types"
+          },
+          {
+            "id": "backend-csharp.csharp-async-serialization.q04",
+            "text": "What does name ?? \"Guest\" return when name is an empty string?",
+            "options": [
+              "A Boolean false value",
+              "null",
+              "Guest",
+              "The empty string"
+            ],
+            "videoRef": "6-AdjwK43hM",
+            "kind": "code-output",
+            "videoTitle": "#043 Working with NULL in C# [  شرح بالعربي ]   #nullable_reference_types"
+          }
+        ]
+      },
+      "project": {
+        "title": "Async, serialization and null handling",
+        "description": "Add async save/load for the registry and handle absent data explicitly."
+      }
+    },
+    {
+      "id": "mvc-sql",
+      "order": 9,
+      "title": "SQL for the MVC project",
+      "goal": "Create tables, read and modify rows, and query relationships.",
+      "prerequisiteStageIds": [
+        "csharp-async-serialization"
+      ],
+      "estimatedHours": 3.93,
+      "videos": [
+        {
+          "id": "lesson-QYGBjNjUIss",
+          "title": "32. Introduction to SQL بالعربي",
+          "youtubeId": "QYGBjNjUIss",
+          "youtubeUrl": "https://www.youtube.com/watch?v=QYGBjNjUIss",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 92,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 33
+        },
+        {
+          "id": "lesson-VpqYxifgtNk",
+          "title": "33. SQL Data types",
+          "youtubeId": "VpqYxifgtNk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=VpqYxifgtNk",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 248,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 34
+        },
+        {
+          "id": "lesson-wHEvUtA5sOc",
+          "title": "34. Create, Remove, Switch database",
+          "youtubeId": "wHEvUtA5sOc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wHEvUtA5sOc",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 64,
+          "durationMin": 1,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 35
+        },
+        {
+          "id": "lesson-PIgCW3yxCYo",
+          "title": "35. تطبيق : Create, Remove, Switch database",
+          "youtubeId": "PIgCW3yxCYo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=PIgCW3yxCYo",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 178,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 36
+        },
+        {
+          "id": "lesson-rdmvV7clk9k",
+          "title": "36. Tables and Columns in SQL",
+          "youtubeId": "rdmvV7clk9k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rdmvV7clk9k",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 95,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 37
+        },
+        {
+          "id": "lesson-YhiCM7JWqZQ",
+          "title": "37. تطبيق : Create table , Switch Database using SQL",
+          "youtubeId": "YhiCM7JWqZQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YhiCM7JWqZQ",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 222,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 38
+        },
+        {
+          "id": "lesson-UXQBg45L7B4",
+          "title": "38. Insert data into table in the database using SQL",
+          "youtubeId": "UXQBg45L7B4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UXQBg45L7B4",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 100,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 39
+        },
+        {
+          "id": "lesson-PwQO8fZeRhU",
+          "title": "39. تطبيق : Insert data into table in the database using SQL",
+          "youtubeId": "PwQO8fZeRhU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=PwQO8fZeRhU",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 164,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 40
+        },
+        {
+          "id": "lesson-jfHlEG3YOp4",
+          "title": "40. select with condition [Where], And & OR, Select top Distinct in SQL",
+          "youtubeId": "jfHlEG3YOp4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jfHlEG3YOp4",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 209,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 41
+        },
+        {
+          "id": "lesson-GxHuIR16qKo",
+          "title": "41. Update and delete in SQL",
+          "youtubeId": "GxHuIR16qKo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GxHuIR16qKo",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 79,
+          "durationMin": 1,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 42
+        },
+        {
+          "id": "lesson-9SZ2kCTLqWI",
+          "title": "42. Sort the data ASC and DESC in SQL",
+          "youtubeId": "9SZ2kCTLqWI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9SZ2kCTLqWI",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 123,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 43
+        },
+        {
+          "id": "lesson-8b63dSfJrVo",
+          "title": "43. تطبيق",
+          "youtubeId": "8b63dSfJrVo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=8b63dSfJrVo",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 366,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 44
+        },
+        {
+          "id": "lesson-2uKmPmE6WEk",
+          "title": "44. Introductions to Aggregate functions, Group by and Having in SQL",
+          "youtubeId": "2uKmPmE6WEk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2uKmPmE6WEk",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 195,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 45
+        },
+        {
+          "id": "lesson-WSgLn5mh4Wg",
+          "title": "45. تطبيق : Aggregate functions, Alias names, Group by, Having بالعربي",
+          "youtubeId": "WSgLn5mh4Wg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=WSgLn5mh4Wg",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 260,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 46
+        },
+        {
+          "id": "lesson-mC_h1BjXVAE",
+          "title": "46. Introduction to SQL Constraints",
+          "youtubeId": "mC_h1BjXVAE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mC_h1BjXVAE",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 158,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 47
+        },
+        {
+          "id": "lesson-vIjI9cpACeo",
+          "title": "47. SQL Join بالعربي",
+          "youtubeId": "vIjI9cpACeo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vIjI9cpACeo",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 347,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 48,
+          "sharedLessonId": "foundation-sql-joins-mvc-v1"
+        },
+        {
+          "id": "lesson-v_gN7_5UJ-s",
+          "title": "48. تطبيق : SQL Join",
+          "youtubeId": "v_gN7_5UJ-s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=v_gN7_5UJ-s",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 454,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 49
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.mvc-sql.q01",
+            "text": "Which type is better suited to storing decimal currency values exactly to two decimal places?",
+            "options": [
+              "DECIMAL(10,2)",
+              "INT",
+              "FLOAT",
+              "VARCHAR(10)"
+            ],
+            "videoRef": "VpqYxifgtNk",
+            "kind": "practical",
+            "videoTitle": "33. SQL Data types"
+          },
+          {
+            "id": "backend-csharp.mvc-sql.q02",
+            "text": "In SQL Server, which statement selects the Training database as the current database?",
+            "options": [
+              "SELECT Training;",
+              "CREATE DATABASE Training;",
+              "ALTER TABLE Training;",
+              "USE Training;"
+            ],
+            "videoRef": "wHEvUtA5sOc",
+            "kind": "practical",
+            "videoTitle": "34. Create, Remove, Switch database"
+          },
+          {
+            "id": "backend-csharp.mvc-sql.q03",
+            "text": "What is the purpose of naming a data type in a CREATE TABLE column definition?",
+            "options": [
+              "To specify which kind of value the column can store",
+              "To rename the database when a row is inserted",
+              "To choose how the query is sorted",
+              "To name a foreign table automatically"
+            ],
+            "videoRef": "YhiCM7JWqZQ",
+            "kind": "conceptual",
+            "videoTitle": "37. تطبيق : Create table , Switch Database using SQL"
+          },
+          {
+            "id": "backend-csharp.mvc-sql.q04",
+            "text": "Which statement adds a new row to Students?",
+            "options": [
+              "SELECT Name FROM Students;",
+              "ALTER TABLE Students ADD Name varchar(30);",
+              "UPDATE Students SET Name = 'Mona';",
+              "INSERT INTO Students (Name) VALUES ('Mona');"
+            ],
+            "videoRef": "UXQBg45L7B4",
+            "kind": "code-interpretation",
+            "videoTitle": "38. Insert data into table in the database using SQL"
+          },
+          {
+            "id": "backend-csharp.mvc-sql.q05",
+            "text": "What does SELECT DISTINCT City FROM Students return?",
+            "options": [
+              "One row per distinct City value",
+              "One row per student with its ID",
+              "Only cities that appear more than once",
+              "Cities ordered alphabetically by default"
+            ],
+            "videoRef": "jfHlEG3YOp4",
+            "kind": "practical",
+            "videoTitle": "40. select with condition [Where], And & OR, Select top Distinct in SQL"
+          },
+          {
+            "id": "backend-csharp.mvc-sql.q06",
+            "text": "What protects a single-row UPDATE from affecting every row?",
+            "options": [
+              "An alias for the updated column",
+              "A WHERE clause that uniquely identifies the target row",
+              "Ordering result rows by the primary key",
+              "Naming the database before the statement"
+            ],
+            "videoRef": "GxHuIR16qKo",
+            "kind": "best-practice",
+            "videoTitle": "41. Update and delete in SQL"
+          },
+          {
+            "id": "backend-csharp.mvc-sql.q07",
+            "text": "Which sorting clause puts the highest scores first?",
+            "options": [
+              "ORDER BY Score ASC",
+              "WHERE Score DESC",
+              "ORDER BY Score DESC",
+              "GROUP BY Score"
+            ],
+            "videoRef": "9SZ2kCTLqWI",
+            "kind": "code-interpretation",
+            "videoTitle": "42. Sort the data ASC and DESC in SQL"
+          },
+          {
+            "id": "backend-csharp.mvc-sql.q08",
+            "text": "Which clause filters grouped courses to those with at least five registrations?",
+            "options": [
+              "WHERE COUNT(*) >= 5",
+              "GROUP BY COUNT(*) >= 5",
+              "HAVING COUNT(*) >= 5",
+              "ORDER BY COUNT(*) >= 5"
+            ],
+            "videoRef": "2uKmPmE6WEk",
+            "kind": "practical",
+            "videoTitle": "44. Introductions to Aggregate functions, Group by and Having in SQL"
+          },
+          {
+            "id": "backend-csharp.mvc-sql.q09",
+            "text": "Which constraint requires a StudentId value to refer to a valid student key when it is non-null?",
+            "options": [
+              "DEFAULT",
+              "CHECK on the field alone",
+              "UNIQUE",
+              "FOREIGN KEY"
+            ],
+            "videoRef": "mC_h1BjXVAE",
+            "kind": "conceptual",
+            "videoTitle": "46. Introduction to SQL Constraints"
+          },
+          {
+            "id": "backend-csharp.mvc-sql.q10",
+            "text": "Which join keeps all courses even when a course has no matching registration?",
+            "options": [
+              "Courses RIGHT JOIN Registrations",
+              "Courses LEFT JOIN Registrations",
+              "Courses INNER JOIN Registrations",
+              "Courses CROSS JOIN Registrations"
+            ],
+            "videoRef": "vIjI9cpACeo",
+            "kind": "practical",
+            "videoTitle": "47. SQL Join بالعربي"
+          }
+        ]
+      },
+      "project": {
+        "title": "SQL for the MVC project",
+        "description": "Prototype the registration schema and write join and summary queries."
+      }
+    },
+    {
+      "id": "mvc-ef",
+      "order": 10,
+      "title": "ASP.NET Core MVC and EF persistence",
+      "goal": "Create the MVC project, configure entities, context and migrations, and identify the request lifecycle.",
+      "prerequisiteStageIds": [
+        "mvc-sql"
+      ],
+      "estimatedHours": 7.2,
+      "videos": [
+        {
+          "id": "lesson-4rnZp_EGIWQ",
+          "title": "51. Introduction to EF بالعربي",
+          "youtubeId": "4rnZp_EGIWQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4rnZp_EGIWQ",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 186,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 52
+        },
+        {
+          "id": "lesson-3x50CdtO9kg",
+          "title": "52. EF Save changes, introduction to LINQ",
+          "youtubeId": "3x50CdtO9kg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3x50CdtO9kg",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 151,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 53
+        },
+        {
+          "id": "lesson-l-AtyR29dcY",
+          "title": "53. Introduction to Data Annotations in EF",
+          "youtubeId": "l-AtyR29dcY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=l-AtyR29dcY",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 166,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 54
+        },
+        {
+          "id": "lesson-m-YZY38AQ-U",
+          "title": "54. What is the database context in EF",
+          "youtubeId": "m-YZY38AQ-U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=m-YZY38AQ-U",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 72,
+          "durationMin": 1,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 55
+        },
+        {
+          "id": "lesson-UJ3IbNnfV84",
+          "title": "55. تطبيق : Create MVC Core Application, Install packages using Nuget",
+          "youtubeId": "UJ3IbNnfV84",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UJ3IbNnfV84",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 403,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 56
+        },
+        {
+          "id": "lesson-7jyjZmwNC2U",
+          "title": "56. تطبيق : Create Entity, Define the entity properties",
+          "youtubeId": "7jyjZmwNC2U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7jyjZmwNC2U",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 261,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 57
+        },
+        {
+          "id": "lesson-QD6i-bnY-EU",
+          "title": "57. تطبيق : Data Annotation in EF",
+          "youtubeId": "QD6i-bnY-EU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=QD6i-bnY-EU",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 356,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 58
+        },
+        {
+          "id": "lesson-tFS0hgO5boU",
+          "title": "58. تطبيق : Build and configure your Database context in EF",
+          "youtubeId": "tFS0hgO5boU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=tFS0hgO5boU",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 521,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 59
+        },
+        {
+          "id": "lesson-m-vV7Qvi1SE",
+          "title": "59. تطبيق: Work with Appsettings.json, connection string",
+          "youtubeId": "m-vV7Qvi1SE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=m-vV7Qvi1SE",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 404,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 60
+        },
+        {
+          "id": "lesson-OUMet6vSoLs",
+          "title": "60. تطبيق : startup.cs, Use EF Migrations to generate your database in SQL server",
+          "youtubeId": "OUMet6vSoLs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OUMet6vSoLs",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 485,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 61
+        },
+        {
+          "id": "lesson-97M_s4ToOcM",
+          "title": "62. Introduction about ASP.NET MVC and its Architecture",
+          "youtubeId": "97M_s4ToOcM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=97M_s4ToOcM",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 225,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 63
+        },
+        {
+          "id": "lesson-9SgxOFKN-V0",
+          "title": "63. Overview about MVC Action Methods, Action Methods return types",
+          "youtubeId": "9SgxOFKN-V0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9SgxOFKN-V0",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 124,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 64
+        },
+        {
+          "id": "lesson-KgJ9gZkBLDY",
+          "title": "64. Overview about MVC Action Filters",
+          "youtubeId": "KgJ9gZkBLDY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KgJ9gZkBLDY",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 84,
+          "durationMin": 1,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 65
+        },
+        {
+          "id": "lesson-yRnkpvFpN0Y",
+          "title": "65. Overview about MVC Action Selectors",
+          "youtubeId": "yRnkpvFpN0Y",
+          "youtubeUrl": "https://www.youtube.com/watch?v=yRnkpvFpN0Y",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 131,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 66
+        },
+        {
+          "id": "lesson-uX31i3Mb5-I",
+          "title": "66. Overview about Action Verbs in MVC",
+          "youtubeId": "uX31i3Mb5-I",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uX31i3Mb5-I",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 107,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 67
+        },
+        {
+          "id": "lesson-W56hSD6x2_0",
+          "title": "67. Overview about MVC Request life Cycle",
+          "youtubeId": "W56hSD6x2_0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=W56hSD6x2_0",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 223,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 68
+        },
+        {
+          "id": "lesson-_as6JqHH5XQ",
+          "title": "69. Create ASP.NET Core MVC project in Visual studio",
+          "youtubeId": "_as6JqHH5XQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_as6JqHH5XQ",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 324,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 70
+        },
+        {
+          "id": "lesson-OE8AD5mSfJg",
+          "title": "70. Overview about the project files and folders",
+          "youtubeId": "OE8AD5mSfJg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OE8AD5mSfJg",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 226,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 71
+        },
+        {
+          "id": "lesson-7ncH9-scb5g",
+          "title": "71. Create the first entity, install EF Nuget packages",
+          "youtubeId": "7ncH9-scb5g",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7ncH9-scb5g",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 541,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 72
+        },
+        {
+          "id": "lesson-V49nXwL87eI",
+          "title": "72. Set the Constraints in the entity properties using EF Data Annotations",
+          "youtubeId": "V49nXwL87eI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=V49nXwL87eI",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 356,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 73
+        },
+        {
+          "id": "lesson-KqSh199rbUI",
+          "title": "73. Continue creating the entities, set foreign key in EF",
+          "youtubeId": "KqSh199rbUI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KqSh199rbUI",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 594,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 74
+        },
+        {
+          "id": "lesson-6UdeZWUUzHo",
+          "title": "74. Create the registration entity",
+          "youtubeId": "6UdeZWUUzHo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6UdeZWUUzHo",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 231,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 75
+        },
+        {
+          "id": "lesson-jGDdcqOoUr4",
+          "title": "75. Configure EF in the project in detail [ Step 1]",
+          "youtubeId": "jGDdcqOoUr4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jGDdcqOoUr4",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 655,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 76
+        },
+        {
+          "id": "lesson-hWsNc8r0-q8",
+          "title": "76. Setup your connection string in appsettings.json [Step 2]",
+          "youtubeId": "hWsNc8r0-q8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hWsNc8r0-q8",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 197,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 77
+        },
+        {
+          "id": "lesson-5aITK22zI1g",
+          "title": "77. EF Migrations & Dependency injection",
+          "youtubeId": "5aITK22zI1g",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5aITK22zI1g",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 424,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 78
+        },
+        {
+          "id": "lesson-HHoOtWbChSE",
+          "title": "78. Continue with EF Migrations [Generate the database]",
+          "youtubeId": "HHoOtWbChSE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=HHoOtWbChSE",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 462,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 79
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.mvc-ef.q01",
+            "text": "What does Entity Framework let the app map to relational tables?",
+            "options": [
+              "HTTP status strings",
+              "Entity types and their properties",
+              "CSS classes and inline styles",
+              "Controller route names"
+            ],
+            "videoRef": "4rnZp_EGIWQ",
+            "kind": "conceptual",
+            "videoTitle": "51. Introduction to EF بالعربي"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q02",
+            "text": "After adding a new entity to a tracked DbContext, which call typically writes the insert?",
+            "options": [
+              "AsQueryable()",
+              "FirstOrDefault()",
+              "SaveChanges()",
+              "Add() alone"
+            ],
+            "videoRef": "3x50CdtO9kg",
+            "kind": "code-interpretation",
+            "videoTitle": "52. EF Save changes, introduction to LINQ"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q03",
+            "text": "Which data annotation marks a model property as required?",
+            "options": [
+              "[NotMapped]",
+              "[Required]",
+              "[Keyless]",
+              "[Display]"
+            ],
+            "videoRef": "l-AtyR29dcY",
+            "kind": "practical",
+            "videoTitle": "53. Introduction to Data Annotations in EF"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q04",
+            "text": "What responsibility does a DbContext have during a unit of work?",
+            "options": [
+              "Track entity changes and coordinate queries and saves",
+              "Render every Razor view",
+              "Manage stylesheet bundling",
+              "Replace the connection string with a URL route"
+            ],
+            "videoRef": "m-YZY38AQ-U",
+            "kind": "conceptual",
+            "videoTitle": "54. What is the database context in EF"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q05",
+            "text": "Which C# property type is appropriate for a simple entity identifier stored as an integer?",
+            "options": [
+              "int",
+              "DateTime",
+              "char",
+              "bool"
+            ],
+            "videoRef": "7jyjZmwNC2U",
+            "kind": "practical",
+            "videoTitle": "56. تطبيق : Create Entity, Define the entity properties"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q06",
+            "text": "The context receives the wrong database provider options. What should you inspect first?",
+            "options": [
+              "The result type of a controller action",
+              "The request path pattern",
+              "The Razor layout's body markup",
+              "The DbContext registration and provider setup"
+            ],
+            "videoRef": "tFS0hgO5boU",
+            "kind": "debugging",
+            "videoTitle": "58. تطبيق : Build and configure your Database context in EF"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q07",
+            "text": "Where should deployment-specific database credentials be supplied securely?",
+            "options": [
+              "Inside the template returned on error",
+              "Through public wwwroot files",
+              "Through a route segment in the URL",
+              "Through deployment configuration such as a secret or environment variable"
+            ],
+            "videoRef": "m-vV7Qvi1SE",
+            "kind": "best-practice",
+            "videoTitle": "59. تطبيق: Work with Appsettings.json, connection string"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q08",
+            "text": "Why generate an EF migration after a persistent model change?",
+            "options": [
+              "To update all controllers' action names",
+              "To add new route constraints",
+              "To describe the database schema changes needed for that model",
+              "To automatically regenerate template markup"
+            ],
+            "videoRef": "OUMet6vSoLs",
+            "kind": "conceptual",
+            "videoTitle": "60. تطبيق : startup.cs, Use EF Migrations to generate your database in SQL server"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q09",
+            "text": "What is the role of the view in an MVC app?",
+            "options": [
+              "Validate database driver versions",
+              "Register context services",
+              "Present a representation using model data",
+              "Manage the collection of database migrations"
+            ],
+            "videoRef": "97M_s4ToOcM",
+            "kind": "conceptual",
+            "videoTitle": "62. Introduction about ASP.NET MVC and its Architecture"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q10",
+            "text": "What does returning View(model) from an MVC action normally create?",
+            "options": [
+              "An HTTP redirect to another action",
+              "A raw SQL command",
+              "A view result with the supplied model",
+              "A route registration"
+            ],
+            "videoRef": "9SgxOFKN-V0",
+            "kind": "code-interpretation",
+            "videoTitle": "63. Overview about MVC Action Methods, Action Methods return types"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q11",
+            "text": "What can a controller action filter do?",
+            "options": [
+              "Run code before or after action execution",
+              "Turn routing into a database join",
+              "Change the browser's local stylesheet file",
+              "Create an EF entity property automatically"
+            ],
+            "videoRef": "KgJ9gZkBLDY",
+            "kind": "conceptual",
+            "videoTitle": "64. Overview about MVC Action Filters"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q12",
+            "text": "Which attribute restricts an MVC action to POST requests?",
+            "options": [
+              "[Key]",
+              "[HttpPost]",
+              "[Required]",
+              "[HttpGet]"
+            ],
+            "videoRef": "uX31i3Mb5-I",
+            "kind": "practical",
+            "videoTitle": "66. Overview about Action Verbs in MVC"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q13",
+            "text": "How can an Enrollment entity refer to a Student through its foreign-key value?",
+            "options": [
+              "Use a new unrelated random key each time the enrollment is read",
+              "Store StudentId that corresponds to a Student key",
+              "Store a duplicate of all Student columns",
+              "Use the view path as StudentId"
+            ],
+            "videoRef": "KqSh199rbUI",
+            "kind": "practical",
+            "videoTitle": "73. Continue creating the entities, set foreign key in EF"
+          },
+          {
+            "id": "backend-csharp.mvc-ef.q14",
+            "text": "A migration exists, but the target database is still missing its new table. What should you verify next?",
+            "options": [
+              "The controller action returns a different view",
+              "A Razor template has a new folder",
+              "The migration file uses the same name as the validation attribute",
+              "The migration was applied to the intended database"
+            ],
+            "videoRef": "HHoOtWbChSE",
+            "kind": "debugging",
+            "videoTitle": "78. Continue with EF Migrations [Generate the database]"
+          }
+        ]
+      },
+      "project": {
+        "title": "ASP.NET Core MVC and EF persistence",
+        "description": "Create the SQL-backed registration database and seed development records."
+      }
+    },
+    {
+      "id": "mvc-controllers",
+      "order": 11,
+      "title": "MVC controllers, LINQ and routing",
+      "goal": "Use controllers, routes, DI and LINQ for student registration operations.",
+      "prerequisiteStageIds": [
+        "mvc-ef"
+      ],
+      "estimatedHours": 6.64,
+      "videos": [
+        {
+          "id": "lesson-iz-BPcXwybM",
+          "title": "79. Overview about the controllers and action methods and action verbs",
+          "youtubeId": "iz-BPcXwybM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=iz-BPcXwybM",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 420,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 80
+        },
+        {
+          "id": "lesson-77bA6ZEkpCI",
+          "title": "80. Create the Student Controller and its action methods",
+          "youtubeId": "77bA6ZEkpCI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=77bA6ZEkpCI",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 457,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 81
+        },
+        {
+          "id": "lesson-x01h30v_K5A",
+          "title": "81. The relation between the Controllers and the views",
+          "youtubeId": "x01h30v_K5A",
+          "youtubeUrl": "https://www.youtube.com/watch?v=x01h30v_K5A",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 169,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 82
+        },
+        {
+          "id": "lesson-KNwjy6UXT50",
+          "title": "82. Organize your code in a professional way using factory design pattern",
+          "youtubeId": "KNwjy6UXT50",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KNwjy6UXT50",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 439,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 83
+        },
+        {
+          "id": "lesson-S9lT_R_WRRc",
+          "title": "83. Implement the interface",
+          "youtubeId": "S9lT_R_WRRc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=S9lT_R_WRRc",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 117,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 84
+        },
+        {
+          "id": "lesson-Rgx-kxVupIM",
+          "title": "84. Dealing with the database context",
+          "youtubeId": "Rgx-kxVupIM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Rgx-kxVupIM",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 184,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 85
+        },
+        {
+          "id": "lesson-TzcE2qN77rU",
+          "title": "85. Create the first LINQ Query to retrieve data, apply try and catch",
+          "youtubeId": "TzcE2qN77rU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TzcE2qN77rU",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 429,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 86
+        },
+        {
+          "id": "lesson-ACh_UHqMzzk",
+          "title": "86. Create, Delete Students & using LINQ query with condition",
+          "youtubeId": "ACh_UHqMzzk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ACh_UHqMzzk",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 440,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 87
+        },
+        {
+          "id": "lesson-nuGEnO7CsJY",
+          "title": "87. Register student in  a course",
+          "youtubeId": "nuGEnO7CsJY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nuGEnO7CsJY",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 146,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 88
+        },
+        {
+          "id": "lesson-bzX-dwGvyng",
+          "title": "88. Implement the interface & Dependency injection options overview",
+          "youtubeId": "bzX-dwGvyng",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bzX-dwGvyng",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 343,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 89
+        },
+        {
+          "id": "lesson-OFCfksASi9Q",
+          "title": "89. Implement the interface inside the student controller",
+          "youtubeId": "OFCfksASi9Q",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OFCfksASi9Q",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 186,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 90
+        },
+        {
+          "id": "lesson-afR0f0X14ik",
+          "title": "90. Everything related to the Teacher controller in 15 minutes",
+          "youtubeId": "afR0f0X14ik",
+          "youtubeUrl": "https://www.youtube.com/watch?v=afR0f0X14ik",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 979,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 91
+        },
+        {
+          "id": "lesson-EIAR8i0Fcgo",
+          "title": "91. Complete the room & the course controllers in 15 minutes",
+          "youtubeId": "EIAR8i0Fcgo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=EIAR8i0Fcgo",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 1003,
+          "durationMin": 17,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 92
+        },
+        {
+          "id": "lesson-7thwmgfctSg",
+          "title": "92. Overview about the route in MVC",
+          "youtubeId": "7thwmgfctSg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7thwmgfctSg",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 394,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 93
+        },
+        {
+          "id": "lesson-IkFW_J2MUrE",
+          "title": "93. Change the route in MVC",
+          "youtubeId": "IkFW_J2MUrE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=IkFW_J2MUrE",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 199,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 94
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.mvc-controllers.q01",
+            "text": "Which action design fits displaying a form and processing its submission?",
+            "options": [
+              "DELETE displays it and GET creates rows",
+              "GET displays it and POST processes it",
+              "POST displays it and GET changes stored data",
+              "GET processes it and HEAD displays it"
+            ],
+            "videoRef": "iz-BPcXwybM",
+            "kind": "practical",
+            "videoTitle": "79. Overview about the controllers and action methods and action verbs"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q02",
+            "text": "A student controller cannot find the ID requested by the client. Which result best communicates absence?",
+            "options": [
+              "RedirectToAction(\"Edit\")",
+              "Created()",
+              "Ok()",
+              "NotFound()"
+            ],
+            "videoRef": "77bA6ZEkpCI",
+            "kind": "practical",
+            "videoTitle": "80. Create the Student Controller and its action methods"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q03",
+            "text": "What can a controller pass so the view can render student records?",
+            "options": [
+              "A model object or collection",
+              "A physical controller file path",
+              "The browser location bar",
+              "Only the database connection string"
+            ],
+            "videoRef": "x01h30v_K5A",
+            "kind": "conceptual",
+            "videoTitle": "81. The relation between the Controllers and the views"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q04",
+            "text": "What does a factory normally centralize in this design?",
+            "options": [
+              "How a view gets its layout",
+              "How a browser sends a route value",
+              "How a collaborator is created",
+              "How a row is ordered in SQL"
+            ],
+            "videoRef": "KNwjy6UXT50",
+            "kind": "conceptual",
+            "videoTitle": "82. Organize your code in a professional way using factory design pattern"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q05",
+            "text": "Which dependency allows replacing a registration service implementation without rewriting the controller's contract?",
+            "options": [
+              "A view variable with the implementation name",
+              "An interface implemented by the services",
+              "A static SQL string in the controller",
+              "A hard-coded concrete instance in each action"
+            ],
+            "videoRef": "S9lT_R_WRRc",
+            "kind": "practical",
+            "videoTitle": "83. Implement the interface"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q06",
+            "text": "What is the safest normal lifetime for an EF DbContext used by a web action through dependency injection?",
+            "options": [
+              "A request-scoped context",
+              "A context stored in a client cookie",
+              "A global context shared forever",
+              "A new context for every property access"
+            ],
+            "videoRef": "Rgx-kxVupIM",
+            "kind": "best-practice",
+            "videoTitle": "84. Dealing with the database context"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q07",
+            "text": "What does students.Where(s => s.Active) represent?",
+            "options": [
+              "Every student sorted by Active",
+              "A single first active student",
+              "A count of active students",
+              "Students for whom Active is true"
+            ],
+            "videoRef": "TzcE2qN77rU",
+            "kind": "code-interpretation",
+            "videoTitle": "85. Create the first LINQ Query to retrieve data, apply try and catch"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q08",
+            "text": "When deleting one student selected by ID, what should happen before removing it?",
+            "options": [
+              "Remove the first student row",
+              "Look up that ID and handle an absent row",
+              "Use a view model as a tracked entity without a lookup",
+              "Clear the set and restore other rows"
+            ],
+            "videoRef": "ACh_UHqMzzk",
+            "kind": "practical",
+            "videoTitle": "86. Create, Delete Students & using LINQ query with condition"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q09",
+            "text": "A registration links one student and one course. What should the action check before saving it?",
+            "options": [
+              "The URL uses the default route order",
+              "Both display names are exactly equal",
+              "Both referenced IDs resolve to valid records",
+              "The two entities have the same primary-key value"
+            ],
+            "videoRef": "nuGEnO7CsJY",
+            "kind": "practical",
+            "videoTitle": "87. Register student in  a course"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q10",
+            "text": "What happens when a service is registered as transient in standard ASP.NET Core DI?",
+            "options": [
+              "One instance is shared per request by definition",
+              "The service is constructed only at app shutdown",
+              "A new instance is created on each resolution",
+              "One instance is shared by all requests"
+            ],
+            "videoRef": "bzX-dwGvyng",
+            "kind": "conceptual",
+            "videoTitle": "88. Implement the interface & Dependency injection options overview"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q11",
+            "text": "How does constructor injection supply a registered service to a controller?",
+            "options": [
+              "A route value is converted into the service",
+              "The view reads it from TempData",
+              "The browser posts the service as JSON",
+              "The container resolves it while creating the controller"
+            ],
+            "videoRef": "OFCfksASi9Q",
+            "kind": "code-interpretation",
+            "videoTitle": "89. Implement the interface inside the student controller"
+          },
+          {
+            "id": "backend-csharp.mvc-controllers.q12",
+            "text": "After changing a conventional route template, old hand-built links lead to 404s. What should you check?",
+            "options": [
+              "Whether generated URLs match the new route template",
+              "Whether the entity column types changed",
+              "Whether the model implements the service interface",
+              "Whether the view has a new CSS class"
+            ],
+            "videoRef": "IkFW_J2MUrE",
+            "kind": "debugging",
+            "videoTitle": "93. Change the route in MVC"
+          }
+        ]
+      },
+      "project": {
+        "title": "MVC controllers, LINQ and routing",
+        "description": "Implement registration and roster actions with a service interface."
+      }
+    },
+    {
+      "id": "mvc-views",
+      "order": 12,
+      "title": "MVC views, forms and uploads",
+      "goal": "Render views, submit forms and handle the course’s upload workflow.",
+      "prerequisiteStageIds": [
+        "mvc-controllers"
+      ],
+      "estimatedHours": 7.4,
+      "videos": [
+        {
+          "id": "lesson-Q6qIo52ibNA",
+          "title": "94. Overview about MVC Views [Views Engine]",
+          "youtubeId": "Q6qIo52ibNA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Q6qIo52ibNA",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 215,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 95
+        },
+        {
+          "id": "lesson-yUofSSYa35A",
+          "title": "95. Create the views of the action in all controllers",
+          "youtubeId": "yUofSSYa35A",
+          "youtubeUrl": "https://www.youtube.com/watch?v=yUofSSYa35A",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 333,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 96
+        },
+        {
+          "id": "lesson-RDEBfHnRaE4",
+          "title": "96. Pass model to view &Create HTML and C# in the view & use CSS in the view",
+          "youtubeId": "RDEBfHnRaE4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RDEBfHnRaE4",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 795,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 97
+        },
+        {
+          "id": "lesson-_3pklq8wQsQ",
+          "title": "97. Create HTML form & Submit data from view to controller",
+          "youtubeId": "_3pklq8wQsQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_3pklq8wQsQ",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 631,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 98
+        },
+        {
+          "id": "lesson-rrhpmPlGlTw",
+          "title": "98. Delete Action",
+          "youtubeId": "rrhpmPlGlTw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rrhpmPlGlTw",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 222,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 99
+        },
+        {
+          "id": "lesson-c87sBpXCJY0",
+          "title": "99. Full Layout in MVC, add navigation menu",
+          "youtubeId": "c87sBpXCJY0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=c87sBpXCJY0",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 831,
+          "durationMin": 14,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 100
+        },
+        {
+          "id": "lesson-zzk06OPWjEQ",
+          "title": "100. Return different views from different action methods, Check and debug the result",
+          "youtubeId": "zzk06OPWjEQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=zzk06OPWjEQ",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 450,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 101
+        },
+        {
+          "id": "lesson-OK9ndIquydw",
+          "title": "101. Continue creating the views",
+          "youtubeId": "OK9ndIquydw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OK9ndIquydw",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 638,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 102
+        },
+        {
+          "id": "lesson-qYCAkjdwjQc",
+          "title": "102. Continue creating the views, pass different model",
+          "youtubeId": "qYCAkjdwjQc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qYCAkjdwjQc",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 497,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 103
+        },
+        {
+          "id": "lesson-z8gnRYGgARo",
+          "title": "103. Continue creating the views and test the work",
+          "youtubeId": "z8gnRYGgARo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=z8gnRYGgARo",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 565,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 104
+        },
+        {
+          "id": "lesson-BqEaaDSBtw4",
+          "title": "104. View Model Concept",
+          "youtubeId": "BqEaaDSBtw4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=BqEaaDSBtw4",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 814,
+          "durationMin": 14,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 105
+        },
+        {
+          "id": "lesson-vUVJw11pi3s",
+          "title": "105. [ViewBag, ViewData, TempData], Casting in C#, Redirect to controller",
+          "youtubeId": "vUVJw11pi3s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vUVJw11pi3s",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 957,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 106
+        },
+        {
+          "id": "lesson-dwtJSKZ1_2Y",
+          "title": "106. wwwroot, Upload file, System.IO, GUID, Using Statement",
+          "youtubeId": "dwtJSKZ1_2Y",
+          "youtubeUrl": "https://www.youtube.com/watch?v=dwtJSKZ1_2Y",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 1060,
+          "durationMin": 18,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 107
+        },
+        {
+          "id": "lesson-CNk0gMlJy0A",
+          "title": "107. Show the uploaded image on the browser",
+          "youtubeId": "CNk0gMlJy0A",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CNk0gMlJy0A",
+          "channel": "Mustafa Radaideh",
+          "channelId": "UCfWs1zn5pwOwiG8UacAya5Q",
+          "language": null,
+          "durationSeconds": 635,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLP031NiNbUSTba3yQOEd3Nhyu38eaKz6k",
+          "sourcePlaylistPosition": 108
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-csharp.mvc-views.q01",
+            "text": "What does Razor combine to render a server-side view?",
+            "options": [
+              "Raw SQL and Windows environment variables",
+              "HTML markup and server-side C# expressions",
+              "CSS rules and database migrations only",
+              "HTTP headers and NuGet packages only"
+            ],
+            "videoRef": "Q6qIo52ibNA",
+            "kind": "conceptual",
+            "videoTitle": "94. Overview about MVC Views [Views Engine]"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q02",
+            "text": "If an action calls View() without naming a view, what name is ordinarily used for convention-based lookup?",
+            "options": [
+              "The action name",
+              "The entity table name",
+              "The selected layout name",
+              "The request body content"
+            ],
+            "videoRef": "yUofSSYa35A",
+            "kind": "code-interpretation",
+            "videoTitle": "95. Create the views of the action in all controllers"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q03",
+            "text": "What does @model StudentViewModel declare in a Razor view?",
+            "options": [
+              "The controller interface",
+              "The strongly typed model expected by the view",
+              "The default CSS file",
+              "The HTML form method"
+            ],
+            "videoRef": "RDEBfHnRaE4",
+            "kind": "practical",
+            "videoTitle": "96. Pass model to view &Create HTML and C# in the view & use CSS in the view"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q04",
+            "text": "An input posts under field name phoneNumber but the action binds only Email. What should you verify?",
+            "options": [
+              "That the page uses an outer layout",
+              "That the controller returns a named view",
+              "That the images are in wwwroot",
+              "That the submitted field names match the target binding properties"
+            ],
+            "videoRef": "_3pklq8wQsQ",
+            "kind": "debugging",
+            "videoTitle": "97. Create HTML form & Submit data from view to controller"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q05",
+            "text": "Which action method should perform the actual deletion after confirmation?",
+            "options": [
+              "A POST action for the confirmed deletion",
+              "A GET that deletes whenever the link is visited",
+              "Any request method as long as the ID is omitted",
+              "The view's layout renderer"
+            ],
+            "videoRef": "rrhpmPlGlTw",
+            "kind": "best-practice",
+            "videoTitle": "98. Delete Action"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q06",
+            "text": "Where does @RenderBody() in a layout put content?",
+            "options": [
+              "Inside a database migration",
+              "At the location of a static image",
+              "At the insertion point for the current view's main markup",
+              "Into the controller's request body"
+            ],
+            "videoRef": "c87sBpXCJY0",
+            "kind": "conceptual",
+            "videoTitle": "99. Full Layout in MVC, add navigation menu"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q07",
+            "text": "An action needs to render a template called Summary instead of its default view. Which call expresses that?",
+            "options": [
+              "return RedirectToAction(\"Summary\", model);",
+              "return Content(\"Summary\");",
+              "return View(\"Summary\", model);",
+              "return Ok(\"Summary\");"
+            ],
+            "videoRef": "zzk06OPWjEQ",
+            "kind": "practical",
+            "videoTitle": "100. Return different views from different action methods, Check and debug the result"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q08",
+            "text": "A Razor view expects StudentViewModel but the action supplies List<StudentViewModel>. What should you align?",
+            "options": [
+              "The TempData provider with a URL prefix",
+              "The layout folder with the database schema",
+              "The view's model type with the object passed by the action",
+              "The stylesheet selector with the controller name"
+            ],
+            "videoRef": "z8gnRYGgARo",
+            "kind": "debugging",
+            "videoTitle": "103. Continue creating the views and test the work"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q09",
+            "text": "A form needs only Name and Email from a larger entity. What is a focused input model?",
+            "options": [
+              "A URL string with all stored properties",
+              "A view model exposing only the intended form fields",
+              "A view model containing every database table",
+              "The entire database context"
+            ],
+            "videoRef": "BqEaaDSBtw4",
+            "kind": "best-practice",
+            "videoTitle": "104. View Model Concept"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q10",
+            "text": "A POST redirects to another action and a success message should appear on the next request. Which mechanism fits?",
+            "options": [
+              "ViewBag",
+              "A Razor @model directive",
+              "ViewData on the original request",
+              "TempData"
+            ],
+            "videoRef": "vUVJw11pi3s",
+            "kind": "practical",
+            "videoTitle": "105. [ViewBag, ViewData, TempData], Casting in C#, Redirect to controller"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q11",
+            "text": "Why generate a server-side unique filename for an uploaded image?",
+            "options": [
+              "To prevent all unauthorized reads automatically",
+              "To prove the uploaded bytes are a valid image",
+              "To remove the need for size limits",
+              "To avoid collisions and reduce dependence on the untrusted submitted name"
+            ],
+            "videoRef": "dwtJSKZ1_2Y",
+            "kind": "best-practice",
+            "videoTitle": "106. wwwroot, Upload file, System.IO, GUID, Using Statement"
+          },
+          {
+            "id": "backend-csharp.mvc-views.q12",
+            "text": "What should the img src value reference for an image served through public static files?",
+            "options": [
+              "The public URL for the saved asset",
+              "The original multipart form body",
+              "The controller's C# namespace",
+              "The server's absolute disk path"
+            ],
+            "videoRef": "CNk0gMlJy0A",
+            "kind": "practical",
+            "videoTitle": "107. Show the uploaded image on the browser"
+          }
+        ]
+      },
+      "project": {
+        "title": "MVC views, forms and uploads",
+        "description": "Finish the server-rendered registration UI with a local image-upload exercise."
+      }
+    }
+  ]
+}

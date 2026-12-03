@@ -1,0 +1,31 @@
+{
+  "about": "About",
+  "skip": "Skip to content",
+  "primary": "Primary",
+  "tracks": "Tracks",
+  "discover": "Discover",
+  "dashboard": "Dashboard",
+  "adminDashboard": "Admin Dashboard",
+  "profile": "Profile Settings",
+  "account": "Account",
+  "footer": "CareerX — Know where to start. Know what's next.",
+  "modeTo": {
+    "light": "Switch to light mode",
+    "dark": "Switch to dark mode"
+  },
+  "languageTo": {
+    "ar": "EN — Switch language to Arabic",
+    "en": "AR — Switch language to English"
+  },
+  "description": "CareerX gives computer science and engineering students one curated track at a time — know where to start, know what's next.",
+  "openMenu": "Open navigation",
+  "closeMenu": "Close navigation",
+  "loadingAccount": "Loading account",
+  "accountMenu": "Account menu",
+  "security": "Account & Security",
+  "signOut": "Sign out",
+  "signOutError": "Could not sign out. Please try again.",
+  "signIn": "Sign in",
+  "getStarted": "Get started",
+  "myProfile": "My Profile"
+}

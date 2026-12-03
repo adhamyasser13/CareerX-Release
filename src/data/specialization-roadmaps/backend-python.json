@@ -1,0 +1,2020 @@
+{
+  "id": "backend-python",
+  "title": "Python Backend",
+  "level": "beginner",
+  "description": "Python Backend",
+  "prerequisites": "Python syntax is taught from the beginning. Basic HTML helps with Django templates.",
+  "coverageNotes": "Django templates, ORM, forms and admin are supported. FastAPI, DRF, REST, verified auth/authorization, automated testing and deployment are gaps. Django version remains unverified.",
+  "stages": [
+    {
+      "id": "python-basics",
+      "order": 1,
+      "title": "Python syntax and input",
+      "goal": "Write small programs with values, strings, numbers and input.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 3.24,
+      "videos": [
+        {
+          "id": "lesson-mcqmcT8-v0o",
+          "title": "#2 كورس بايثون بالعربي | ماذا تحتاج لكي تتعلم بايثون",
+          "youtubeId": "mcqmcT8-v0o",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mcqmcT8-v0o",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 252,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-CFfGVwErnq4",
+          "title": "#3 كورس بايثون بالعربي | كتابة اول كود بايثون",
+          "youtubeId": "CFfGVwErnq4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CFfGVwErnq4",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 149,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-u3q-e9vOl8w",
+          "title": "#4 كورس بايثون بالعربي | Python Print() Function",
+          "youtubeId": "u3q-e9vOl8w",
+          "youtubeUrl": "https://www.youtube.com/watch?v=u3q-e9vOl8w",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 119,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-cBTU0BRWdG0",
+          "title": "#5 كورس بايثون بالعربي | قاعدة كتابة اكواد البايثون",
+          "youtubeId": "cBTU0BRWdG0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=cBTU0BRWdG0",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 326,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-Q7vd1ujtJ38",
+          "title": "#6 كورس بايثون بالعربي | المتغيرات",
+          "youtubeId": "Q7vd1ujtJ38",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Q7vd1ujtJ38",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 342,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-Eu56dMxAqNw",
+          "title": "#7 كورس بايثون بالعربي | التعليقات في لغة البايثون",
+          "youtubeId": "Eu56dMxAqNw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Eu56dMxAqNw",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 178,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-ZOhTcI74Mu0",
+          "title": "#8 كورس بايثون بالعربي | كيفية ربط النصوص concatenation في البايثون",
+          "youtubeId": "ZOhTcI74Mu0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ZOhTcI74Mu0",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 187,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-yIzPTlBXTSY",
+          "title": "#9 كورس بايثون بالعربي | انواع البيانات",
+          "youtubeId": "yIzPTlBXTSY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=yIzPTlBXTSY",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 370,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-_b5D8z_CbOU",
+          "title": "#10 كورس بايثون بالعربي | string النصوص",
+          "youtubeId": "_b5D8z_CbOU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_b5D8z_CbOU",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 411,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-nvU-7cnrP9s",
+          "title": "#11 كورس بايثون بالعربي | string methods النصوص",
+          "youtubeId": "nvU-7cnrP9s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nvU-7cnrP9s",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 299,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-jvHeAhTNAGc",
+          "title": "#12 كورس بايثون بالعربي | string methods النصوص الجزء الثاني",
+          "youtubeId": "jvHeAhTNAGc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jvHeAhTNAGc",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 240,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-LIbaUxoaMWk",
+          "title": "#13 كورس بايثون بالعربي | string methods النصوص الجزء الثالث",
+          "youtubeId": "LIbaUxoaMWk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=LIbaUxoaMWk",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 380,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-xBlrboM9HwY",
+          "title": "#14 كورس بايثون بالعربي | string methods النصوص الجزء الرابع",
+          "youtubeId": "xBlrboM9HwY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xBlrboM9HwY",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 315,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-yVsTRDf2j04",
+          "title": "#15 كورس بايثون بالعربي | numbers الارقام",
+          "youtubeId": "yVsTRDf2j04",
+          "youtubeUrl": "https://www.youtube.com/watch?v=yVsTRDf2j04",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 144,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-DLO1bYkWQuU",
+          "title": "#16 كورس بايثون بالعربي | numbers methods الارقام",
+          "youtubeId": "DLO1bYkWQuU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=DLO1bYkWQuU",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 234,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-Suxe7Yp8-7U",
+          "title": "#17 كورس بايثون بالعربي | numbers الارقام",
+          "youtubeId": "Suxe7Yp8-7U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Suxe7Yp8-7U",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 280,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 17
+        },
+        {
+          "id": "lesson-LAV-i9-WFl4",
+          "title": "#18 كورس بايثون بالعربي | input ادخالص البيانات من قبل المستخدم",
+          "youtubeId": "LAV-i9-WFl4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=LAV-i9-WFl4",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 244,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 18
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-python.python-basics.q01",
+            "text": "What does print(\"Go\", \"now\") display using the default separator?",
+            "options": [
+              "Gonow",
+              "\"Go\" \"now\"",
+              "Go, now",
+              "Go now"
+            ],
+            "videoRef": "u3q-e9vOl8w",
+            "kind": "code-output",
+            "videoTitle": "#4 كورس بايثون بالعربي | Python Print() Function"
+          },
+          {
+            "id": "backend-python.python-basics.q02",
+            "text": "A statement inside an indented block starts at a different depth from its neighboring statements. What should you inspect first?",
+            "options": [
+              "The output separator",
+              "The quote style",
+              "The block indentation",
+              "The variable type"
+            ],
+            "videoRef": "cBTU0BRWdG0",
+            "kind": "debugging",
+            "videoTitle": "#5 كورس بايثون بالعربي | قاعدة كتابة اكواد البايثون"
+          },
+          {
+            "id": "backend-python.python-basics.q03",
+            "text": "After x = 3 and then x = x + 2, what is x?",
+            "options": [
+              "5",
+              "6",
+              "2",
+              "3"
+            ],
+            "videoRef": "Q7vd1ujtJ38",
+            "kind": "code-output",
+            "videoTitle": "#6 كورس بايثون بالعربي | المتغيرات"
+          },
+          {
+            "id": "backend-python.python-basics.q04",
+            "text": "What does # explain the total do on its own line?",
+            "options": [
+              "Prints the remaining words",
+              "Adds a comment",
+              "Starts a function",
+              "Declares a string variable"
+            ],
+            "videoRef": "Eu56dMxAqNw",
+            "kind": "conceptual",
+            "videoTitle": "#7 كورس بايثون بالعربي | التعليقات في لغة البايثون"
+          },
+          {
+            "id": "backend-python.python-basics.q05",
+            "text": "What is \"web\" + \"app\"?",
+            "options": [
+              "web app",
+              "[\"web\", \"app\"]",
+              "webapp",
+              "web+app"
+            ],
+            "videoRef": "ZOhTcI74Mu0",
+            "kind": "code-output",
+            "videoTitle": "#8 كورس بايثون بالعربي | كيفية ربط النصوص concatenation في البايثون"
+          },
+          {
+            "id": "backend-python.python-basics.q06",
+            "text": "Which value is a Boolean rather than an integer or string?",
+            "options": [
+              "\"1\"",
+              "True",
+              "\"True\"",
+              "1"
+            ],
+            "videoRef": "yIzPTlBXTSY",
+            "kind": "conceptual",
+            "videoTitle": "#9 كورس بايثون بالعربي | انواع البيانات"
+          },
+          {
+            "id": "backend-python.python-basics.q07",
+            "text": "What is \"career\"[0]?",
+            "options": [
+              "c",
+              "a",
+              "career",
+              "r"
+            ],
+            "videoRef": "_b5D8z_CbOU",
+            "kind": "code-output",
+            "videoTitle": "#10 كورس بايثون بالعربي | string النصوص"
+          },
+          {
+            "id": "backend-python.python-basics.q08",
+            "text": "Which expression removes outer spaces from label while preserving spaces between words?",
+            "options": [
+              "label.replace(\" \", \"\")",
+              "label.lower()",
+              "label.split()",
+              "label.strip()"
+            ],
+            "videoRef": "nvU-7cnrP9s",
+            "kind": "practical",
+            "videoTitle": "#11 كورس بايثون بالعربي | string methods النصوص"
+          },
+          {
+            "id": "backend-python.python-basics.q09",
+            "text": "What is the result of 9 // 2?",
+            "options": [
+              "4.5",
+              "5",
+              "1",
+              "4"
+            ],
+            "videoRef": "yVsTRDf2j04",
+            "kind": "code-output",
+            "videoTitle": "#15 كورس بايثون بالعربي | numbers الارقام"
+          },
+          {
+            "id": "backend-python.python-basics.q10",
+            "text": "A user types 27. Why does age + 1 fail if age comes directly from input()?",
+            "options": [
+              "input returns a string",
+              "input returns a tuple",
+              "input returns a float",
+              "input returns a Boolean"
+            ],
+            "videoRef": "LAV-i9-WFl4",
+            "kind": "debugging",
+            "videoTitle": "#18 كورس بايثون بالعربي | input ادخالص البيانات من قبل المستخدم"
+          }
+        ]
+      },
+      "project": {
+        "title": "Python syntax and input",
+        "description": "Build an interactive unit converter."
+      }
+    },
+    {
+      "id": "python-control",
+      "order": 2,
+      "title": "Collections, functions and control flow",
+      "goal": "Process collections with branching, loops and functions.",
+      "prerequisiteStageIds": [
+        "python-basics"
+      ],
+      "estimatedHours": 4.29,
+      "videos": [
+        {
+          "id": "lesson-N3ythFgO4zI",
+          "title": "#20 كورس بايثون بالعربي | input مع النصوص",
+          "youtubeId": "N3ythFgO4zI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=N3ythFgO4zI",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 165,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 20
+        },
+        {
+          "id": "lesson-sCV55crjZ6M",
+          "title": "#21 كورس بايثون بالعربي | list القائمة",
+          "youtubeId": "sCV55crjZ6M",
+          "youtubeUrl": "https://www.youtube.com/watch?v=sCV55crjZ6M",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 278,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 21
+        },
+        {
+          "id": "lesson-OxJcAu3nbXo",
+          "title": "#22 كورس بايثون بالعربي | list methods القائمة",
+          "youtubeId": "OxJcAu3nbXo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OxJcAu3nbXo",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 398,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 22
+        },
+        {
+          "id": "lesson-9GZ6MH_hzF0",
+          "title": "#23 كورس بايثون بالعربي | tuples المجموعات",
+          "youtubeId": "9GZ6MH_hzF0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9GZ6MH_hzF0",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 136,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 23
+        },
+        {
+          "id": "lesson-R5Nxm0_3qXY",
+          "title": "#24 كورس بايثون بالعربي | dictionary المعاجم",
+          "youtubeId": "R5Nxm0_3qXY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=R5Nxm0_3qXY",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 261,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 24
+        },
+        {
+          "id": "lesson-Uc0qh0avxao",
+          "title": "#25 كورس بايثون بالعربي | set في البايثون",
+          "youtubeId": "Uc0qh0avxao",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Uc0qh0avxao",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 186,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 25
+        },
+        {
+          "id": "lesson-AOmv_gZIi6k",
+          "title": "#26 كورس بايثون بالعربي | set methods في البايثون",
+          "youtubeId": "AOmv_gZIi6k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=AOmv_gZIi6k",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 318,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 26
+        },
+        {
+          "id": "lesson-xB-3-qoTc_c",
+          "title": "#27 كورس بايثون بالعربي | function في البايثون",
+          "youtubeId": "xB-3-qoTc_c",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xB-3-qoTc_c",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 437,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 27,
+          "sharedLessonId": "foundation-python-functions-v1"
+        },
+        {
+          "id": "lesson-Go7P5Dexkhs",
+          "title": "#28 كورس بايثون بالعربي | function return في البايثون",
+          "youtubeId": "Go7P5Dexkhs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Go7P5Dexkhs",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 189,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 28
+        },
+        {
+          "id": "lesson-KZuU_EQkfUo",
+          "title": "#30 كورس بايثون بالعربي | الاداة الشرطية if في لغة اليثون",
+          "youtubeId": "KZuU_EQkfUo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KZuU_EQkfUo",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 576,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 30
+        },
+        {
+          "id": "lesson-4QaLaHi1-CI",
+          "title": "#31 كورس بايثون بالعربي | انشاء تطبيق احسب نتيجتك باستخدام البايثون",
+          "youtubeId": "4QaLaHi1-CI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4QaLaHi1-CI",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 234,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 31
+        },
+        {
+          "id": "lesson-qQCwe8EdpEg",
+          "title": "#32 كورس بايثون بالعربي | المقارنات if في لغة اليثون",
+          "youtubeId": "qQCwe8EdpEg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qQCwe8EdpEg",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 255,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 32
+        },
+        {
+          "id": "lesson-w267SMb5Cio",
+          "title": "#34 كورس بايثون بالعربي | while loop في لغة البايثون",
+          "youtubeId": "w267SMb5Cio",
+          "youtubeUrl": "https://www.youtube.com/watch?v=w267SMb5Cio",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 285,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 34
+        },
+        {
+          "id": "lesson--f1G5DwXxcQ",
+          "title": "#36 كورس بايثون بالعربي | for loop في لغة اليثون",
+          "youtubeId": "-f1G5DwXxcQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-f1G5DwXxcQ",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 162,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 36
+        },
+        {
+          "id": "lesson-In3gnv-7vy0",
+          "title": "#37 كورس بايثون بالعربي | for loop range في لغة اليثون",
+          "youtubeId": "In3gnv-7vy0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=In3gnv-7vy0",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 279,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 37
+        },
+        {
+          "id": "lesson-Lis5oURCkWc",
+          "title": "#38 كورس بايثون بالعربي | loop for dictionary في لغة البايثون",
+          "youtubeId": "Lis5oURCkWc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Lis5oURCkWc",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 478,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 38
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-python.python-control.q01",
+            "text": "What is [10, 20, 30][-1]?",
+            "options": [
+              "30",
+              "20",
+              "An index error",
+              "10"
+            ],
+            "videoRef": "sCV55crjZ6M",
+            "kind": "code-output",
+            "videoTitle": "#21 كورس بايثون بالعربي | list القائمة"
+          },
+          {
+            "id": "backend-python.python-control.q02",
+            "text": "You want to add [3, 4] as one nested item to values. Which call does that?",
+            "options": [
+              "values + [3, 4]",
+              "values.insert(0, 3)",
+              "values.extend([3, 4])",
+              "values.append([3, 4])"
+            ],
+            "videoRef": "OxJcAu3nbXo",
+            "kind": "practical",
+            "videoTitle": "#22 كورس بايثون بالعربي | list methods القائمة"
+          },
+          {
+            "id": "backend-python.python-control.q03",
+            "text": "Which literal makes a one-element tuple containing 7?",
+            "options": [
+              "{7}",
+              "(7,)",
+              "[7]",
+              "(7)"
+            ],
+            "videoRef": "9GZ6MH_hzF0",
+            "kind": "conceptual",
+            "videoTitle": "#23 كورس بايثون بالعربي | tuples المجموعات"
+          },
+          {
+            "id": "backend-python.python-control.q04",
+            "text": "Which expression returns 0 when the key \"stock\" is absent from dictionary d?",
+            "options": [
+              "d.get(\"stock\")",
+              "d[\"stock\"]",
+              "d.get(\"stock\", 0)",
+              "d.setdefault(\"stock\", 1)"
+            ],
+            "videoRef": "R5Nxm0_3qXY",
+            "kind": "practical",
+            "videoTitle": "#24 كورس بايثون بالعربي | dictionary المعاجم"
+          },
+          {
+            "id": "backend-python.python-control.q05",
+            "text": "How many elements are in {2, 2, 3}?",
+            "options": [
+              "3",
+              "4",
+              "2",
+              "1"
+            ],
+            "videoRef": "Uc0qh0avxao",
+            "kind": "code-output",
+            "videoTitle": "#25 كورس بايثون بالعربي | set في البايثون"
+          },
+          {
+            "id": "backend-python.python-control.q06",
+            "text": "Which operation keeps only items present in both sets a and b?",
+            "options": [
+              "a.intersection(b)",
+              "a.union(b)",
+              "a.difference(b)",
+              "a.symmetric_difference(b)"
+            ],
+            "videoRef": "AOmv_gZIi6k",
+            "kind": "practical",
+            "videoTitle": "#26 كورس بايثون بالعربي | set methods في البايثون"
+          },
+          {
+            "id": "backend-python.python-control.q07",
+            "text": "In def area(width, height):, what are width and height?",
+            "options": [
+              "Two values fixed at definition time",
+              "Parameters that receive argument values",
+              "Keys automatically read from a dictionary",
+              "Variables that exist only after return"
+            ],
+            "videoRef": "xB-3-qoTc_c",
+            "kind": "code-interpretation",
+            "videoTitle": "#27 كورس بايثون بالعربي | function في البايثون"
+          },
+          {
+            "id": "backend-python.python-control.q08",
+            "text": "A function calculates a total but the caller receives None. Which missing operation would send the total back?",
+            "options": [
+              "del total",
+              "print(total)",
+              "input(total)",
+              "return total"
+            ],
+            "videoRef": "Go7P5Dexkhs",
+            "kind": "debugging",
+            "videoTitle": "#28 كورس بايثون بالعربي | function return في البايثون"
+          },
+          {
+            "id": "backend-python.python-control.q09",
+            "text": "An if tests score >= 90 and an elif tests score >= 70. With score 95, which branch body runs?",
+            "options": [
+              "Only the elif branch",
+              "Neither branch",
+              "Both branches",
+              "Only the first branch"
+            ],
+            "videoRef": "KZuU_EQkfUo",
+            "kind": "code-interpretation",
+            "videoTitle": "#30 كورس بايثون بالعربي | الاداة الشرطية if في لغة اليثون"
+          },
+          {
+            "id": "backend-python.python-control.q10",
+            "text": "A while n > 0 loop must count down from 3, but its body never changes n. What fixes the termination issue?",
+            "options": [
+              "Decrease n on every required iteration",
+              "Move the initialization inside the loop",
+              "Reset n to 3 each iteration",
+              "Increase n when the condition is true"
+            ],
+            "videoRef": "w267SMb5Cio",
+            "kind": "debugging",
+            "videoTitle": "#34 كورس بايثون بالعربي | while loop في لغة البايثون"
+          },
+          {
+            "id": "backend-python.python-control.q11",
+            "text": "Which values does range(2, 7, 2) produce?",
+            "options": [
+              "2, 4, 6, 8",
+              "4, 6",
+              "2, 4, 6",
+              "2, 3, 4, 5, 6"
+            ],
+            "videoRef": "In3gnv-7vy0",
+            "kind": "code-output",
+            "videoTitle": "#37 كورس بايثون بالعربي | for loop range في لغة اليثون"
+          },
+          {
+            "id": "backend-python.python-control.q12",
+            "text": "Which loop header gives both keys and values of a dictionary d?",
+            "options": [
+              "for key, value in d.keys():",
+              "for key, value in d.items():",
+              "for key, value in enumerate(d):",
+              "for key, value in d.values():"
+            ],
+            "videoRef": "Lis5oURCkWc",
+            "kind": "practical",
+            "videoTitle": "#38 كورس بايثون بالعربي | loop for dictionary في لغة البايثون"
+          }
+        ]
+      },
+      "project": {
+        "title": "Collections, functions and control flow",
+        "description": "Build a reusable CLI inventory menu."
+      }
+    },
+    {
+      "id": "python-modules-oop",
+      "order": 3,
+      "title": "Files, exceptions, modules and OOP",
+      "goal": "Organize code into modules and classes and handle file errors.",
+      "prerequisiteStageIds": [
+        "python-control"
+      ],
+      "estimatedHours": 4.17,
+      "videos": [
+        {
+          "id": "lesson-NiKI7Jo2K0w",
+          "title": "#39 كورس بايثون بالعربي | شرح try except في البايثون",
+          "youtubeId": "NiKI7Jo2K0w",
+          "youtubeUrl": "https://www.youtube.com/watch?v=NiKI7Jo2K0w",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 372,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 39
+        },
+        {
+          "id": "lesson-sEdymyx60OQ",
+          "title": "#40 كورس بايثون بالعربي | شرح read files في البايثون",
+          "youtubeId": "sEdymyx60OQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=sEdymyx60OQ",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 316,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 40
+        },
+        {
+          "id": "lesson-Hahs-N6G4SY",
+          "title": "#41 كورس بايثون بالعربي | شرح files في البايثون",
+          "youtubeId": "Hahs-N6G4SY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Hahs-N6G4SY",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 404,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 41
+        },
+        {
+          "id": "lesson-WRzsvhHeTt4",
+          "title": "#42 كورس بايثون بالعربي | شرح formating 1 في البايثون",
+          "youtubeId": "WRzsvhHeTt4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=WRzsvhHeTt4",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 468,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 42
+        },
+        {
+          "id": "lesson-367jMVXhBvE",
+          "title": "#46 كورس بايثون بالعربي | شرح MODULES 1 في البايثون",
+          "youtubeId": "367jMVXhBvE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=367jMVXhBvE",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 391,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 46
+        },
+        {
+          "id": "lesson-SX9wkVvvuBY",
+          "title": "#47 كورس بايثون بالعربي | شرح MODULES 2 في البايثون",
+          "youtubeId": "SX9wkVvvuBY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=SX9wkVvvuBY",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 370,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 47
+        },
+        {
+          "id": "lesson-2iQ5snTVbyQ",
+          "title": "شرح OOP ما هي البرمجة الكائنية و ما هو ال object",
+          "youtubeId": "2iQ5snTVbyQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2iQ5snTVbyQ",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 209,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 48
+        },
+        {
+          "id": "lesson-20dqg24auNo",
+          "title": "شرح OOP ما هي البرمجة الكائنية و ما هو ال class",
+          "youtubeId": "20dqg24auNo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=20dqg24auNo",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 147,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 49
+        },
+        {
+          "id": "lesson-GtR1SZ2Z6x4",
+          "title": "كورس بايثون بالعربي | شرح oop 3 في البايثون",
+          "youtubeId": "GtR1SZ2Z6x4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GtR1SZ2Z6x4",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 483,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 50
+        },
+        {
+          "id": "lesson-NDnDEsFvbHQ",
+          "title": "كورس بايثون بالعربي | شرح oop 4 في البايثون",
+          "youtubeId": "NDnDEsFvbHQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=NDnDEsFvbHQ",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 306,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 51
+        },
+        {
+          "id": "lesson-h42cWaRApoo",
+          "title": "كورس بايثون بالعربي | شرح oop 5 في البايثون",
+          "youtubeId": "h42cWaRApoo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=h42cWaRApoo",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 346,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 52
+        },
+        {
+          "id": "lesson-Ckqdk728Ip0",
+          "title": "كورس بايثون بالعربي | شرح oop 6 في البايثون",
+          "youtubeId": "Ckqdk728Ip0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Ckqdk728Ip0",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 404,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OsG8dnisr_-2WGyx7lpgGEE",
+          "sourcePlaylistPosition": 53
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-python.python-modules-oop.q01",
+            "text": "Converting \"abc\" with int raises which exception should a handler for invalid numeric input catch?",
+            "options": [
+              "FileNotFoundError",
+              "KeyError",
+              "ValueError",
+              "IndexError"
+            ],
+            "videoRef": "NiKI7Jo2K0w",
+            "kind": "debugging",
+            "videoTitle": "#39 كورس بايثون بالعربي | شرح try except في البايثون"
+          },
+          {
+            "id": "backend-python.python-modules-oop.q02",
+            "text": "When does an except ValueError block run in a matching try statement?",
+            "options": [
+              "Whenever any exception is raised",
+              "Whenever the try finishes",
+              "When a ValueError is raised in that try block",
+              "Before the first try statement runs"
+            ],
+            "videoRef": "NiKI7Jo2K0w",
+            "kind": "code-interpretation",
+            "videoTitle": "#39 كورس بايثون بالعربي | شرح try except في البايثون"
+          },
+          {
+            "id": "backend-python.python-modules-oop.q03",
+            "text": "Which file method reads one line at a time?",
+            "options": [
+              "readlines()",
+              "read()",
+              "readline()",
+              "write()"
+            ],
+            "videoRef": "sEdymyx60OQ",
+            "kind": "practical",
+            "videoTitle": "#40 كورس بايثون بالعربي | شرح read files في البايثون"
+          },
+          {
+            "id": "backend-python.python-modules-oop.q04",
+            "text": "Which open mode adds another entry to the end of an existing log without truncating it?",
+            "options": [
+              "\"w\"",
+              "\"a\"",
+              "\"r\"",
+              "\"x\""
+            ],
+            "videoRef": "Hahs-N6G4SY",
+            "kind": "best-practice",
+            "videoTitle": "#41 كورس بايثون بالعربي | شرح files في البايثون"
+          },
+          {
+            "id": "backend-python.python-modules-oop.q05",
+            "text": "What is the value of \"Hello, {}\".format(\"Mona\")?",
+            "options": [
+              "Mona, Hello",
+              "Hello, \"Mona\"",
+              "Hello, {}Mona",
+              "Hello, Mona"
+            ],
+            "videoRef": "WRzsvhHeTt4",
+            "kind": "code-output",
+            "videoTitle": "#42 كورس بايثون بالعربي | شرح formating 1 في البايثون"
+          },
+          {
+            "id": "backend-python.python-modules-oop.q06",
+            "text": "After import math, how do you call the square-root function through the module name?",
+            "options": [
+              "sqrt(9)",
+              "math.sqrt(9)",
+              "sqrt.math(9)",
+              "math(9).sqrt"
+            ],
+            "videoRef": "367jMVXhBvE",
+            "kind": "practical",
+            "videoTitle": "#46 كورس بايثون بالعربي | شرح MODULES 1 في البايثون"
+          },
+          {
+            "id": "backend-python.python-modules-oop.q07",
+            "text": "After from math import ceil as round_up, which call uses the imported function?",
+            "options": [
+              "ceil(2.1)",
+              "round_up.ceil(2.1)",
+              "math.round_up(2.1)",
+              "round_up(2.1)"
+            ],
+            "videoRef": "SX9wkVvvuBY",
+            "kind": "code-interpretation",
+            "videoTitle": "#47 كورس بايثون بالعربي | شرح MODULES 2 في البايثون"
+          },
+          {
+            "id": "backend-python.python-modules-oop.q08",
+            "text": "Two independent cart objects have different totals. What should usually hold each total?",
+            "options": [
+              "One class constant",
+              "An instance attribute",
+              "The class name",
+              "One shared module variable"
+            ],
+            "videoRef": "2iQ5snTVbyQ",
+            "kind": "conceptual",
+            "videoTitle": "شرح OOP ما هي البرمجة الكائنية و ما هو ال object"
+          },
+          {
+            "id": "backend-python.python-modules-oop.q09",
+            "text": "Which statement best describes a class?",
+            "options": [
+              "It defines a type used to create objects",
+              "It stores only immutable numbers",
+              "It refers to one specific instance only",
+              "It is a file-reading operation"
+            ],
+            "videoRef": "20dqg24auNo",
+            "kind": "conceptual",
+            "videoTitle": "شرح OOP ما هي البرمجة الكائنية و ما هو ال class"
+          },
+          {
+            "id": "backend-python.python-modules-oop.q10",
+            "text": "In an ordinary instance method def show(self):, what does self represent?",
+            "options": [
+              "The instance receiving the method call",
+              "The imported module",
+              "The nearest parent class",
+              "The method's return value"
+            ],
+            "videoRef": "GtR1SZ2Z6x4",
+            "kind": "code-interpretation",
+            "videoTitle": "كورس بايثون بالعربي | شرح oop 3 في البايثون"
+          }
+        ]
+      },
+      "project": {
+        "title": "Files, exceptions, modules and OOP",
+        "description": "Persist CLI inventory records to a text file."
+      }
+    },
+    {
+      "id": "django-routing",
+      "order": 4,
+      "title": "Django setup, URLs and templates",
+      "goal": "Create a Django app and route requests to pages rendered from reusable templates.",
+      "prerequisiteStageIds": [
+        "python-modules-oop"
+      ],
+      "estimatedHours": 6.07,
+      "videos": [
+        {
+          "id": "lesson-UPFKAG9rYOE",
+          "title": "1 Django tutorial | كورس دجانجو | ما هو الدجانجو؟",
+          "youtubeId": "UPFKAG9rYOE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UPFKAG9rYOE",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 120,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-_MAdUhH49so",
+          "title": "2 Django tutorial | كورس دجانجو | تثبيت البيئة الافتراضية على النظام؟",
+          "youtubeId": "_MAdUhH49so",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_MAdUhH49so",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 207,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-jWnGoaOnW2A",
+          "title": "3 Django tutorial | كورس دجانجو | ceate project by django",
+          "youtubeId": "jWnGoaOnW2A",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jWnGoaOnW2A",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 456,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-ASCBwYq3IpE",
+          "title": "4 Django tutorial | كورس دجانجو | التعرف على ملفات المشروع",
+          "youtubeId": "ASCBwYq3IpE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ASCBwYq3IpE",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 541,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-wfDnZSEI970",
+          "title": "5 Django tutorial | كورس دجانجو | كيف يعمل دجانجو",
+          "youtubeId": "wfDnZSEI970",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wfDnZSEI970",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 203,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-9YA5dyUfNsI",
+          "title": "6 Django tutorial | كورس دجانجو | create apps",
+          "youtubeId": "9YA5dyUfNsI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9YA5dyUfNsI",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 556,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-fqI6nOlnqIg",
+          "title": "7 Django tutorial | كورس دجانجو | views",
+          "youtubeId": "fqI6nOlnqIg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=fqI6nOlnqIg",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 570,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-rFWkQjN6Kc0",
+          "title": "8 Django tutorial | كورس دجانجو | urls",
+          "youtubeId": "rFWkQjN6Kc0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rFWkQjN6Kc0",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 421,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-gYki_75QPV8",
+          "title": "9 Django tutorial | كورس دجانجو | templates",
+          "youtubeId": "gYki_75QPV8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=gYki_75QPV8",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 639,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-1cSPcVc_UTs",
+          "title": "10 Django tutorial | كورس دجانجو | context in views",
+          "youtubeId": "1cSPcVc_UTs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1cSPcVc_UTs",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 277,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-ueRIlG6KMfo",
+          "title": "11 Django tutorial | كورس دجانجو | filter DTL",
+          "youtubeId": "ueRIlG6KMfo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ueRIlG6KMfo",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 620,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-CsRafG1pt0w",
+          "title": "12 Django tutorial | كورس دجانجو | tags extends",
+          "youtubeId": "CsRafG1pt0w",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CsRafG1pt0w",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 473,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-GjsEwgb-YgA",
+          "title": "13 Django tutorial | كورس دجانجو | tags block",
+          "youtubeId": "GjsEwgb-YgA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GjsEwgb-YgA",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 363,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-F5F3qnKhphs",
+          "title": "14 Django tutorial | كورس دجانجو | tags include",
+          "youtubeId": "F5F3qnKhphs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=F5F3qnKhphs",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 305,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-ulVH5Wvr_eI",
+          "title": "15 Django tutorial | كورس دجانجو | tags if and for",
+          "youtubeId": "ulVH5Wvr_eI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ulVH5Wvr_eI",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 351,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-i_4an71mihc",
+          "title": "16 Django tutorial | كورس دجانجو | static files",
+          "youtubeId": "i_4an71mihc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=i_4an71mihc",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 951,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-pcLnM_PTo_A",
+          "title": "17 Django tutorial | كورس دجانجو | tags url",
+          "youtubeId": "pcLnM_PTo_A",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pcLnM_PTo_A",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 389,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 17
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-python.django-routing.q01",
+            "text": "Which task fits the role of Django in a typical web project?",
+            "options": [
+              "Serving as the relational database engine",
+              "Replacing the browser's HTML renderer",
+              "Handling server-side requests and constructing responses",
+              "Compiling CSS in the browser"
+            ],
+            "videoRef": "UPFKAG9rYOE",
+            "kind": "conceptual",
+            "videoTitle": "1 Django tutorial | كورس دجانجو | ما هو الدجانجو؟"
+          },
+          {
+            "id": "backend-python.django-routing.q02",
+            "text": "Why create a separate Python virtual environment for the site?",
+            "options": [
+              "To isolate the site's installed dependencies",
+              "To give each request a separate database",
+              "To isolate each template file",
+              "To publish static assets automatically"
+            ],
+            "videoRef": "_MAdUhH49so",
+            "kind": "best-practice",
+            "videoTitle": "2 Django tutorial | كورس دجانجو | تثبيت البيئة الافتراضية على النظام؟"
+          },
+          {
+            "id": "backend-python.django-routing.q03",
+            "text": "Which command normally creates a project skeleton named shop?",
+            "options": [
+              "python manage.py runserver shop",
+              "django-admin startproject shop",
+              "python manage.py startapp shop",
+              "django-admin check shop"
+            ],
+            "videoRef": "jWnGoaOnW2A",
+            "kind": "practical",
+            "videoTitle": "3 Django tutorial | كورس دجانجو | ceate project by django"
+          },
+          {
+            "id": "backend-python.django-routing.q04",
+            "text": "Which project file is the usual place for INSTALLED_APPS?",
+            "options": [
+              "settings.py",
+              "views.py",
+              "manage.py",
+              "urls.py"
+            ],
+            "videoRef": "ASCBwYq3IpE",
+            "kind": "conceptual",
+            "videoTitle": "4 Django tutorial | كورس دجانجو | التعرف على ملفات المشروع"
+          },
+          {
+            "id": "backend-python.django-routing.q05",
+            "text": "You want a reusable catalog component within an existing project. Which command generates its app skeleton?",
+            "options": [
+              "python manage.py runserver catalog",
+              "python manage.py startapp catalog",
+              "django-admin startproject catalog",
+              "python manage.py check catalog"
+            ],
+            "videoRef": "9YA5dyUfNsI",
+            "kind": "practical",
+            "videoTitle": "6 Django tutorial | كورس دجانجو | create apps"
+          },
+          {
+            "id": "backend-python.django-routing.q06",
+            "text": "What does a simple function-based Django view receive and return?",
+            "options": [
+              "A URL pattern and a settings dictionary",
+              "A template filename and a route name",
+              "A browser DOM element and its CSS class",
+              "An HTTP request and an HTTP response"
+            ],
+            "videoRef": "fqI6nOlnqIg",
+            "kind": "conceptual",
+            "videoTitle": "7 Django tutorial | كورس دجانجو | views"
+          },
+          {
+            "id": "backend-python.django-routing.q07",
+            "text": "With path(\"about/\", views.about), which function handles a matching request?",
+            "options": [
+              "settings.about",
+              "path.about",
+              "views.about",
+              "urls.about"
+            ],
+            "videoRef": "rFWkQjN6Kc0",
+            "kind": "code-interpretation",
+            "videoTitle": "8 Django tutorial | كورس دجانجو | urls"
+          },
+          {
+            "id": "backend-python.django-routing.q08",
+            "text": "Which context value lets a template access {{ title }}?",
+            "options": [
+              "{\"Catalog\": \"title\"}",
+              "[\"title\", \"Catalog\"]",
+              "{\"context\": \"Catalog\"}",
+              "{\"title\": \"Catalog\"}"
+            ],
+            "videoRef": "1cSPcVc_UTs",
+            "kind": "practical",
+            "videoTitle": "10 Django tutorial | كورس دجانجو | context in views"
+          },
+          {
+            "id": "backend-python.django-routing.q09",
+            "text": "What is the purpose of {% extends \"base.html\" %}?",
+            "options": [
+              "To register a static folder",
+              "To reuse a parent template layout",
+              "To request a JSON response",
+              "To mount another app's URLs"
+            ],
+            "videoRef": "CsRafG1pt0w",
+            "kind": "conceptual",
+            "videoTitle": "12 Django tutorial | كورس دجانجو | tags extends"
+          },
+          {
+            "id": "backend-python.django-routing.q10",
+            "text": "Which template tag renders an independent reusable navigation partial at the current location?",
+            "options": [
+              "include",
+              "url",
+              "extends",
+              "block"
+            ],
+            "videoRef": "F5F3qnKhphs",
+            "kind": "practical",
+            "videoTitle": "14 Django tutorial | كورس دجانجو | tags include"
+          },
+          {
+            "id": "backend-python.django-routing.q11",
+            "text": "A site logo is stored as a static asset. Which tag resolves its configured URL after loading the static library?",
+            "options": [
+              "{% url 'img/logo.png' %}",
+              "{% include 'img/logo.png' %}",
+              "{% static 'img/logo.png' %}",
+              "{% block logo %}"
+            ],
+            "videoRef": "i_4an71mihc",
+            "kind": "debugging",
+            "videoTitle": "16 Django tutorial | كورس دجانجو | static files"
+          },
+          {
+            "id": "backend-python.django-routing.q12",
+            "text": "Which practice keeps template links working when a route's path changes but its name stays the same?",
+            "options": [
+              "Repeat the old path in each page",
+              "Use include with the view name",
+              "Build links from template filenames",
+              "Build links with the url tag and route name"
+            ],
+            "videoRef": "pcLnM_PTo_A",
+            "kind": "best-practice",
+            "videoTitle": "17 Django tutorial | كورس دجانجو | tags url"
+          }
+        ]
+      },
+      "project": {
+        "title": "Django setup, URLs and templates",
+        "description": "Serve a product catalog shell with reusable navigation."
+      }
+    },
+    {
+      "id": "django-models",
+      "order": 5,
+      "title": "Django models, relationships and queries",
+      "goal": "Store related records, query them and display database-backed pages.",
+      "prerequisiteStageIds": [
+        "django-routing"
+      ],
+      "estimatedHours": 6.27,
+      "videos": [
+        {
+          "id": "lesson-MjpGveK-9Yo",
+          "title": "18 Django tutorial | كورس دجانجو | models",
+          "youtubeId": "MjpGveK-9Yo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=MjpGveK-9Yo",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 578,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 18
+        },
+        {
+          "id": "lesson-ZV_iJgMvIvQ",
+          "title": "19 Django tutorial | كورس دجانجو | models create table",
+          "youtubeId": "ZV_iJgMvIvQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ZV_iJgMvIvQ",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 633,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-tZRUYcgzv7U",
+          "title": "20 Django tutorial | كورس دجانجو | models add data in database",
+          "youtubeId": "tZRUYcgzv7U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=tZRUYcgzv7U",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 587,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 20
+        },
+        {
+          "id": "lesson-7JTMINRtiqM",
+          "title": "21 Django tutorial | كورس دجانجو | models show products on tamplate",
+          "youtubeId": "7JTMINRtiqM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7JTMINRtiqM",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 1066,
+          "durationMin": 18,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 21
+        },
+        {
+          "id": "lesson-O24vqRcRMN0",
+          "title": "22 Django tutorial | كورس دجانجو | models class Meta",
+          "youtubeId": "O24vqRcRMN0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=O24vqRcRMN0",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 422,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 22
+        },
+        {
+          "id": "lesson-YYUE86-lrrY",
+          "title": "23 Django tutorial | كورس دجانجو | models field methods",
+          "youtubeId": "YYUE86-lrrY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YYUE86-lrrY",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 789,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 23
+        },
+        {
+          "id": "lesson-qV4jMOK_uSc",
+          "title": "24 Django tutorial | كورس دجانجو | models create field date and time and datetimefield",
+          "youtubeId": "qV4jMOK_uSc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qV4jMOK_uSc",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 448,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 24
+        },
+        {
+          "id": "lesson-tFBzbGo_HsU",
+          "title": "25 Django tutorial | كورس دجانجو | models ما هي أنواع العلاقات بين الجداول في Relationship Database",
+          "youtubeId": "tFBzbGo_HsU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=tFBzbGo_HsU",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 1217,
+          "durationMin": 20,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 25
+        },
+        {
+          "id": "lesson-mlT8FC4Wltk",
+          "title": "26 Django tutorial | كورس دجانجو | query set by get and filter and all",
+          "youtubeId": "mlT8FC4Wltk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=mlT8FC4Wltk",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 982,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 26
+        },
+        {
+          "id": "lesson-GM2M2BRPnvA",
+          "title": "27 Django tutorial | كورس دجانجو | query set exclude and order by and count objects",
+          "youtubeId": "GM2M2BRPnvA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GM2M2BRPnvA",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 425,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 27
+        },
+        {
+          "id": "lesson-UNa2dP-Z7x0",
+          "title": "28 Django tutorial | كورس دجانجو | query set range and in and exact",
+          "youtubeId": "UNa2dP-Z7x0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UNa2dP-Z7x0",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 390,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 28
+        },
+        {
+          "id": "lesson-iBgmQEQash4",
+          "title": "29 Django tutorial | كورس دجانجو | media files media root media url",
+          "youtubeId": "iBgmQEQash4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=iBgmQEQash4",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 614,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 29
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-python.django-models.q01",
+            "text": "What does one instance of a normal Django model typically represent in the database?",
+            "options": [
+              "One database connection",
+              "One table row",
+              "One table column",
+              "One schema migration"
+            ],
+            "videoRef": "MjpGveK-9Yo",
+            "kind": "conceptual",
+            "videoTitle": "18 Django tutorial | كورس دجانجو | models"
+          },
+          {
+            "id": "backend-python.django-models.q02",
+            "text": "After generating a migration for a new model, which command applies it to the database?",
+            "options": [
+              "python manage.py makemigrations",
+              "python manage.py check",
+              "python manage.py startapp",
+              "python manage.py migrate"
+            ],
+            "videoRef": "ZV_iJgMvIvQ",
+            "kind": "practical",
+            "videoTitle": "19 Django tutorial | كورس دجانجو | models create table"
+          },
+          {
+            "id": "backend-python.django-models.q03",
+            "text": "Which call creates and persists a new Product named Pen in one operation?",
+            "options": [
+              "Product.objects.create(name=\"Pen\")",
+              "Product.objects.filter(name=\"Pen\")",
+              "Product.objects.get(name=\"Pen\")",
+              "Product(name=\"Pen\")"
+            ],
+            "videoRef": "tZRUYcgzv7U",
+            "kind": "practical",
+            "videoTitle": "20 Django tutorial | كورس دجانجو | models add data in database"
+          },
+          {
+            "id": "backend-python.django-models.q04",
+            "text": "A view must display all products. Which value is appropriate for the products template context key?",
+            "options": [
+              "Product.objects.count()",
+              "Product._meta.db_table",
+              "Product.objects.first().pk",
+              "Product.objects.all()"
+            ],
+            "videoRef": "7JTMINRtiqM",
+            "kind": "practical",
+            "videoTitle": "21 Django tutorial | كورس دجانجو | models show products on tamplate"
+          },
+          {
+            "id": "backend-python.django-models.q05",
+            "text": "What does setting ordering = [\"name\"] in a model's Meta class affect?",
+            "options": [
+              "Default ordering for querysets of that model",
+              "Which table receives migrations",
+              "Which name values are valid",
+              "Which field becomes the primary key"
+            ],
+            "videoRef": "O24vqRcRMN0",
+            "kind": "code-interpretation",
+            "videoTitle": "22 Django tutorial | كورس دجانجو | models class Meta"
+          },
+          {
+            "id": "backend-python.django-models.q06",
+            "text": "Where can a model define a reusable display string for its instances?",
+            "options": [
+              "Its foreign-key column name",
+              "Its media URL",
+              "Its __str__ method",
+              "Its migration filename"
+            ],
+            "videoRef": "YYUE86-lrrY",
+            "kind": "best-practice",
+            "videoTitle": "23 Django tutorial | كورس دجانجو | models field methods"
+          },
+          {
+            "id": "backend-python.django-models.q07",
+            "text": "Which field stores both calendar date and time of day?",
+            "options": [
+              "DateTimeField",
+              "DateField",
+              "DurationField",
+              "TimeField"
+            ],
+            "videoRef": "qV4jMOK_uSc",
+            "kind": "practical",
+            "videoTitle": "24 Django tutorial | كورس دجانجو | models create field date and time and datetimefield"
+          },
+          {
+            "id": "backend-python.django-models.q08",
+            "text": "Many books belong to one publisher. Which field on Book models that relationship?",
+            "options": [
+              "DateField named publisher",
+              "ManyToManyField to Publisher",
+              "ForeignKey to Publisher",
+              "OneToOneField to Publisher"
+            ],
+            "videoRef": "tFBzbGo_HsU",
+            "kind": "practical",
+            "videoTitle": "25 Django tutorial | كورس دجانجو | models ما هي أنواع العلاقات بين الجداول في Relationship Database"
+          },
+          {
+            "id": "backend-python.django-models.q09",
+            "text": "Which method is safer when a search can legitimately return several matching products?",
+            "options": [
+              "save",
+              "filter",
+              "get",
+              "create"
+            ],
+            "videoRef": "mlT8FC4Wltk",
+            "kind": "debugging",
+            "videoTitle": "26 Django tutorial | كورس دجانجو | query set by get and filter and all"
+          },
+          {
+            "id": "backend-python.django-models.q10",
+            "text": "Which queryset sorts newest published_at values first?",
+            "options": [
+              "Book.objects.filter(published_at=None)",
+              "Book.objects.exclude(published_at=None)",
+              "Book.objects.order_by(\"-published_at\")",
+              "Book.objects.order_by(\"published_at\")"
+            ],
+            "videoRef": "GM2M2BRPnvA",
+            "kind": "code-interpretation",
+            "videoTitle": "27 Django tutorial | كورس دجانجو | query set exclude and order by and count objects"
+          },
+          {
+            "id": "backend-python.django-models.q11",
+            "text": "Which lookup accepts a list of category IDs as alternative matches?",
+            "options": [
+              "category_id__range",
+              "category_id__isnull",
+              "category_id__exact",
+              "category_id__in"
+            ],
+            "videoRef": "UNa2dP-Z7x0",
+            "kind": "practical",
+            "videoTitle": "28 Django tutorial | كورس دجانجو | query set range and in and exact"
+          },
+          {
+            "id": "backend-python.django-models.q12",
+            "text": "Which setting normally identifies the filesystem location for uploaded media under local file storage?",
+            "options": [
+              "STATIC_URL",
+              "MEDIA_ROOT",
+              "MEDIA_URL",
+              "TEMPLATE_DIRS"
+            ],
+            "videoRef": "iBgmQEQash4",
+            "kind": "conceptual",
+            "videoTitle": "29 Django tutorial | كورس دجانجو | media files media root media url"
+          }
+        ]
+      },
+      "project": {
+        "title": "Django models, relationships and queries",
+        "description": "Persist catalog categories and products, and filter the list."
+      }
+    },
+    {
+      "id": "django-forms-admin",
+      "order": 6,
+      "title": "Django forms and admin",
+      "goal": "Use Django forms and customize the admin for catalog editing.",
+      "prerequisiteStageIds": [
+        "django-models"
+      ],
+      "estimatedHours": 4.16,
+      "videos": [
+        {
+          "id": "lesson-RDbRDvfRpkI",
+          "title": "30 Django tutorial | كورس دجانجو | forms create form login from a to z",
+          "youtubeId": "RDbRDvfRpkI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RDbRDvfRpkI",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 1262,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 30
+        },
+        {
+          "id": "lesson-XoBlgfRSHf8",
+          "title": "31  Django tutorial | كورس دجانجو | forms by django form",
+          "youtubeId": "XoBlgfRSHf8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XoBlgfRSHf8",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 602,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 31
+        },
+        {
+          "id": "lesson-Al5Th0zZB8Y",
+          "title": "32 Django tutorial | كورس دجانجو | forms values",
+          "youtubeId": "Al5Th0zZB8Y",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Al5Th0zZB8Y",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 464,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 32
+        },
+        {
+          "id": "lesson-vxkenGVWWWo",
+          "title": "33 Django tutorial | كورس دجانجو | forms extend database field to class form",
+          "youtubeId": "vxkenGVWWWo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vxkenGVWWWo",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 688,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 33
+        },
+        {
+          "id": "lesson-Bx6uGMsVrpA",
+          "title": "34 Django tutorial | كورس دجانجو | حماية بيانات المستخدم و حل جميع مشاكل الفورم",
+          "youtubeId": "Bx6uGMsVrpA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Bx6uGMsVrpA",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 274,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 34
+        },
+        {
+          "id": "lesson-3P78wNcEviI",
+          "title": "35 Django tutorial | كورس دجانجو | تعديل الادمن بانل | Customise the Django admin",
+          "youtubeId": "3P78wNcEviI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3P78wNcEviI",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 158,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 35
+        },
+        {
+          "id": "lesson-WBH8P0AxUrA",
+          "title": "38 Django tutorial | كورس دجانجو | اضافة فيوتشرز مهمة جدا ف الادمن بانل | Customise the Django admin",
+          "youtubeId": "WBH8P0AxUrA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=WBH8P0AxUrA",
+          "channel": "Abdelrahman Gamal",
+          "channelId": "UCbQh1yxBPVhyjB-G_blFFEQ",
+          "language": null,
+          "durationSeconds": 736,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLknwEmKsW8OtK_n48UOuYGxJPbSFrICxm",
+          "sourcePlaylistPosition": 38
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-python.django-forms-admin.q01",
+            "text": "A sign-in form submits a password. Which HTTP method keeps the value out of the URL query string?",
+            "options": [
+              "HEAD",
+              "GET",
+              "OPTIONS",
+              "POST"
+            ],
+            "videoRef": "RDbRDvfRpkI",
+            "kind": "best-practice",
+            "videoTitle": "30 Django tutorial | كورس دجانجو | forms create form login from a to z"
+          },
+          {
+            "id": "backend-python.django-forms-admin.q02",
+            "text": "What makes a Django Form instance bound to submitted data?",
+            "options": [
+              "Adding the class name to urls.py",
+              "Rendering an empty form",
+              "Passing request.POST into its constructor",
+              "Giving the form a label"
+            ],
+            "videoRef": "XoBlgfRSHf8",
+            "kind": "code-interpretation",
+            "videoTitle": "31  Django tutorial | كورس دجانجو | forms by django form"
+          },
+          {
+            "id": "backend-python.django-forms-admin.q03",
+            "text": "After successful form validation, where should you read a field's processed value?",
+            "options": [
+              "form.cleaned_data",
+              "form.errors",
+              "form.fields",
+              "request.GET"
+            ],
+            "videoRef": "Al5Th0zZB8Y",
+            "kind": "practical",
+            "videoTitle": "32 Django tutorial | كورس دجانجو | forms values"
+          },
+          {
+            "id": "backend-python.django-forms-admin.q04",
+            "text": "Why use a ModelForm for a model-backed edit page?",
+            "options": [
+              "It creates URL patterns from the model",
+              "It replaces database migrations",
+              "It can derive form fields from the model",
+              "It disables all validation"
+            ],
+            "videoRef": "vxkenGVWWWo",
+            "kind": "conceptual",
+            "videoTitle": "33 Django tutorial | كورس دجانجو | forms extend database field to class form"
+          },
+          {
+            "id": "backend-python.django-forms-admin.q05",
+            "text": "A normal POST from an internal Django template fails the CSRF check. What should you check inside the form?",
+            "options": [
+              "A static media tag",
+              "The csrf_token template tag",
+              "A context variable named csrf",
+              "A named block for the page title"
+            ],
+            "videoRef": "Bx6uGMsVrpA",
+            "kind": "debugging",
+            "videoTitle": "34 Django tutorial | كورس دجانجو | حماية بيانات المستخدم و حل جميع مشاكل الفورم"
+          },
+          {
+            "id": "backend-python.django-forms-admin.q06",
+            "text": "Which ModelAdmin option controls columns in the change list?",
+            "options": [
+              "list_display",
+              "list_filter",
+              "search_fields",
+              "ordering"
+            ],
+            "videoRef": "3P78wNcEviI",
+            "kind": "practical",
+            "videoTitle": "35 Django tutorial | كورس دجانجو | تعديل الادمن بانل | Customise the Django admin"
+          },
+          {
+            "id": "backend-python.django-forms-admin.q07",
+            "text": "Which option adds a sidebar filter for a model field in Django admin?",
+            "options": [
+              "fieldsets",
+              "list_filter",
+              "readonly_fields",
+              "list_display"
+            ],
+            "videoRef": "WBH8P0AxUrA",
+            "kind": "practical",
+            "videoTitle": "38 Django tutorial | كورس دجانجو | اضافة فيوتشرز مهمة جدا ف الادمن بانل | Customise the Django admin"
+          },
+          {
+            "id": "backend-python.django-forms-admin.q08",
+            "text": "Which ModelAdmin option enables searching across named fields?",
+            "options": [
+              "date_hierarchy",
+              "ordering",
+              "list_per_page",
+              "search_fields"
+            ],
+            "videoRef": "WBH8P0AxUrA",
+            "kind": "practical",
+            "videoTitle": "38 Django tutorial | كورس دجانجو | اضافة فيوتشرز مهمة جدا ف الادمن بانل | Customise the Django admin"
+          }
+        ]
+      },
+      "project": {
+        "title": "Django forms and admin",
+        "description": "Add a validated product entry form and useful admin columns."
+      }
+    }
+  ]
+}

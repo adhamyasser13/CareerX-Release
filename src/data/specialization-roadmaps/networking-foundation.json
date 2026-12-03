@@ -1,0 +1,2582 @@
+{
+  "id": "networking-foundation",
+  "title": "Networking Foundation",
+  "level": "beginner",
+  "description": "Networking Foundation",
+  "prerequisites": "Beginner entry. Basic computer use is enough. Recommended before CCNA; learners with equivalent skills can start elsewhere.",
+  "coverageNotes": "Start with devices and models. Learn addressing and services before forwarding, then cover wireless, protection and fault isolation.",
+  "stages": [
+    {
+      "id": "network-basics",
+      "order": 1,
+      "title": "Network devices and topologies",
+      "goal": "Identify components, topology and delivery patterns",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 2.25,
+      "prerequisites": "None",
+      "coverageNotes": "Explicit network-type taxonomy is unclear",
+      "videos": [
+        {
+          "id": "lesson-e7CzVWBHd84",
+          "title": "01-Network Fundamentals (What is a Network) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "e7CzVWBHd84",
+          "youtubeUrl": "https://www.youtube.com/watch?v=e7CzVWBHd84",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "en-US",
+          "durationSeconds": 62,
+          "durationMin": 1,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-ifNRGypaopg",
+          "title": "02-Network Fundamentals (Network Services) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "ifNRGypaopg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ifNRGypaopg",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 410,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-gl7jXsyulKY",
+          "title": "03-Network Fundamentals (Network Components) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "gl7jXsyulKY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=gl7jXsyulKY",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 275,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-vzZDrK1WjPM",
+          "title": "04-Network Fundamentals (Network Topology) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "vzZDrK1WjPM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vzZDrK1WjPM",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "en-US",
+          "durationSeconds": 608,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-4IxDgFcqgNw",
+          "title": "05-Network Fundamentals (Logical Address vs Physical Address) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "4IxDgFcqgNw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4IxDgFcqgNw",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 512,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-z9ICyNlwoG8",
+          "title": "06-Network Fundamentals (Unicast vs Multicast vs Broadcast) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "z9ICyNlwoG8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=z9ICyNlwoG8",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "en-US",
+          "durationSeconds": 127,
+          "durationMin": 2,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 6
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.network-basics.q01",
+            "text": "Which property makes two connected laptops a network?",
+            "options": [
+              "They share a brand",
+              "They run the same application",
+              "They use identical addresses",
+              "They can exchange data"
+            ],
+            "videoRef": "e7CzVWBHd84"
+          },
+          {
+            "id": "networking-foundation.network-basics.q02",
+            "text": "Which network service would let several users send documents to one printer?",
+            "options": [
+              "Shared printing",
+              "Address translation",
+              "Clock synchronization",
+              "Packet routing"
+            ],
+            "videoRef": "ifNRGypaopg"
+          },
+          {
+            "id": "networking-foundation.network-basics.q03",
+            "text": "Which device forwards Ethernet frames among ports in the same LAN?",
+            "options": [
+              "Switch",
+              "Router",
+              "Modem",
+              "Repeater"
+            ],
+            "videoRef": "gl7jXsyulKY"
+          },
+          {
+            "id": "networking-foundation.network-basics.q04",
+            "text": "Which device forwards IP packets between two separately addressed networks?",
+            "options": [
+              "Layer 2 switch",
+              "Wireless repeater",
+              "Patch panel",
+              "Router"
+            ],
+            "videoRef": "gl7jXsyulKY"
+          },
+          {
+            "id": "networking-foundation.network-basics.q05",
+            "text": "In a physical star with one central switch, what alone would isolate every attached host?",
+            "options": [
+              "Failure of one endpoint",
+              "Failure of one access cable",
+              "A printer running out of paper",
+              "Failure of the central switch"
+            ],
+            "videoRef": "vzZDrK1WjPM"
+          },
+          {
+            "id": "networking-foundation.network-basics.q06",
+            "text": "Which is a logical network-layer address?",
+            "options": [
+              "00:11:22:33:44:55",
+              "192.0.2.10",
+              "TCP port 443",
+              "Switch port 3"
+            ],
+            "videoRef": "4IxDgFcqgNw"
+          },
+          {
+            "id": "networking-foundation.network-basics.q07",
+            "text": "Which delivery pattern targets a subscribed group of receivers?",
+            "options": [
+              "Multicast",
+              "Broadcast",
+              "Unicast",
+              "Point-to-point unicast"
+            ],
+            "videoRef": "z9ICyNlwoG8"
+          },
+          {
+            "id": "networking-foundation.network-basics.q08",
+            "text": "A workstation sends a frame addressed only to its printer. Which delivery pattern is this?",
+            "options": [
+              "Multicast",
+              "Local broadcast",
+              "Directed broadcast",
+              "Unicast"
+            ],
+            "videoRef": "z9ICyNlwoG8"
+          }
+        ]
+      },
+      "project": {
+        "title": "Network devices and topologies lab",
+        "description": "Label a small simulated LAN and trace unicast and broadcast paths. Objective. Identify components, topology and delivery patterns. Expected deliverables. Topology diagram and traffic table. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. None. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "layer-models",
+      "order": 2,
+      "title": "OSI layers and TCP/IP",
+      "goal": "Map layer responsibilities and explain encapsulation",
+      "prerequisiteStageIds": [
+        "network-basics"
+      ],
+      "estimatedHours": 6.5,
+      "prerequisites": "Network devices and addressing vocabulary",
+      "coverageNotes": "OSI examples are optional, modern encapsulation cases unclear",
+      "videos": [
+        {
+          "id": "lesson-IEZvvGo96pY",
+          "title": "01-OSI Model (Introduction) By Eng-Adel ALhamedi | Arabic",
+          "youtubeId": "IEZvvGo96pY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=IEZvvGo96pY",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 2467,
+          "durationMin": 41,
+          "sourcePlaylistId": "PLLlr6jKKdyK3dM-mtOZfBx6FNTJZ4vgu0",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-RTE2RULR2xs",
+          "title": "02-OSI Model (L7 - L6 - L5) By Eng-Adel ALhamedi | Arabic",
+          "youtubeId": "RTE2RULR2xs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RTE2RULR2xs",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 2925,
+          "durationMin": 49,
+          "sourcePlaylistId": "PLLlr6jKKdyK3dM-mtOZfBx6FNTJZ4vgu0",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-FaoGjJ77XKw",
+          "title": "03-OSI Model (L3 - L2 - L1) By Eng-Adel ALhamedi | Arabic",
+          "youtubeId": "FaoGjJ77XKw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=FaoGjJ77XKw",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 3308,
+          "durationMin": 55,
+          "sourcePlaylistId": "PLLlr6jKKdyK3dM-mtOZfBx6FNTJZ4vgu0",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-5pkDd0JUCAs",
+          "title": "04-OSI Model (Layer 4) By Eng-Adel ALhamedi | Arabic",
+          "youtubeId": "5pkDd0JUCAs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5pkDd0JUCAs",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 3164,
+          "durationMin": 53,
+          "sourcePlaylistId": "PLLlr6jKKdyK3dM-mtOZfBx6FNTJZ4vgu0",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-CbPVhrE8JUc",
+          "title": "06-OSI Model ( TCP/IP) By Eng-Adel ALhamedi | Arabic",
+          "youtubeId": "CbPVhrE8JUc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CbPVhrE8JUc",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 1589,
+          "durationMin": 26,
+          "sourcePlaylistId": "PLLlr6jKKdyK3dM-mtOZfBx6FNTJZ4vgu0",
+          "sourcePlaylistPosition": 6
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.layer-models.q01",
+            "text": "Why divide network communication into layers?",
+            "options": [
+              "To make every device run the same software",
+              "To separate responsibilities and interfaces",
+              "To remove the need for framing",
+              "To assign every protocol to hardware"
+            ],
+            "videoRef": "IEZvvGo96pY"
+          },
+          {
+            "id": "networking-foundation.layer-models.q02",
+            "text": "In the OSI model, which layer presents network services to application processes?",
+            "options": [
+              "Application",
+              "Session",
+              "Presentation",
+              "Transport"
+            ],
+            "videoRef": "RTE2RULR2xs"
+          },
+          {
+            "id": "networking-foundation.layer-models.q03",
+            "text": "Which OSI layer is associated with translating a data representation?",
+            "options": [
+              "Network",
+              "Presentation",
+              "Data link",
+              "Physical"
+            ],
+            "videoRef": "RTE2RULR2xs"
+          },
+          {
+            "id": "networking-foundation.layer-models.q04",
+            "text": "Which OSI layer models establishing and managing communication dialogues?",
+            "options": [
+              "Presentation",
+              "Session",
+              "Transport",
+              "Data link"
+            ],
+            "videoRef": "RTE2RULR2xs"
+          },
+          {
+            "id": "networking-foundation.layer-models.q05",
+            "text": "At which OSI layer does a router normally choose an IP next hop?",
+            "options": [
+              "Transport",
+              "Data link",
+              "Physical",
+              "Network"
+            ],
+            "videoRef": "FaoGjJ77XKw"
+          },
+          {
+            "id": "networking-foundation.layer-models.q06",
+            "text": "Which OSI layer defines delivery in frames across a local link?",
+            "options": [
+              "Network",
+              "Session",
+              "Data link",
+              "Transport"
+            ],
+            "videoRef": "FaoGjJ77XKw"
+          },
+          {
+            "id": "networking-foundation.layer-models.q07",
+            "text": "A copper interface sends electrical signals on a cable. What layer describes the signaling?",
+            "options": [
+              "Data link",
+              "Network",
+              "Presentation",
+              "Physical"
+            ],
+            "videoRef": "FaoGjJ77XKw"
+          },
+          {
+            "id": "networking-foundation.layer-models.q08",
+            "text": "Which layer uses port numbers to distinguish concurrent application conversations?",
+            "options": [
+              "Physical",
+              "Data link",
+              "Transport",
+              "Network"
+            ],
+            "videoRef": "5pkDd0JUCAs"
+          },
+          {
+            "id": "networking-foundation.layer-models.q09",
+            "text": "A received TCP segment is passed up from IP. Which layer examines the TCP header?",
+            "options": [
+              "Transport",
+              "Application",
+              "Network",
+              "Data link"
+            ],
+            "videoRef": "5pkDd0JUCAs"
+          },
+          {
+            "id": "networking-foundation.layer-models.q10",
+            "text": "In the TCP/IP model, where do IPv4 and IPv6 belong?",
+            "options": [
+              "Application layer",
+              "Transport layer",
+              "Internet layer",
+              "Link layer"
+            ],
+            "videoRef": "CbPVhrE8JUc"
+          },
+          {
+            "id": "networking-foundation.layer-models.q11",
+            "text": "Which TCP/IP layer contains a protocol such as HTTP?",
+            "options": [
+              "Application",
+              "Transport",
+              "Internet",
+              "Link"
+            ],
+            "videoRef": "CbPVhrE8JUc"
+          },
+          {
+            "id": "networking-foundation.layer-models.q12",
+            "text": "A host sends TCP over IP over Ethernet. What is the outermost unit on that link?",
+            "options": [
+              "TCP segment",
+              "IP packet",
+              "Ethernet frame",
+              "Application message"
+            ],
+            "videoRef": "CbPVhrE8JUc"
+          }
+        ]
+      },
+      "project": {
+        "title": "OSI layers and TCP/IP lab",
+        "description": "Capture benign traffic from a private lab and annotate layers. Objective. Map layer responsibilities and explain encapsulation. Expected deliverables. Annotated capture and OSI-to-TCP/IP mapping. Tools. Wireshark and the supported capture driver on a desktop, capture permission, two isolated lab endpoints or VMs and local capture-file storage. Prerequisites. Network devices and addressing vocabulary. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "ipv4-addressing",
+      "order": 3,
+      "title": "IPv4 and binary addressing",
+      "goal": "Relate binary addresses, masks and public/private ranges",
+      "prerequisiteStageIds": [
+        "layer-models"
+      ],
+      "estimatedHours": 2.25,
+      "prerequisites": "Basic network models",
+      "coverageNotes": "CIDR notation depth requires viewing",
+      "videos": [
+        {
+          "id": "lesson-Nnv36wG_iCI",
+          "title": "شرح مفصل لل IP Address وال Subnet Mask, الفرق بين Public IP Vs Private IP",
+          "youtubeId": "Nnv36wG_iCI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Nnv36wG_iCI",
+          "channel": "IT Dose",
+          "channelId": "UC6nUgQpKifGKLQDbaX_7uuA",
+          "language": "ar",
+          "durationSeconds": 828,
+          "durationMin": 14,
+          "sourcePlaylistId": "PL8s4OGp06498kNuy0Sduw93gqNg-XD1_H",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-uQbr9d1C9sA",
+          "title": "شرح ال IP Address  خطوة بخطوة والنظام الثنائي Binary System",
+          "youtubeId": "uQbr9d1C9sA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uQbr9d1C9sA",
+          "channel": "IT Dose",
+          "channelId": "UC6nUgQpKifGKLQDbaX_7uuA",
+          "language": "ar",
+          "durationSeconds": 1415,
+          "durationMin": 24,
+          "sourcePlaylistId": "PL8s4OGp06498kNuy0Sduw93gqNg-XD1_H",
+          "sourcePlaylistPosition": 2
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.ipv4-addressing.q01",
+            "text": "Which address is within the RFC 1918 private range beginning at 172.16.0.0?",
+            "options": [
+              "172.15.1.7",
+              "172.20.1.7",
+              "172.32.1.7",
+              "172.64.1.7"
+            ],
+            "videoRef": "Nnv36wG_iCI"
+          },
+          {
+            "id": "networking-foundation.ipv4-addressing.q02",
+            "text": "What does an IPv4 subnet mask tell a host?",
+            "options": [
+              "Which application owns a port",
+              "Which switch port is active",
+              "Which address bits identify the subnet",
+              "Which address belongs to the DNS server"
+            ],
+            "videoRef": "Nnv36wG_iCI"
+          },
+          {
+            "id": "networking-foundation.ipv4-addressing.q03",
+            "text": "Host 192.0.2.11 uses mask 255.255.255.0. Which peer is in the same subnet?",
+            "options": [
+              "192.0.3.11",
+              "192.2.0.11",
+              "192.0.2.200",
+              "198.51.100.11"
+            ],
+            "videoRef": "Nnv36wG_iCI"
+          },
+          {
+            "id": "networking-foundation.ipv4-addressing.q04",
+            "text": "Which classification applies to 10.23.45.67?",
+            "options": [
+              "Private IPv4",
+              "Link-local IPv4",
+              "Loopback IPv4",
+              "Limited broadcast"
+            ],
+            "videoRef": "Nnv36wG_iCI"
+          },
+          {
+            "id": "networking-foundation.ipv4-addressing.q05",
+            "text": "Two isolated organizations each assign 192.168.10.25 internally. Why can both assignments coexist?",
+            "options": [
+              "Each private address has a globally unique owner",
+              "The two addresses refer to the same physical host",
+              "Private addresses can be reused on separate internal networks",
+              "The address is automatically a loopback address"
+            ],
+            "videoRef": "Nnv36wG_iCI"
+          },
+          {
+            "id": "networking-foundation.ipv4-addressing.q06",
+            "text": "What is the decimal value of the IPv4 octet 10100000 in binary?",
+            "options": [
+              "96",
+              "128",
+              "160",
+              "192"
+            ],
+            "videoRef": "uQbr9d1C9sA"
+          },
+          {
+            "id": "networking-foundation.ipv4-addressing.q07",
+            "text": "Which binary octet represents decimal 13?",
+            "options": [
+              "00001011",
+              "00001110",
+              "00001101",
+              "00010101"
+            ],
+            "videoRef": "uQbr9d1C9sA"
+          },
+          {
+            "id": "networking-foundation.ipv4-addressing.q08",
+            "text": "How many bits make up one IPv4 address?",
+            "options": [
+              "16",
+              "48",
+              "64",
+              "32"
+            ],
+            "videoRef": "uQbr9d1C9sA"
+          },
+          {
+            "id": "networking-foundation.ipv4-addressing.q09",
+            "text": "What is the greatest decimal value an unsigned IPv4 octet can represent?",
+            "options": [
+              "127",
+              "255",
+              "254",
+              "256"
+            ],
+            "videoRef": "uQbr9d1C9sA"
+          },
+          {
+            "id": "networking-foundation.ipv4-addressing.q10",
+            "text": "What decimal value does the leftmost bit of an IPv4 octet contribute when it is set?",
+            "options": [
+              "128",
+              "64",
+              "32",
+              "256"
+            ],
+            "videoRef": "uQbr9d1C9sA"
+          }
+        ]
+      },
+      "project": {
+        "title": "IPv4 and binary addressing lab",
+        "description": "Check address pairs for common network membership. Objective. Relate binary addresses, masks and public/private ranges. Expected deliverables. Address worksheet with host and network IDs. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. Basic network models. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "ipv4-subnetting",
+      "order": 4,
+      "title": "Subnetting and VLSM",
+      "goal": "Allocate subnets and apply the addressing plan in a small CLI lab",
+      "prerequisiteStageIds": [
+        "ipv4-addressing"
+      ],
+      "estimatedHours": 4,
+      "prerequisites": "Binary IPv4 and subnet masks",
+      "coverageNotes": "Classful examples need explicit historical framing and CIDR verification",
+      "videos": [
+        {
+          "id": "lesson-GZu-yacJpTY",
+          "title": "شرح CLI الراوتر بالتفصيل | إعداد الراوتر + أوامر Security مع Lab عملي",
+          "youtubeId": "GZu-yacJpTY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GZu-yacJpTY",
+          "channel": "IT Dose",
+          "channelId": "UC6nUgQpKifGKLQDbaX_7uuA",
+          "language": "ar",
+          "durationSeconds": 1316,
+          "durationMin": 22,
+          "sourcePlaylistId": "PL8s4OGp06498kNuy0Sduw93gqNg-XD1_H",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-LCTZ1kJvC70",
+          "title": "شرح ال subnetting خطوة بخطوة - ازاي تقسم الشبكة ذي المحترفين- جزء ١",
+          "youtubeId": "LCTZ1kJvC70",
+          "youtubeUrl": "https://www.youtube.com/watch?v=LCTZ1kJvC70",
+          "channel": "IT Dose",
+          "channelId": "UC6nUgQpKifGKLQDbaX_7uuA",
+          "language": "ar",
+          "durationSeconds": 1295,
+          "durationMin": 22,
+          "sourcePlaylistId": "PL8s4OGp06498kNuy0Sduw93gqNg-XD1_H",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-ClXJcwg_JCk",
+          "title": "شرح ال subnetting من الآخر - امثلة على Class C و Class B - جزء ٢",
+          "youtubeId": "ClXJcwg_JCk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ClXJcwg_JCk",
+          "channel": "IT Dose",
+          "channelId": "UC6nUgQpKifGKLQDbaX_7uuA",
+          "language": "ar",
+          "durationSeconds": 1220,
+          "durationMin": 20,
+          "sourcePlaylistId": "PL8s4OGp06498kNuy0Sduw93gqNg-XD1_H",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-uG4v5ws5ioY",
+          "title": "شرح ال VLSM خطوة بخطوة في أقل من 20 دقيقة",
+          "youtubeId": "uG4v5ws5ioY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uG4v5ws5ioY",
+          "channel": "IT Dose",
+          "channelId": "UC6nUgQpKifGKLQDbaX_7uuA",
+          "language": "ar",
+          "durationSeconds": 1182,
+          "durationMin": 20,
+          "sourcePlaylistId": "PL8s4OGp06498kNuy0Sduw93gqNg-XD1_H",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-I8zDK9GY1BM",
+          "title": "أقوى لاب عملي لفهم ال VLSM  وتوزيع ال IP على الاجهزة | هتفهمها غصب عنك",
+          "youtubeId": "I8zDK9GY1BM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=I8zDK9GY1BM",
+          "channel": "IT Dose",
+          "channelId": "UC6nUgQpKifGKLQDbaX_7uuA",
+          "language": "ar",
+          "durationSeconds": 1364,
+          "durationMin": 23,
+          "sourcePlaylistId": "PL8s4OGp06498kNuy0Sduw93gqNg-XD1_H",
+          "sourcePlaylistPosition": 8,
+          "sharedLessonId": "foundation-networking-vlsm-v1"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.ipv4-subnetting.q01",
+            "text": "A router CLI session is in global configuration mode. Which action selects the interface context?",
+            "options": [
+              "Enter the show interfaces command",
+              "Exit to user EXEC mode",
+              "Set an enable password",
+              "Enter the interface command with its interface identifier"
+            ],
+            "videoRef": "GZu-yacJpTY"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q02",
+            "text": "A new lab link is physically attached but its interface is administratively down. What is the relevant change in Cisco IOS interface configuration mode?",
+            "options": [
+              "Replace the DNS address",
+              "Clear the router ARP table",
+              "Enable the interface with no shutdown",
+              "Issue shutdown again"
+            ],
+            "videoRef": "GZu-yacJpTY"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q03",
+            "text": "What is the network address of 192.0.2.77/26?",
+            "options": [
+              "192.0.2.0",
+              "192.0.2.77",
+              "192.0.2.64",
+              "192.0.2.128"
+            ],
+            "videoRef": "LCTZ1kJvC70"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q04",
+            "text": "What is the broadcast address of 198.51.100.129/27?",
+            "options": [
+              "198.51.100.128",
+              "198.51.100.159",
+              "198.51.100.143",
+              "198.51.100.191"
+            ],
+            "videoRef": "LCTZ1kJvC70"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q05",
+            "text": "What is the first usable host in 192.0.2.96/28?",
+            "options": [
+              "192.0.2.96",
+              "192.0.2.110",
+              "192.0.2.97",
+              "192.0.2.111"
+            ],
+            "videoRef": "LCTZ1kJvC70"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q06",
+            "text": "What is the last usable host in 203.0.113.240/28?",
+            "options": [
+              "203.0.113.254",
+              "203.0.113.253",
+              "203.0.113.255",
+              "203.0.113.239"
+            ],
+            "videoRef": "LCTZ1kJvC70"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q07",
+            "text": "Which dotted mask represents /27?",
+            "options": [
+              "255.255.255.192",
+              "255.255.255.240",
+              "255.255.255.224",
+              "255.255.224.0"
+            ],
+            "videoRef": "LCTZ1kJvC70"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q08",
+            "text": "How many equal /26 subnets fit within one /24?",
+            "options": [
+              "2",
+              "8",
+              "16",
+              "4"
+            ],
+            "videoRef": "ClXJcwg_JCk"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q09",
+            "text": "What /20 subnet contains 172.20.42.7?",
+            "options": [
+              "172.20.40.0/20",
+              "172.20.0.0/20",
+              "172.20.32.0/20",
+              "172.20.48.0/20"
+            ],
+            "videoRef": "ClXJcwg_JCk"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q10",
+            "text": "How many usable host addresses does a conventional broadcast /29 subnet offer?",
+            "options": [
+              "4",
+              "7",
+              "8",
+              "6"
+            ],
+            "videoRef": "ClXJcwg_JCk"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q11",
+            "text": "Which prefix is the smallest conventional subnet that supports 50 hosts?",
+            "options": [
+              "/26",
+              "/27",
+              "/28",
+              "/25"
+            ],
+            "videoRef": "uG4v5ws5ioY"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q12",
+            "text": "Which prefix can accommodate 12 hosts with the smallest conventional address block?",
+            "options": [
+              "/29",
+              "/27",
+              "/30",
+              "/28"
+            ],
+            "videoRef": "uG4v5ws5ioY"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q13",
+            "text": "Which allocation strategy helps place varied-size subnets into one fixed block?",
+            "options": [
+              "Assign each subnet a random start address",
+              "Use the smallest subnet's mask for every LAN",
+              "Overlap ranges when their masks differ",
+              "Allocate the largest subnets first at valid boundaries"
+            ],
+            "videoRef": "uG4v5ws5ioY"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q14",
+            "text": "The range 192.0.2.0/26 is assigned. Which /27 is aligned and does not overlap it?",
+            "options": [
+              "192.0.2.64/27",
+              "192.0.2.32/27",
+              "192.0.2.0/27",
+              "192.0.2.48/27"
+            ],
+            "videoRef": "I8zDK9GY1BM"
+          },
+          {
+            "id": "networking-foundation.ipv4-subnetting.q15",
+            "text": "A LAN is 198.51.100.32/27. Which address can be assigned to its router interface?",
+            "options": [
+              "198.51.100.32",
+              "198.51.100.63",
+              "198.51.100.33",
+              "198.51.100.64"
+            ],
+            "videoRef": "I8zDK9GY1BM"
+          }
+        ]
+      },
+      "project": {
+        "title": "Subnetting and VLSM lab",
+        "description": "Build and validate a three-subnet VLSM topology. Objective. Allocate subnets and apply the addressing plan in a small CLI lab. Expected deliverables. Address plan, topology and connectivity matrix. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. Binary IPv4 and subnet masks. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "ipv6-basics",
+      "order": 5,
+      "title": "IPv6 fundamentals",
+      "goal": "Read and compare IPv6 addresses",
+      "prerequisiteStageIds": [
+        "ipv4-subnetting"
+      ],
+      "estimatedHours": 2.5,
+      "prerequisites": "IP addressing fundamentals and layer models",
+      "coverageNotes": "Address-type and neighbor discovery depth unclear",
+      "videos": [
+        {
+          "id": "lesson--4cg8P6e7yM",
+          "title": "23-Network Fundamentals (IPv6 Part 1) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "-4cg8P6e7yM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-4cg8P6e7yM",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 534,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 23
+        },
+        {
+          "id": "lesson-t-7zIQRGsqg",
+          "title": "24-Network Fundamentals (IPv6 Part 2) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "t-7zIQRGsqg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=t-7zIQRGsqg",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 722,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 24
+        },
+        {
+          "id": "lesson-lxFUE39Fsxk",
+          "title": "25-Network Fundamentals (IPv6 Part 3) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "lxFUE39Fsxk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lxFUE39Fsxk",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 774,
+          "durationMin": 13,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 25
+        },
+        {
+          "id": "lesson-Srbr0QUBk-Y",
+          "title": "26-Network Fundamentals (IPv6 Part 4) By Eng-Mohamed Tanany | Arabic",
+          "youtubeId": "Srbr0QUBk-Y",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Srbr0QUBk-Y",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 692,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLLlr6jKKdyK1gZVw0uSObEHCrIWRHr9Z6",
+          "sourcePlaylistPosition": 26
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.ipv6-basics.q01",
+            "text": "How many bits make up an IPv6 address?",
+            "options": [
+              "128",
+              "32",
+              "64",
+              "96"
+            ],
+            "videoRef": "-4cg8P6e7yM"
+          },
+          {
+            "id": "networking-foundation.ipv6-basics.q02",
+            "text": "Which character cannot appear in an IPv6 hexadecimal group?",
+            "options": [
+              "A",
+              "E",
+              "G",
+              "F"
+            ],
+            "videoRef": "-4cg8P6e7yM"
+          },
+          {
+            "id": "networking-foundation.ipv6-basics.q03",
+            "text": "Which is a valid compression of 2001:0db8:0000:0000:0000:0000:0000:0012?",
+            "options": [
+              "2001:db8::12",
+              "2001::db8::12",
+              "2001:db8:12",
+              "2001:db8::1200"
+            ],
+            "videoRef": "t-7zIQRGsqg"
+          },
+          {
+            "id": "networking-foundation.ipv6-basics.q04",
+            "text": "Why can an IPv6 address contain at most one double colon?",
+            "options": [
+              "The notation permits only one hexadecimal group",
+              "Each omitted group consumes 32 bits",
+              "Multiple runs would leave the omitted group counts ambiguous",
+              "Double colons identify the local link rather than compression"
+            ],
+            "videoRef": "t-7zIQRGsqg"
+          },
+          {
+            "id": "networking-foundation.ipv6-basics.q05",
+            "text": "Which address denotes IPv6 loopback?",
+            "options": [
+              "::",
+              "::1",
+              "fe80::1",
+              "ff02::1"
+            ],
+            "videoRef": "lxFUE39Fsxk"
+          },
+          {
+            "id": "networking-foundation.ipv6-basics.q06",
+            "text": "What scope does an IPv6 address beginning with fe80 typically have?",
+            "options": [
+              "Global Internet",
+              "Entire organization by definition",
+              "All multicast receivers",
+              "Local link"
+            ],
+            "videoRef": "lxFUE39Fsxk"
+          },
+          {
+            "id": "networking-foundation.ipv6-basics.q07",
+            "text": "Which address is in the same /64 as 2001:db8:10:20::21?",
+            "options": [
+              "2001:db8:10:21::21",
+              "2001:db8:20:10::21",
+              "2001:db8:10:20::99",
+              "2001:db8:10::20"
+            ],
+            "videoRef": "Srbr0QUBk-Y"
+          },
+          {
+            "id": "networking-foundation.ipv6-basics.q08",
+            "text": "A design needs IPv6 delivery to all nodes on one link. What delivery method does IPv6 use for that role?",
+            "options": [
+              "Limited IPv4 broadcast",
+              "Loopback unicast",
+              "Link-scoped multicast",
+              "An unspecified destination"
+            ],
+            "videoRef": "Srbr0QUBk-Y"
+          }
+        ]
+      },
+      "project": {
+        "title": "IPv6 fundamentals lab",
+        "description": "Assign IPv6 addresses in a closed two-segment simulation. Objective. Read and compare IPv6 addresses. Expected deliverables. Address table and reachability evidence. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. IP addressing fundamentals and layer models. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "protocol-services",
+      "order": 6,
+      "title": "Transport protocols and network services",
+      "goal": "Explain TCP, UDP, DNS, DHCP, ICMP and ARP in a network exchange",
+      "prerequisiteStageIds": [
+        "ipv6-basics"
+      ],
+      "estimatedHours": 2.5,
+      "prerequisites": "OSI/TCP-IP and IP addressing",
+      "coverageNotes": "IPv6 neighbor discovery and modern encrypted DNS unclear",
+      "videos": [
+        {
+          "id": "lesson-og_36BL2vfc",
+          "title": "مقدمة عن البروتوكولات",
+          "youtubeId": "og_36BL2vfc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=og_36BL2vfc",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": null,
+          "durationSeconds": 150,
+          "durationMin": 3,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-pUXFFRc08YE",
+          "title": "بروتوكول TCP",
+          "youtubeId": "pUXFFRc08YE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pUXFFRc08YE",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": null,
+          "durationSeconds": 326,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-YQKcdrHXJFg",
+          "title": "شرح بروتوكول   UDP",
+          "youtubeId": "YQKcdrHXJFg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YQKcdrHXJFg",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": "ar",
+          "durationSeconds": 130,
+          "durationMin": 2,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-cgSq1iFoi5c",
+          "title": "شرح بروتوكول   IP",
+          "youtubeId": "cgSq1iFoi5c",
+          "youtubeUrl": "https://www.youtube.com/watch?v=cgSq1iFoi5c",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": null,
+          "durationSeconds": 153,
+          "durationMin": 3,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-a9x1XdL-r_k",
+          "title": "شرح بروتوكول    HTTP",
+          "youtubeId": "a9x1XdL-r_k",
+          "youtubeUrl": "https://www.youtube.com/watch?v=a9x1XdL-r_k",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": null,
+          "durationSeconds": 203,
+          "durationMin": 3,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-kZ5v5aX2KP8",
+          "title": "شرح بروتوكول     HTTPS",
+          "youtubeId": "kZ5v5aX2KP8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kZ5v5aX2KP8",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": "ar",
+          "durationSeconds": 278,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-YTjTBVXwnl0",
+          "title": "شرح بروتوكول    DNS",
+          "youtubeId": "YTjTBVXwnl0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YTjTBVXwnl0",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": null,
+          "durationSeconds": 281,
+          "durationMin": 5,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-QDsb5rd7VYo",
+          "title": "شرح بروتوكول    DHCP",
+          "youtubeId": "QDsb5rd7VYo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=QDsb5rd7VYo",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": null,
+          "durationSeconds": 357,
+          "durationMin": 6,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-YNJfR2Q8W-E",
+          "title": "شرح بروتوكول  ICMP",
+          "youtubeId": "YNJfR2Q8W-E",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YNJfR2Q8W-E",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": null,
+          "durationSeconds": 198,
+          "durationMin": 3,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-k_s_W_P01nc",
+          "title": "شرح بروتوكول    ARP  و   RARP",
+          "youtubeId": "k_s_W_P01nc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=k_s_W_P01nc",
+          "channel": "halmalki",
+          "channelId": "UCTZobDGbhY5vZCKprSHftmA",
+          "language": "ar",
+          "durationSeconds": 219,
+          "durationMin": 4,
+          "sourcePlaylistId": "PL7F84600375BBD13B",
+          "sourcePlaylistPosition": 18
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.protocol-services.q01",
+            "text": "What does a network protocol define?",
+            "options": [
+              "The shape of every cable connector",
+              "Rules for exchanging and interpreting messages",
+              "The seating plan in a data center",
+              "A universal IP address for each application"
+            ],
+            "videoRef": "og_36BL2vfc"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q02",
+            "text": "A receiver needs an ordered byte stream with retransmission. Which transport fits?",
+            "options": [
+              "UDP",
+              "IP",
+              "ARP",
+              "TCP"
+            ],
+            "videoRef": "pUXFFRc08YE"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q03",
+            "text": "An application handles missed datagrams itself and wants no transport connection setup. Which transport fits?",
+            "options": [
+              "TCP",
+              "ICMP",
+              "UDP",
+              "ARP"
+            ],
+            "videoRef": "YQKcdrHXJFg"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q04",
+            "text": "Which protocol carries source and destination addresses used for inter-network delivery?",
+            "options": [
+              "IP",
+              "DNS",
+              "DHCP",
+              "TCP"
+            ],
+            "videoRef": "cgSq1iFoi5c"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q05",
+            "text": "Which message starts an ordinary HTTP request-response exchange for a resource?",
+            "options": [
+              "An HTTP request from the client",
+              "An ARP reply from the server",
+              "A DNS response from the client",
+              "An ICMP redirect from the server"
+            ],
+            "videoRef": "a9x1XdL-r_k"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q06",
+            "text": "What does HTTPS add to HTTP in a normal web session?",
+            "options": [
+              "A replacement link-layer address",
+              "Dynamic host address allocation",
+              "A TLS-protected channel",
+              "Automatic route summarization"
+            ],
+            "videoRef": "kZ5v5aX2KP8"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q07",
+            "text": "A service responds when addressed by IP but its hostname fails to resolve. Which service should be checked?",
+            "options": [
+              "DNS",
+              "DHCP",
+              "ARP",
+              "ICMP"
+            ],
+            "videoRef": "YTjTBVXwnl0"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q08",
+            "text": "Which service can lease an address and supply a default gateway to a new IPv4 client?",
+            "options": [
+              "DNS",
+              "HTTP",
+              "ARP",
+              "DHCP"
+            ],
+            "videoRef": "QDsb5rd7VYo"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q09",
+            "text": "Which message is associated with a conventional IP ping request?",
+            "options": [
+              "ARP Reply",
+              "ICMP Echo Request",
+              "TCP SYN-ACK",
+              "DHCP Offer"
+            ],
+            "videoRef": "YNJfR2Q8W-E"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q10",
+            "text": "A host knows a same-link IPv4 peer's IP but needs its Ethernet address. What should it use?",
+            "options": [
+              "DNS",
+              "ICMP",
+              "HTTP",
+              "ARP"
+            ],
+            "videoRef": "k_s_W_P01nc"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q11",
+            "text": "How can TCP recognize missing bytes before delivering an ordered stream?",
+            "options": [
+              "Sequence numbers identify byte positions",
+              "DNS record numbers identify packet order",
+              "ARP timers count application bytes",
+              "IP masks enumerate the bytes"
+            ],
+            "videoRef": "pUXFFRc08YE"
+          },
+          {
+            "id": "networking-foundation.protocol-services.q12",
+            "text": "What does a DHCP lease lifetime represent?",
+            "options": [
+              "The period a DNS answer stays valid",
+              "The measured round-trip time to the router",
+              "The period the client may use the assigned address under that lease",
+              "The maximum lifetime of an Ethernet frame"
+            ],
+            "videoRef": "QDsb5rd7VYo"
+          }
+        ]
+      },
+      "project": {
+        "title": "Transport protocols and network services lab",
+        "description": "Compare local DNS and DHCP exchanges and annotate endpoint roles. Objective. Explain TCP, UDP, DNS, DHCP, ICMP and ARP in a network exchange. Expected deliverables. Protocol comparison, capture and packet notes. Tools. Wireshark and the supported capture driver on a desktop, capture permission, two isolated lab endpoints or VMs and local capture-file storage. Prerequisites. OSI/TCP-IP and IP addressing. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "ethernet-forwarding",
+      "order": 7,
+      "title": "Ethernet forwarding and Huawei VRP",
+      "goal": "Read Ethernet forwarding and navigate a lab device CLI",
+      "prerequisiteStageIds": [
+        "protocol-services"
+      ],
+      "estimatedHours": 5.25,
+      "prerequisites": "Layer models, IP and service fundamentals",
+      "coverageNotes": "Huawei VRP workflow differs from Cisco IOS",
+      "videos": [
+        {
+          "id": "lesson-tUHdjkpkbDY",
+          "title": "Routing & Switching Arabic course Chapter 2 Ethernet Framing",
+          "youtubeId": "tUHdjkpkbDY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=tUHdjkpkbDY",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1836,
+          "durationMin": 31,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-N_xjKZ3Zy5c",
+          "title": "Routing & Switching Arabic course Chapter 7 Data Forwarding Scenario 1",
+          "youtubeId": "N_xjKZ3Zy5c",
+          "youtubeUrl": "https://www.youtube.com/watch?v=N_xjKZ3Zy5c",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1567,
+          "durationMin": 26,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-W527tjr_CbE",
+          "title": "Routing & Switching Arabic course Chapter 8 VRP Foundation",
+          "youtubeId": "W527tjr_CbE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=W527tjr_CbE",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1139,
+          "durationMin": 19,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-nDup6VyM92g",
+          "title": "Routing & Switching Arabic course Chapter 9 Navigating the CLI",
+          "youtubeId": "nDup6VyM92g",
+          "youtubeUrl": "https://www.youtube.com/watch?v=nDup6VyM92g",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1804,
+          "durationMin": 30,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson-xQGlqQUKzAg",
+          "title": "Routing & Switching Arabic course Chapter 9 Navigating the CLI Lab",
+          "youtubeId": "xQGlqQUKzAg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xQGlqQUKzAg",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "en-US",
+          "durationSeconds": 1237,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-vGO-5KbGVII",
+          "title": "Routing & Switching Arabic course Chapter 12 Establishing a Single Switched Network",
+          "youtubeId": "vGO-5KbGVII",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vGO-5KbGVII",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1087,
+          "durationMin": 18,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 16
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.ethernet-forwarding.q01",
+            "text": "Which Ethernet field can detect frame corruption on receipt?",
+            "options": [
+              "Destination MAC",
+              "Frame check sequence",
+              "Source MAC",
+              "EtherType"
+            ],
+            "videoRef": "tUHdjkpkbDY"
+          },
+          {
+            "id": "networking-foundation.ethernet-forwarding.q02",
+            "text": "Which Ethernet header field identifies the intended local receiver?",
+            "options": [
+              "Source MAC",
+              "IPv4 TTL",
+              "Destination MAC",
+              "TCP destination port"
+            ],
+            "videoRef": "tUHdjkpkbDY"
+          },
+          {
+            "id": "networking-foundation.ethernet-forwarding.q03",
+            "text": "A switch receives a frame on port 2 whose destination MAC is learned on port 5. Where does it forward?",
+            "options": [
+              "Port 5",
+              "Only port 2",
+              "All ports including port 2",
+              "Every port except port 5"
+            ],
+            "videoRef": "N_xjKZ3Zy5c"
+          },
+          {
+            "id": "networking-foundation.ethernet-forwarding.q04",
+            "text": "What happens to the Ethernet destination address when a router sends an IP packet onto a different Ethernet link?",
+            "options": [
+              "It must preserve the sender's original MAC",
+              "It becomes the IP destination address",
+              "It is copied from the ingress Ethernet source",
+              "It is set for the outgoing link's next hop"
+            ],
+            "videoRef": "N_xjKZ3Zy5c"
+          },
+          {
+            "id": "networking-foundation.ethernet-forwarding.q05",
+            "text": "What is Huawei VRP in the context of a lab device?",
+            "options": [
+              "A network device operating and management platform",
+              "An IPv4 host discovery protocol",
+              "An Ethernet addressing convention",
+              "A type of optical transceiver"
+            ],
+            "videoRef": "W527tjr_CbE"
+          },
+          {
+            "id": "networking-foundation.ethernet-forwarding.q06",
+            "text": "In Huawei VRP user view, which command typically enters system view?",
+            "options": [
+              "display version",
+              "quit",
+              "system-view",
+              "return"
+            ],
+            "videoRef": "nDup6VyM92g"
+          },
+          {
+            "id": "networking-foundation.ethernet-forwarding.q07",
+            "text": "Which Huawei VRP action is an inspection rather than a configuration change?",
+            "options": [
+              "Enter an interface shutdown",
+              "Change the device sysname",
+              "Run display version",
+              "Remove an interface address"
+            ],
+            "videoRef": "nDup6VyM92g"
+          },
+          {
+            "id": "networking-foundation.ethernet-forwarding.q08",
+            "text": "A Huawei VRP prompt shows an interface view. What normally takes you up exactly one level?",
+            "options": [
+              "quit",
+              "return",
+              "system-view",
+              "display interface"
+            ],
+            "videoRef": "xQGlqQUKzAg"
+          },
+          {
+            "id": "networking-foundation.ethernet-forwarding.q09",
+            "text": "Which field does a switch use to learn a device's MAC location?",
+            "options": [
+              "Destination MAC of an incoming frame",
+              "Source MAC of an incoming frame",
+              "Destination IP of an incoming packet",
+              "EtherType of an outgoing frame"
+            ],
+            "videoRef": "vGO-5KbGVII"
+          },
+          {
+            "id": "networking-foundation.ethernet-forwarding.q10",
+            "text": "Two hosts on a single switch have different unmanaged IP subnets and no router. What can the switch alone provide?",
+            "options": [
+              "IP routing between subnets",
+              "Default gateway service",
+              "A translation between masks",
+              "Local frame forwarding"
+            ],
+            "videoRef": "vGO-5KbGVII"
+          }
+        ]
+      },
+      "project": {
+        "title": "Ethernet forwarding and Huawei VRP lab",
+        "description": "Build a small switched LAN and observe normal forwarding. Objective. Read Ethernet forwarding and navigate a lab device CLI. Expected deliverables. Topology, forwarding table and annotated CLI notes. Tools. Authorized Huawei VRP simulator or lab images, desktop virtualization where needed and sufficient RAM and disk for the selected nodes. Verify image licenses and simulator feature support. Prerequisites. Layer models, IP and service fundamentals. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "ethernet-switching",
+      "order": 8,
+      "title": "Spanning tree and switch resilience",
+      "goal": "Compare STP and RSTP and interpret bridge and port states",
+      "prerequisiteStageIds": [
+        "ethernet-forwarding"
+      ],
+      "estimatedHours": 5.25,
+      "prerequisites": "Ethernet forwarding and the VRP CLI",
+      "coverageNotes": "Precise simulator support and timers require review",
+      "videos": [
+        {
+          "id": "lesson-zHf2zsEQfj0",
+          "title": "Routing & Switching Arabic course Chapter 13 Spanning Tree Protocol",
+          "youtubeId": "zHf2zsEQfj0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=zHf2zsEQfj0",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 4175,
+          "durationMin": 70,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 17
+        },
+        {
+          "id": "lesson-IoD7qMlGonM",
+          "title": "Routing & Switching Arabic course Chapter 13 Spanning Tree Protocol Lab",
+          "youtubeId": "IoD7qMlGonM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=IoD7qMlGonM",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "en-US",
+          "durationSeconds": 1243,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 18
+        },
+        {
+          "id": "lesson-pcGNFkPZJZQ",
+          "title": "Routing & Switching Arabic course Chapter 14 Rapid Spanning Tree Protocol",
+          "youtubeId": "pcGNFkPZJZQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pcGNFkPZJZQ",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 2177,
+          "durationMin": 36,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-lObwq4UmHdo",
+          "title": "Routing & Switching Arabic course Chapter 14 Rapid Spanning Tree Protocol Lab",
+          "youtubeId": "lObwq4UmHdo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lObwq4UmHdo",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 862,
+          "durationMin": 14,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 20
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.ethernet-switching.q01",
+            "text": "Why can a triangle of Ethernet switches suffer a loop with no spanning tree?",
+            "options": [
+              "IP addressing removes the redundant paths",
+              "The ports automatically become routed interfaces",
+              "Each frame loses its VLAN on every hop",
+              "Frames can keep circulating through active paths"
+            ],
+            "videoRef": "zHf2zsEQfj0"
+          },
+          {
+            "id": "networking-foundation.ethernet-switching.q02",
+            "text": "Which switch is elected STP root in one instance?",
+            "options": [
+              "The switch with the highest bandwidth total",
+              "The switch with the lowest bridge ID",
+              "The last switch powered on",
+              "The switch with the most access ports"
+            ],
+            "videoRef": "zHf2zsEQfj0"
+          },
+          {
+            "id": "networking-foundation.ethernet-switching.q03",
+            "text": "How does a non-root switch normally select its root port?",
+            "options": [
+              "By choosing its smallest access VLAN",
+              "By comparing paths toward the root",
+              "By choosing the port receiving most data",
+              "By choosing any disabled interface"
+            ],
+            "videoRef": "zHf2zsEQfj0"
+          },
+          {
+            "id": "networking-foundation.ethernet-switching.q04",
+            "text": "A redundant port is blocking in legacy STP. What behavior is expected for ordinary data frames?",
+            "options": [
+              "It forwards them at a reduced rate",
+              "It rewrites their destination MACs",
+              "It sends them without learning",
+              "It keeps them off the redundant path"
+            ],
+            "videoRef": "IoD7qMlGonM"
+          },
+          {
+            "id": "networking-foundation.ethernet-switching.q05",
+            "text": "The current active link fails and an alternate path is healthy. What should an STP lab measure?",
+            "options": [
+              "New IP mask on the hosts",
+              "Change in client DNS server",
+              "Time until the alternate path restores connectivity",
+              "Change in Ethernet frame size"
+            ],
+            "videoRef": "IoD7qMlGonM"
+          },
+          {
+            "id": "networking-foundation.ethernet-switching.q06",
+            "text": "What is the normal purpose of an RSTP alternate port?",
+            "options": [
+              "Provide a new switch MAC to clients",
+              "Act as the switch's default routed gateway",
+              "Replace frame checks on failed links",
+              "Provide another path toward the root"
+            ],
+            "videoRef": "pcGNFkPZJZQ"
+          },
+          {
+            "id": "networking-foundation.ethernet-switching.q07",
+            "text": "Which RSTP state does not forward user frames and does not learn source MACs?",
+            "options": [
+              "Learning",
+              "Discarding",
+              "Forwarding",
+              "Routed"
+            ],
+            "videoRef": "pcGNFkPZJZQ"
+          },
+          {
+            "id": "networking-foundation.ethernet-switching.q08",
+            "text": "On an RSTP lab link, a port changes from discarding to forwarding after a failure. What should you compare to document the event?",
+            "options": [
+              "Port role and path state before and after failure",
+              "DNS cache sizes on every host",
+              "The assigned host names",
+              "DHCP lease renewal intervals"
+            ],
+            "videoRef": "lObwq4UmHdo"
+          },
+          {
+            "id": "networking-foundation.ethernet-switching.q09",
+            "text": "Why keep a second cable between lab switches when one path is normally idle?",
+            "options": [
+              "It can carry traffic after the active path fails",
+              "It guarantees all ports forward simultaneously",
+              "It removes the need for MAC learning",
+              "It lets hosts use public IPs automatically"
+            ],
+            "videoRef": "lObwq4UmHdo"
+          },
+          {
+            "id": "networking-foundation.ethernet-switching.q10",
+            "text": "What is exchanged between bridges to communicate spanning-tree information?",
+            "options": [
+              "DHCP leases",
+              "ICMP redirects",
+              "BPDUs",
+              "DNS zone transfers"
+            ],
+            "videoRef": "zHf2zsEQfj0"
+          }
+        ]
+      },
+      "project": {
+        "title": "Spanning tree and switch resilience lab",
+        "description": "Build a redundant switched topology and observe normal link failover. Objective. Compare STP and RSTP and interpret bridge and port states. Expected deliverables. Bridge state and recovery observations. Tools. Authorized Huawei VRP simulator or lab images, desktop virtualization where needed and sufficient RAM and disk for the selected nodes. Verify image licenses and simulator feature support. Prerequisites. Ethernet forwarding and the VRP CLI. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "routing-fundamentals",
+      "order": 9,
+      "title": "Static routing and introductory OSPF",
+      "goal": "Read a routing table and verify static and link-state paths",
+      "prerequisiteStageIds": [
+        "ethernet-switching"
+      ],
+      "estimatedHours": 5,
+      "prerequisites": "IPv4 subnetting and basic VRP CLI",
+      "coverageNotes": "OSPF scope beyond basic link-state operation unclear",
+      "videos": [
+        {
+          "id": "lesson-weHnqdWl3gg",
+          "title": "Routing & Switching Arabic course Chapter 15 Basic Knowledge of IP Routing",
+          "youtubeId": "weHnqdWl3gg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=weHnqdWl3gg",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1519,
+          "durationMin": 25,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 21
+        },
+        {
+          "id": "lesson-tP1JpvFLHPg",
+          "title": "Routing & Switching Arabic course Chapter 16 IP Static Routes",
+          "youtubeId": "tP1JpvFLHPg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=tP1JpvFLHPg",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1274,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 22
+        },
+        {
+          "id": "lesson-M_zjF6sfzP4",
+          "title": "Routing & Switching Arabic course Chapter 16 IP Static Routes Lab 1",
+          "youtubeId": "M_zjF6sfzP4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=M_zjF6sfzP4",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 526,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 23
+        },
+        {
+          "id": "lesson-W-8CQJizASQ",
+          "title": "Routing & Switching Arabic course Chapter 17 Link State Routing with OSPF",
+          "youtubeId": "W-8CQJizASQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=W-8CQJizASQ",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 3125,
+          "durationMin": 52,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 24
+        },
+        {
+          "id": "lesson-emdsHykNi_Y",
+          "title": "Routing & Switching Arabic course Chapter 17 Link State Routing with OSPF Lab",
+          "youtubeId": "emdsHykNi_Y",
+          "youtubeUrl": "https://www.youtube.com/watch?v=emdsHykNi_Y",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1350,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 25
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.routing-fundamentals.q01",
+            "text": "Routes match 192.0.2.0/24 and 192.0.2.64/26. Which is selected for 192.0.2.70?",
+            "options": [
+              "192.0.2.0/24",
+              "192.0.2.64/26",
+              "Whichever has the shortest prefix",
+              "Both must be used"
+            ],
+            "videoRef": "weHnqdWl3gg"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q02",
+            "text": "What does a directly connected route tell a router?",
+            "options": [
+              "The subnet must be reached through a default gateway",
+              "A DNS server owns the subnet",
+              "The destination subnet is reachable on a local interface",
+              "OSPF alone installed the route"
+            ],
+            "videoRef": "weHnqdWl3gg"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q03",
+            "text": "Who chooses the next hop for an ordinary manually configured static route?",
+            "options": [
+              "The administrator",
+              "A DHCP client",
+              "An OSPF neighbor election",
+              "An Ethernet switch controller"
+            ],
+            "videoRef": "tP1JpvFLHPg"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q04",
+            "text": "When does 0.0.0.0/0 act as the forwarding choice?",
+            "options": [
+              "When a connected /24 also matches",
+              "Only for destinations on the local LAN",
+              "When no more-specific eligible route matches",
+              "Only when OSPF cost is zero"
+            ],
+            "videoRef": "tP1JpvFLHPg"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q05",
+            "text": "In a two-router lab, forward traffic reaches the remote LAN but replies have no matching route back. What is missing?",
+            "options": [
+              "A return route on the remote side",
+              "A frame check sequence",
+              "An additional DNS zone",
+              "A second Ethernet MAC on the sender"
+            ],
+            "videoRef": "M_zjF6sfzP4"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q06",
+            "text": "A static next hop is on a LAN interface that has gone down and is unreachable through any other path. What should be checked first?",
+            "options": [
+              "Whether the router still has a usable path to the next hop",
+              "Whether hostnames resolve faster",
+              "Whether a switch has reset its clock",
+              "Whether the packet now has a shorter payload"
+            ],
+            "videoRef": "M_zjF6sfzP4"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q07",
+            "text": "Which data does OSPF routers exchange and use to calculate paths?",
+            "options": [
+              "Lists of client ARP timeouts",
+              "Link-state information",
+              "DNS server priorities",
+              "Ethernet port stickiness values"
+            ],
+            "videoRef": "W-8CQJizASQ"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q08",
+            "text": "How does OSPF prefer between two paths to the same destination when only total costs differ?",
+            "options": [
+              "It chooses the higher total cost",
+              "It chooses by the destination MAC",
+              "It chooses the path installed first indefinitely",
+              "It chooses the lower total cost"
+            ],
+            "videoRef": "W-8CQJizASQ"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q09",
+            "text": "Two directly attached lab OSPF interfaces send hellos with different area IDs. What is the immediate problem?",
+            "options": [
+              "They must use a default route for hello traffic",
+              "Both interfaces become access ports",
+              "Their costs become identical",
+              "They cannot become neighbors on that link"
+            ],
+            "videoRef": "emdsHykNi_Y"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q10",
+            "text": "Which output can show that the intended OSPF peer is established?",
+            "options": [
+              "Neighbor state output",
+              "MAC aging configuration",
+              "DHCP lease table",
+              "Interface cable inventory"
+            ],
+            "videoRef": "emdsHykNi_Y"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q11",
+            "text": "What routing-table field indicates where to send a packet next?",
+            "options": [
+              "DNS suffix",
+              "Ethernet payload type",
+              "Next hop or exit interface",
+              "TCP retransmission timer"
+            ],
+            "videoRef": "weHnqdWl3gg"
+          },
+          {
+            "id": "networking-foundation.routing-fundamentals.q12",
+            "text": "What should happen after OSPF learns that its previously preferred link has failed?",
+            "options": [
+              "It reassigns client IP addresses",
+              "It recalculates eligible paths from updated topology data",
+              "It permanently ignores every alternate path",
+              "It converts dynamic routes to ARP records"
+            ],
+            "videoRef": "W-8CQJizASQ"
+          }
+        ]
+      },
+      "project": {
+        "title": "Static routing and introductory OSPF lab",
+        "description": "Configure three simulated routers and diagnose a missing route. Objective. Read a routing table and verify static and link-state paths. Expected deliverables. Route tables and end-to-end test matrix. Tools. Authorized Huawei VRP simulator or lab images, desktop virtualization where needed and sufficient RAM and disk for the selected nodes. Verify image licenses and simulator feature support. Prerequisites. IPv4 subnetting and basic VRP CLI. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "vlans-and-services",
+      "order": 10,
+      "title": "VLANs, aggregation and local services",
+      "goal": "Segment a LAN and validate VLAN routing and DHCP",
+      "prerequisiteStageIds": [
+        "routing-fundamentals"
+      ],
+      "estimatedHours": 5.75,
+      "prerequisites": "Switching, static routing and service fundamentals",
+      "coverageNotes": "Exact trunk and supported aggregation mode require player and simulator checks",
+      "videos": [
+        {
+          "id": "lesson-xTET7mS0pjE",
+          "title": "Routing & Switching Arabic course Chapter 18 DHCP Protocol Principles",
+          "youtubeId": "xTET7mS0pjE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xTET7mS0pjE",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1323,
+          "durationMin": 22,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 26
+        },
+        {
+          "id": "lesson-sJXOfyzhkVU",
+          "title": "Routing & Switching Arabic course Chapter 18 DHCP Protocol Principles Lab",
+          "youtubeId": "sJXOfyzhkVU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=sJXOfyzhkVU",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 684,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 27
+        },
+        {
+          "id": "lesson-G_nhK11z3a0",
+          "title": "Routing & Switching Arabic course Chapter 21 Link Aggregation",
+          "youtubeId": "G_nhK11z3a0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=G_nhK11z3a0",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1412,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 30
+        },
+        {
+          "id": "lesson-GZcEKOmwpiw",
+          "title": "Routing & Switching Arabic course Chapter 21 Link Aggregation Lab",
+          "youtubeId": "GZcEKOmwpiw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=GZcEKOmwpiw",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 848,
+          "durationMin": 14,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 31
+        },
+        {
+          "id": "lesson-qUvkS_8G7QI",
+          "title": "Routing & Switching Arabic course Chapter 22 VLAN Principles",
+          "youtubeId": "qUvkS_8G7QI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qUvkS_8G7QI",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 2636,
+          "durationMin": 44,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 32
+        },
+        {
+          "id": "lesson-voU8jhj2Klk",
+          "title": "Routing & Switching Arabic course Chapter 22 VLAN Principles Lab",
+          "youtubeId": "voU8jhj2Klk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=voU8jhj2Klk",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "en-US",
+          "durationSeconds": 1266,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 33
+        },
+        {
+          "id": "lesson-RAPye241OA8",
+          "title": "Routing & Switching Arabic course Chapter 23 VLAN Routing",
+          "youtubeId": "RAPye241OA8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RAPye241OA8",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 1103,
+          "durationMin": 18,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 34
+        },
+        {
+          "id": "lesson-qbHx-ryAToo",
+          "title": "Routing & Switching Arabic course Chapter 23 VLAN Routing Lab",
+          "youtubeId": "qbHx-ryAToo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qbHx-ryAToo",
+          "channel": "Huawei ICT Academy Egypt",
+          "channelId": "UCfth33nNFYNAJyaHnTS1v6g",
+          "language": "ar",
+          "durationSeconds": 691,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLuNK096Q36ca_NlK1DJ3c6GprcHw1BSU0",
+          "sourcePlaylistPosition": 35
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.vlans-and-services.q01",
+            "text": "What problem does a DHCP scope solve?",
+            "options": [
+              "It chooses the STP root",
+              "It defines an address pool for client assignment",
+              "It bundles switch interfaces",
+              "It tags Ethernet frames"
+            ],
+            "videoRef": "xTET7mS0pjE"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q02",
+            "text": "A newly connected client receives a lease. What verifies the lease is suitable for its LAN?",
+            "options": [
+              "The hostname contains the VLAN number",
+              "The lease expires at the next clock hour",
+              "The assigned address and mask match the LAN subnet",
+              "The switch port description contains DHCP"
+            ],
+            "videoRef": "sJXOfyzhkVU"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q03",
+            "text": "What benefit does link aggregation provide when several conversations use a bundle?",
+            "options": [
+              "It makes a single frame occupy all member links",
+              "It makes every physical link a separate subnet",
+              "It can distribute traffic over multiple member links",
+              "It removes Ethernet addressing"
+            ],
+            "videoRef": "G_nhK11z3a0"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q04",
+            "text": "A bundle has two eligible links and one fails while the bundle remains operational. What normally happens?",
+            "options": [
+              "Every VLAN is deleted from the switch",
+              "The remaining link must become a routed port",
+              "DHCP allocates new subnet masks",
+              "Traffic continues over the remaining member with less capacity"
+            ],
+            "videoRef": "GZcEKOmwpiw"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q05",
+            "text": "What separates Ethernet broadcasts on a switch configured with multiple VLANs?",
+            "options": [
+              "VLAN membership",
+              "Sender hostname",
+              "IP TTL alone",
+              "Cable length"
+            ],
+            "videoRef": "qUvkS_8G7QI"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q06",
+            "text": "Which kind of link can normally carry multiple VLANs between switches?",
+            "options": [
+              "Trunk",
+              "Single-VLAN access link",
+              "Dedicated serial console",
+              "Management-only USB port"
+            ],
+            "videoRef": "qUvkS_8G7QI"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q07",
+            "text": "Two same-subnet hosts are assigned to different access VLANs on one switch. Why does direct ARP fail?",
+            "options": [
+              "ARP must first contact DNS",
+              "Both hosts need new MAC addresses",
+              "The ARP broadcast stays in the sender's VLAN",
+              "The IPv4 subnet mask encodes the port number"
+            ],
+            "videoRef": "voU8jhj2Klk"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q08",
+            "text": "In a lab, VLAN 30 exists on both switches but only VLAN 20 crosses the trunk. What should be corrected?",
+            "options": [
+              "Disable routing on both hosts",
+              "Permit VLAN 30 on the trunk at both ends as appropriate",
+              "Make both endpoints DHCP servers",
+              "Disable the trunk and leave each switch isolated"
+            ],
+            "videoRef": "voU8jhj2Klk"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q09",
+            "text": "What is required to exchange IP traffic between distinct VLAN subnets?",
+            "options": [
+              "A common switch hardware address",
+              "A Layer 3 gateway with routes between them",
+              "A shared access port",
+              "A single larger Ethernet frame"
+            ],
+            "videoRef": "RAPye241OA8"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q10",
+            "text": "What should a host use as its default gateway in an inter-VLAN lab?",
+            "options": [
+              "The DNS server's first address",
+              "The router interface address in that host's own subnet",
+              "The remote VLAN's gateway address",
+              "The switchport's hardware identifier"
+            ],
+            "videoRef": "qbHx-ryAToo"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q11",
+            "text": "Which observation proves the client obtained configuration from DHCP rather than only detecting link?",
+            "options": [
+              "The switch link LED turns on",
+              "A valid DHCP lease is shown on the client",
+              "The client sees a Wi-Fi network name",
+              "A cable test shows continuity"
+            ],
+            "videoRef": "sJXOfyzhkVU"
+          },
+          {
+            "id": "networking-foundation.vlans-and-services.q12",
+            "text": "How should an inter-VLAN lab distinguish same-VLAN forwarding from routing?",
+            "options": [
+              "Test a local peer and then a peer in a different routed subnet",
+              "Test the same remote hostname twice",
+              "Change both hosts to identical IP addresses",
+              "Use only a cable continuity test"
+            ],
+            "videoRef": "qbHx-ryAToo"
+          }
+        ]
+      },
+      "project": {
+        "title": "VLANs, aggregation and local services lab",
+        "description": "Build two VLANs with routed gateways, local DHCP and a grouped uplink. Objective. Segment a LAN and validate VLAN routing and DHCP. Expected deliverables. VLAN table, leases and inter-VLAN test matrix. Tools. Authorized Huawei VRP simulator or lab images, desktop virtualization where needed and sufficient RAM and disk for the selected nodes. Verify image licenses and simulator feature support. Prerequisites. Switching, static routing and service fundamentals. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "wireless-basics",
+      "order": 11,
+      "title": "Wireless networking introduction",
+      "goal": "Explain wireless connectivity and compare it with a wired link",
+      "prerequisiteStageIds": [
+        "vlans-and-services"
+      ],
+      "estimatedHours": 2.25,
+      "prerequisites": "LAN concepts and IP addressing",
+      "coverageNotes": "Chapter titles do not establish Wi-Fi standards, association, RF or security coverage; review chapter 1 before approval",
+      "videos": [
+        {
+          "id": "lesson-v1wwfYPKvIg",
+          "title": "Chapter 1  الشبكات اللاسلكية",
+          "youtubeId": "v1wwfYPKvIg",
+          "youtubeUrl": "https://www.youtube.com/watch?v=v1wwfYPKvIg",
+          "channel": "Prof.Mouhammd Al-kasassbeh",
+          "channelId": "UCMFW0LIBM_XIfp-R9-Cm7RA",
+          "language": null,
+          "durationSeconds": 2490,
+          "durationMin": 42,
+          "sourcePlaylistId": "PLCaBbsduBn6322MqBlM-VNnsTn2IdAem2",
+          "sourcePlaylistPosition": 1
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.wireless-basics.q01",
+            "text": "What carries data across the untethered part of a wireless network?",
+            "options": [
+              "Radio signals",
+              "Ethernet wiring",
+              "Fiber in the client",
+              "A serial console cable"
+            ],
+            "videoRef": "v1wwfYPKvIg"
+          },
+          {
+            "id": "networking-foundation.wireless-basics.q02",
+            "text": "Which device normally connects wireless LAN clients to a local wired network?",
+            "options": [
+              "Access point",
+              "Patch panel",
+              "Passive cable tester",
+              "Optical splitter"
+            ],
+            "videoRef": "v1wwfYPKvIg"
+          },
+          {
+            "id": "networking-foundation.wireless-basics.q03",
+            "text": "Which observation directly shows that a client can exchange data across its WLAN?",
+            "options": [
+              "It lists a network name but stays disconnected",
+              "Its Ethernet cable passes a continuity test",
+              "It reaches an intended local peer using the wireless link",
+              "It displays the access point's model name"
+            ],
+            "videoRef": "v1wwfYPKvIg"
+          },
+          {
+            "id": "networking-foundation.wireless-basics.q04",
+            "text": "What is a practical reason to choose a wireless link for a workstation that frequently moves?",
+            "options": [
+              "It avoids the need for coverage",
+              "It automatically assigns a public address",
+              "It guarantees link speed regardless of location",
+              "It can connect without running a cable to each location"
+            ],
+            "videoRef": "v1wwfYPKvIg"
+          },
+          {
+            "id": "networking-foundation.wireless-basics.q05",
+            "text": "Which simple test isolates whether a location has adequate wireless connectivity?",
+            "options": [
+              "Repeat the same local connectivity check near and far from the access point",
+              "Change the server address at both locations",
+              "Disable the wireless adapter at both locations",
+              "Replace the subnet mask while keeping the distance fixed"
+            ],
+            "videoRef": "v1wwfYPKvIg"
+          },
+          {
+            "id": "networking-foundation.wireless-basics.q06",
+            "text": "A laptop must use a nearby WLAN. Which client component needs to be enabled?",
+            "options": [
+              "Serial console adapter",
+              "External disk controller",
+              "Wireless network adapter",
+              "Wired patch panel"
+            ],
+            "videoRef": "v1wwfYPKvIg"
+          }
+        ]
+      },
+      "project": {
+        "title": "Wireless networking introduction lab",
+        "description": "Model a client joining an isolated WLAN and verify local reachability. Objective. Explain wireless connectivity and compare it with a wired link. Expected deliverables. WLAN diagram, configuration inventory and connectivity results. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. LAN concepts and IP addressing. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "security-fundamentals",
+      "order": 12,
+      "title": "Network protection fundamentals",
+      "goal": "Distinguish basic network threats, protection goals and device planes",
+      "prerequisiteStageIds": [
+        "wireless-basics"
+      ],
+      "estimatedHours": 3,
+      "prerequisites": "Routing, switching and basic protocols",
+      "coverageNotes": "Source carries legacy CCNA Security 640-554 labeling and platform details need review",
+      "videos": [
+        {
+          "id": "lesson-yweJK05EqfA",
+          "title": "02-CCNA Security 640-554 (Fundamentals of Network Security) By Eng-Ahmed Sultan | Arabic",
+          "youtubeId": "yweJK05EqfA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=yweJK05EqfA",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 3311,
+          "durationMin": 55,
+          "sourcePlaylistId": "PLLlr6jKKdyK3xfwHtLwxcTEUC4xVrIB-M",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-rwe_TnOoayM",
+          "title": "03-CCNA Security 640-554 (Network Foundation Protection) By Eng-Ahmed Sultan | Arabic",
+          "youtubeId": "rwe_TnOoayM",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rwe_TnOoayM",
+          "channel": "Information Technology",
+          "channelId": "UCgAThy4IfxNrg1Xj6ZDa_gg",
+          "language": "ar",
+          "durationSeconds": 974,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLLlr6jKKdyK3xfwHtLwxcTEUC4xVrIB-M",
+          "sourcePlaylistPosition": 3,
+          "sharedLessonId": "foundation-networking-network-protection-v1"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.security-fundamentals.q01",
+            "text": "Which objective protects information from being read by unauthorized people?",
+            "options": [
+              "Integrity",
+              "Availability",
+              "Confidentiality",
+              "Accounting"
+            ],
+            "videoRef": "yweJK05EqfA"
+          },
+          {
+            "id": "networking-foundation.security-fundamentals.q02",
+            "text": "Which objective is most directly affected by unauthorized modification of a router configuration?",
+            "options": [
+              "Integrity",
+              "Availability",
+              "Confidentiality",
+              "Authentication"
+            ],
+            "videoRef": "yweJK05EqfA"
+          },
+          {
+            "id": "networking-foundation.security-fundamentals.q03",
+            "text": "What is the purpose of least privilege for a network operator?",
+            "options": [
+              "Give all operators emergency privileges at all times",
+              "Avoid logging administrative activity",
+              "Assign permanent access to every device during onboarding",
+              "Grant only access needed to perform assigned duties"
+            ],
+            "videoRef": "yweJK05EqfA"
+          },
+          {
+            "id": "networking-foundation.security-fundamentals.q04",
+            "text": "Which lab evidence best shows an access policy is enforced?",
+            "options": [
+              "An approved flow succeeds and a prohibited flow is denied",
+              "All flows succeed",
+              "The policy has a long name",
+              "The device has an IP address"
+            ],
+            "videoRef": "yweJK05EqfA"
+          },
+          {
+            "id": "networking-foundation.security-fundamentals.q05",
+            "text": "Which plane handles administrative access to a network device?",
+            "options": [
+              "Data plane",
+              "Physical layer",
+              "Transit forwarding plane",
+              "Management plane"
+            ],
+            "videoRef": "rwe_TnOoayM"
+          },
+          {
+            "id": "networking-foundation.security-fundamentals.q06",
+            "text": "Which activity is part of the control plane?",
+            "options": [
+              "Forwarding a transit packet using an installed route",
+              "Changing a password from the operator console",
+              "Passing an optical signal through a fiber",
+              "Exchanging routing information with a peer"
+            ],
+            "videoRef": "rwe_TnOoayM"
+          },
+          {
+            "id": "networking-foundation.security-fundamentals.q07",
+            "text": "Which activity belongs to the data plane?",
+            "options": [
+              "Deciding which administrator may sign in",
+              "Forwarding ordinary transit packets",
+              "Establishing routing adjacencies",
+              "Editing a management access policy"
+            ],
+            "videoRef": "rwe_TnOoayM"
+          },
+          {
+            "id": "networking-foundation.security-fundamentals.q08",
+            "text": "What is the best reason to restrict management access to an authorized lab subnet?",
+            "options": [
+              "Raise the speed of every data interface",
+              "Limit who can reach administrative services",
+              "Eliminate the need for routing protocols",
+              "Make all application traffic encrypted"
+            ],
+            "videoRef": "rwe_TnOoayM"
+          }
+        ]
+      },
+      "project": {
+        "title": "Network protection fundamentals lab",
+        "description": "Draw trust boundaries and validate allowed and denied flows with a simple simulator policy. Objective. Distinguish basic network threats, protection goals and device planes. Expected deliverables. Risk-to-control map and benign connectivity matrix. Tools. Cisco Packet Tracer on a supported desktop, authorized account and software access, local storage for topology saves. Confirm feature support or use authorized Cisco lab images. Prerequisites. Routing, switching and basic protocols. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    },
+    {
+      "id": "troubleshooting",
+      "order": 13,
+      "title": "Connectivity troubleshooting",
+      "goal": "Isolate physical, adapter and IP reachability faults",
+      "prerequisiteStageIds": [
+        "security-fundamentals"
+      ],
+      "estimatedHours": 2.25,
+      "prerequisites": "Foundation switching, addressing and ICMP",
+      "coverageNotes": "Packet analysis, IPv6 faults and structured root-cause coverage not established",
+      "videos": [
+        {
+          "id": "lesson-lnb5mRNhtuQ",
+          "title": "Basic Network Troubleshooting   Windows Network Adapters",
+          "youtubeId": "lnb5mRNhtuQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lnb5mRNhtuQ",
+          "channel": "Network Advisor",
+          "channelId": "UC1cGmCwxyTo1k1q0Rcm80Eg",
+          "language": "en-US",
+          "durationSeconds": 440,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLYB-6f0WQTufwyX7Nu2ypb5FtFbRuw0eC",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-bpjgDjGokQI",
+          "title": "Basic Network troubleshooting:  Using Command Prompt",
+          "youtubeId": "bpjgDjGokQI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bpjgDjGokQI",
+          "channel": "Network Advisor",
+          "channelId": "UC1cGmCwxyTo1k1q0Rcm80Eg",
+          "language": "en-US",
+          "durationSeconds": 631,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLYB-6f0WQTufwyX7Nu2ypb5FtFbRuw0eC",
+          "sourcePlaylistPosition": 2
+        },
+        {
+          "id": "lesson-XZn9kB0Wg2U",
+          "title": "Basic Network Troubleshooting: Link Lights",
+          "youtubeId": "XZn9kB0Wg2U",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XZn9kB0Wg2U",
+          "channel": "Network Advisor",
+          "channelId": "UC1cGmCwxyTo1k1q0Rcm80Eg",
+          "language": "en-US",
+          "durationSeconds": 510,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLYB-6f0WQTufwyX7Nu2ypb5FtFbRuw0eC",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-Le72u_OpwF0",
+          "title": "Basic Network Troubleshooting: Cable Tester",
+          "youtubeId": "Le72u_OpwF0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Le72u_OpwF0",
+          "channel": "Network Advisor",
+          "channelId": "UC1cGmCwxyTo1k1q0Rcm80Eg",
+          "language": "en-US",
+          "durationSeconds": 462,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLYB-6f0WQTufwyX7Nu2ypb5FtFbRuw0eC",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-KYmtMBsuA50",
+          "title": "Simple PING commands",
+          "youtubeId": "KYmtMBsuA50",
+          "youtubeUrl": "https://www.youtube.com/watch?v=KYmtMBsuA50",
+          "channel": "Network Advisor",
+          "channelId": "UC1cGmCwxyTo1k1q0Rcm80Eg",
+          "language": "en-US",
+          "durationSeconds": 182,
+          "durationMin": 3,
+          "sourcePlaylistId": "PLYB-6f0WQTufwyX7Nu2ypb5FtFbRuw0eC",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-e9_8cHpDDF0",
+          "title": "The Useful PING Command",
+          "youtubeId": "e9_8cHpDDF0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=e9_8cHpDDF0",
+          "channel": "Network Advisor",
+          "channelId": "UC1cGmCwxyTo1k1q0Rcm80Eg",
+          "language": "en-US",
+          "durationSeconds": 254,
+          "durationMin": 4,
+          "sourcePlaylistId": "PLYB-6f0WQTufwyX7Nu2ypb5FtFbRuw0eC",
+          "sourcePlaylistPosition": 8
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "networking-foundation.troubleshooting.q01",
+            "text": "Windows shows the intended lab adapter as disabled. What is the first appropriate action?",
+            "options": [
+              "Reset the remote web server",
+              "Enable that adapter and recheck link",
+              "Modify the DNS zone",
+              "Replace the default route immediately"
+            ],
+            "videoRef": "lnb5mRNhtuQ"
+          },
+          {
+            "id": "networking-foundation.troubleshooting.q02",
+            "text": "Which Windows command displays the host's configured IPv4 address and gateway?",
+            "options": [
+              "hostname",
+              "ipconfig",
+              "netstat",
+              "tracert"
+            ],
+            "videoRef": "bpjgDjGokQI"
+          },
+          {
+            "id": "networking-foundation.troubleshooting.q03",
+            "text": "A known-powered switch and a connected workstation show no link lights. Which check best fits the evidence?",
+            "options": [
+              "Verify the cable and port before checking DNS",
+              "Renew the DHCP lease repeatedly",
+              "Clear browser cookies",
+              "Change the router's default route"
+            ],
+            "videoRef": "XZn9kB0Wg2U"
+          },
+          {
+            "id": "networking-foundation.troubleshooting.q04",
+            "text": "What can a basic continuity or wire-map tester detect on a spare Ethernet cable?",
+            "options": [
+              "An incorrect DNS suffix",
+              "A duplicate IPv4 lease",
+              "An expired application certificate",
+              "An open or crossed conductor"
+            ],
+            "videoRef": "Le72u_OpwF0"
+          },
+          {
+            "id": "networking-foundation.troubleshooting.q05",
+            "text": "Which first ping target isolates reachability to an adjacent router interface rather than the wider network?",
+            "options": [
+              "A remote site's hostname",
+              "A public web application",
+              "The configured local default gateway IP",
+              "An external recursive resolver"
+            ],
+            "videoRef": "KYmtMBsuA50"
+          },
+          {
+            "id": "networking-foundation.troubleshooting.q06",
+            "text": "An IP ping works but the same endpoint's name fails to resolve. What is the next investigation?",
+            "options": [
+              "Physical cable continuity",
+              "Name resolution",
+              "Interface power",
+              "Local switch port negotiation"
+            ],
+            "videoRef": "e9_8cHpDDF0"
+          },
+          {
+            "id": "networking-foundation.troubleshooting.q07",
+            "text": "What should you conclude from one unanswered ping if ICMP filtering is possible?",
+            "options": [
+              "The destination has definitely failed",
+              "Every switch between the hosts is down",
+              "The DNS server's cache is corrupt",
+              "This test alone does not establish the destination is down"
+            ],
+            "videoRef": "e9_8cHpDDF0"
+          },
+          {
+            "id": "networking-foundation.troubleshooting.q08",
+            "text": "Which troubleshooting note gives the clearest evidence that a cable replacement solved a lab fault?",
+            "options": [
+              "Link was down, a known-good cable restored link, and the same ping succeeded",
+              "The cable was replaced during a group of unrelated changes",
+              "The host was left alone until a connection appeared",
+              "A new browser tab loaded later"
+            ],
+            "videoRef": "bpjgDjGokQI"
+          }
+        ]
+      },
+      "project": {
+        "title": "Connectivity troubleshooting lab",
+        "description": "Diagnose intentionally disconnected links and incorrect addressing in a private lab. Objective. Isolate physical, adapter and IP reachability faults. Expected deliverables. Incident worksheet with hypotheses, checks and recovery evidence. Tools. Windows lab machine or VM, built-in adapter and command tools, two private endpoints, and optionally a spare cable/tester for physical checks. Prerequisites. Foundation switching, addressing and ICMP. Isolated authorized lab using disposable assets and benign test traffic."
+      }
+    }
+  ]
+}

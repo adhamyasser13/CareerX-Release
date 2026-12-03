@@ -1,0 +1,479 @@
+{
+  "id": "backend-php",
+  "title": "Laravel foundations",
+  "level": "beginner",
+  "description": "Laravel foundations",
+  "prerequisites": "Before starting, know basic PHP syntax (variables, conditions, loops and functions) and PHP OOP (classes, objects and methods). Basic HTML/CSS and a supported local PHP/Composer stack are also expected.",
+  "coverageNotes": "Mastering Laravel covers setup, Composer, routes and Blade layouts. Controllers as implementation, Eloquent, migrations, auth, REST, testing and deployment are not evidenced. Confirm exact PHP/Laravel versions and avoid treating asset workflows as current defaults.",
+  "stages": [
+    {
+      "id": "laravel-setup",
+      "order": 1,
+      "title": "Laravel setup and MVC orientation",
+      "goal": "Prepare a local Laravel project and explain its MVC folder structure.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 3.89,
+      "videos": [
+        {
+          "id": "lesson-bXjRQM_VK_I",
+          "title": "Mastering Laravel in Arabic #001 - Introduction And What You Need To Learn ?",
+          "youtubeId": "bXjRQM_VK_I",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bXjRQM_VK_I",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 713,
+          "durationMin": 12,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 1
+        },
+        {
+          "id": "lesson-wbGVi3fnbiQ",
+          "title": "Mastering Laravel in Arabic #003 - Everything About Requirements And Issues",
+          "youtubeId": "wbGVi3fnbiQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wbGVi3fnbiQ",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 662,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-Ib3e7HFZ3ko",
+          "title": "Mastering Laravel in Arabic #004 - Composer And Packages",
+          "youtubeId": "Ib3e7HFZ3ko",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Ib3e7HFZ3ko",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 394,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-u1zH4PbiIds",
+          "title": "Mastering Laravel in Arabic #006 - Create Project And Choose Version",
+          "youtubeId": "u1zH4PbiIds",
+          "youtubeUrl": "https://www.youtube.com/watch?v=u1zH4PbiIds",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 631,
+          "durationMin": 11,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 6
+        },
+        {
+          "id": "lesson-0dKQdgzcUL0",
+          "title": "Mastering Laravel in Arabic #008 - What Is MVC ?",
+          "youtubeId": "0dKQdgzcUL0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=0dKQdgzcUL0",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 397,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-lyVzDn30hQc",
+          "title": "Mastering Laravel in Arabic #009 - Laravel Project Structure Explain",
+          "youtubeId": "lyVzDn30hQc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lyVzDn30hQc",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 420,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 9
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-php.laravel-setup.q01",
+            "text": "What does Laravel supply for a PHP web project?",
+            "options": [
+              "A framework with conventions and reusable web components",
+              "A replacement syntax for PHP",
+              "A web browser for testing pages",
+              "A relational database engine"
+            ],
+            "videoRef": "bXjRQM_VK_I",
+            "kind": "conceptual",
+            "videoTitle": "Mastering Laravel in Arabic #001 - Introduction And What You Need To Learn ?"
+          },
+          {
+            "id": "backend-php.laravel-setup.q02",
+            "text": "Before choosing a Laravel release for a local machine, what must you check first?",
+            "options": [
+              "The page layout's color scheme",
+              "The number of HTTP routes",
+              "Its required PHP version and extensions",
+              "The name of the controller class"
+            ],
+            "videoRef": "wbGVi3fnbiQ",
+            "kind": "best-practice",
+            "videoTitle": "Mastering Laravel in Arabic #003 - Everything About Requirements And Issues"
+          },
+          {
+            "id": "backend-php.laravel-setup.q03",
+            "text": "What is Composer's role here?",
+            "options": [
+              "Render Blade templates in a browser",
+              "Manage PHP package dependencies",
+              "Provide a PHP database table editor",
+              "Define the URL routing table"
+            ],
+            "videoRef": "Ib3e7HFZ3ko",
+            "kind": "conceptual",
+            "videoTitle": "Mastering Laravel in Arabic #004 - Composer And Packages"
+          },
+          {
+            "id": "backend-php.laravel-setup.q04",
+            "text": "A cloned Laravel project has its Composer lockfile. What command installs the locked dependencies?",
+            "options": [
+              "php artisan serve",
+              "php artisan route:list",
+              "composer update",
+              "composer install"
+            ],
+            "videoRef": "Ib3e7HFZ3ko",
+            "kind": "practical",
+            "videoTitle": "Mastering Laravel in Arabic #004 - Composer And Packages"
+          },
+          {
+            "id": "backend-php.laravel-setup.q05",
+            "text": "Which Composer command creates a Laravel project in a directory named catalog?",
+            "options": [
+              "php artisan make:controller catalog",
+              "composer install catalog",
+              "composer create-project laravel/laravel catalog",
+              "composer dump-autoload catalog"
+            ],
+            "videoRef": "u1zH4PbiIds",
+            "kind": "practical",
+            "videoTitle": "Mastering Laravel in Arabic #006 - Create Project And Choose Version"
+          },
+          {
+            "id": "backend-php.laravel-setup.q06",
+            "text": "In MVC, which component represents application data and related behavior?",
+            "options": [
+              "Route declaration",
+              "View",
+              "Layout section",
+              "Model"
+            ],
+            "videoRef": "0dKQdgzcUL0",
+            "kind": "conceptual",
+            "videoTitle": "Mastering Laravel in Arabic #008 - What Is MVC ?"
+          },
+          {
+            "id": "backend-php.laravel-setup.q07",
+            "text": "In a standard Laravel project, which directory contains Blade views?",
+            "options": [
+              "storage/views",
+              "resources/views",
+              "public/views",
+              "vendor/views"
+            ],
+            "videoRef": "lyVzDn30hQc",
+            "kind": "practical",
+            "videoTitle": "Mastering Laravel in Arabic #009 - Laravel Project Structure Explain"
+          },
+          {
+            "id": "backend-php.laravel-setup.q08",
+            "text": "Which file normally contains Laravel routes for browser pages?",
+            "options": [
+              "routes/web.php",
+              "resources/views/web.php",
+              "public/web.php",
+              "config/views.php"
+            ],
+            "videoRef": "lyVzDn30hQc",
+            "kind": "practical",
+            "videoTitle": "Mastering Laravel in Arabic #009 - Laravel Project Structure Explain"
+          }
+        ]
+      },
+      "project": {
+        "title": "Laravel setup and MVC orientation",
+        "description": "Set up a local project with a simple welcome page."
+      }
+    },
+    {
+      "id": "laravel-routes-blade",
+      "order": 2,
+      "title": "Laravel routes and Blade layouts",
+      "goal": "Pass data to Blade views and use wildcard and named routes with shared layouts.",
+      "prerequisiteStageIds": [
+        "laravel-setup"
+      ],
+      "estimatedHours": 5.17,
+      "videos": [
+        {
+          "id": "lesson-928i14UBzus",
+          "title": "Mastering Laravel in Arabic #010 - Template Engine In Depth",
+          "youtubeId": "928i14UBzus",
+          "youtubeUrl": "https://www.youtube.com/watch?v=928i14UBzus",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 590,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-UEoR7f1_Vuw",
+          "title": "Mastering Laravel in Arabic #011 - Blade Template Engine",
+          "youtubeId": "UEoR7f1_Vuw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UEoR7f1_Vuw",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 525,
+          "durationMin": 9,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-0_PsyrrX1qI",
+          "title": "Mastering Laravel in Arabic #012 - Routes Intro",
+          "youtubeId": "0_PsyrrX1qI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=0_PsyrrX1qI",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 431,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 12
+        },
+        {
+          "id": "lesson--0wGHG4wE54",
+          "title": "Mastering Laravel in Arabic #013 - Routes - Passing Data To View",
+          "youtubeId": "-0wGHG4wE54",
+          "youtubeUrl": "https://www.youtube.com/watch?v=-0wGHG4wE54",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 440,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-xxkirNyFN70",
+          "title": "Mastering Laravel in Arabic #014 - Routes - Wild Cards",
+          "youtubeId": "xxkirNyFN70",
+          "youtubeUrl": "https://www.youtube.com/watch?v=xxkirNyFN70",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 585,
+          "durationMin": 10,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-13_SPfYwSNA",
+          "title": "Mastering Laravel in Arabic #015 - Creating The Master Layout",
+          "youtubeId": "13_SPfYwSNA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=13_SPfYwSNA",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 475,
+          "durationMin": 8,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-lx9yUWaj-Ls",
+          "title": "Mastering Laravel in Arabic #016 - Show And Parent Directives",
+          "youtubeId": "lx9yUWaj-Ls",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lx9yUWaj-Ls",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 441,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-_Tz4cHW500s",
+          "title": "Mastering Laravel in Arabic #017 - Include Sidebar And Navbar",
+          "youtubeId": "_Tz4cHW500s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_Tz4cHW500s",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 328,
+          "durationMin": 5,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 17
+        },
+        {
+          "id": "lesson-kf7xdp0Hg6I",
+          "title": "Mastering Laravel in Arabic #018 - Create The Named Routes",
+          "youtubeId": "kf7xdp0Hg6I",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kf7xdp0Hg6I",
+          "channel": "Elzero Web School",
+          "channelId": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+          "language": null,
+          "durationSeconds": 380,
+          "durationMin": 6,
+          "sourcePlaylistId": "PLDoPjvoNmBAy_mAhY0x8cHf8oSGPKsEKP",
+          "sourcePlaylistPosition": 18
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "backend-php.laravel-routes-blade.q01",
+            "text": "What benefit does a template engine provide for a product list page?",
+            "options": [
+              "It combines a reusable page structure with dynamic values",
+              "It stores each HTTP response permanently",
+              "It replaces package version constraints",
+              "It turns all user input into valid URLs"
+            ],
+            "videoRef": "928i14UBzus",
+            "kind": "conceptual",
+            "videoTitle": "Mastering Laravel in Arabic #010 - Template Engine In Depth"
+          },
+          {
+            "id": "backend-php.laravel-routes-blade.q02",
+            "text": "Which Blade expression safely renders user-provided text as escaped HTML?",
+            "options": [
+              "@yield($name)",
+              "@extends($name)",
+              "{{ $name }}",
+              "{!! $name !!}"
+            ],
+            "videoRef": "UEoR7f1_Vuw",
+            "kind": "best-practice",
+            "videoTitle": "Mastering Laravel in Arabic #011 - Blade Template Engine"
+          },
+          {
+            "id": "backend-php.laravel-routes-blade.q03",
+            "text": "What does Route::get('/catalog', $handler) configure?",
+            "options": [
+              "A Blade layout named /catalog",
+              "A generic handler for all POST routes",
+              "A permanent database alias",
+              "A handler for GET requests to /catalog"
+            ],
+            "videoRef": "0_PsyrrX1qI",
+            "kind": "code-interpretation",
+            "videoTitle": "Mastering Laravel in Arabic #012 - Routes Intro"
+          },
+          {
+            "id": "backend-php.laravel-routes-blade.q04",
+            "text": "Which return statement passes a $title variable to the catalog Blade template?",
+            "options": [
+              "return view('catalog')->name('title');",
+              "return view('catalog', ['title' => $title]);",
+              "return view(['title' => $title]);",
+              "return route('catalog', ['title' => $title]);"
+            ],
+            "videoRef": "-0wGHG4wE54",
+            "kind": "practical",
+            "videoTitle": "Mastering Laravel in Arabic #013 - Routes - Passing Data To View"
+          },
+          {
+            "id": "backend-php.laravel-routes-blade.q05",
+            "text": "In /products/{id}, what does {id} represent?",
+            "options": [
+              "A query-string key that can never be in the path",
+              "A Blade section name",
+              "Text that must appear literally with braces",
+              "A required dynamic path segment"
+            ],
+            "videoRef": "xxkirNyFN70",
+            "kind": "code-interpretation",
+            "videoTitle": "Mastering Laravel in Arabic #014 - Routes - Wild Cards"
+          },
+          {
+            "id": "backend-php.laravel-routes-blade.q06",
+            "text": "Which Blade directive lets a child view inherit a master layout?",
+            "options": [
+              "@yield",
+              "@include",
+              "@extends",
+              "@parent"
+            ],
+            "videoRef": "13_SPfYwSNA",
+            "kind": "practical",
+            "videoTitle": "Mastering Laravel in Arabic #015 - Creating The Master Layout"
+          },
+          {
+            "id": "backend-php.laravel-routes-blade.q07",
+            "text": "What does @yield('content') do in a Blade layout?",
+            "options": [
+              "Registers a named route",
+              "Outputs the content supplied by the named section",
+              "Imports the child view's CSS automatically",
+              "Starts a database query named content"
+            ],
+            "videoRef": "13_SPfYwSNA",
+            "kind": "conceptual",
+            "videoTitle": "Mastering Laravel in Arabic #015 - Creating The Master Layout"
+          },
+          {
+            "id": "backend-php.laravel-routes-blade.q08",
+            "text": "Inside an overriding section, what does @parent include?",
+            "options": [
+              "Only the child section's metadata",
+              "The current URL path",
+              "The parent section's content",
+              "The contents of every sibling section"
+            ],
+            "videoRef": "lx9yUWaj-Ls",
+            "kind": "code-interpretation",
+            "videoTitle": "Mastering Laravel in Arabic #016 - Show And Parent Directives"
+          },
+          {
+            "id": "backend-php.laravel-routes-blade.q09",
+            "text": "Which directive inserts a reusable sidebar partial?",
+            "options": [
+              "@section('partials.sidebar')",
+              "@yield('partials.sidebar')",
+              "@parent('partials.sidebar')",
+              "@include('partials.sidebar')"
+            ],
+            "videoRef": "_Tz4cHW500s",
+            "kind": "practical",
+            "videoTitle": "Mastering Laravel in Arabic #017 - Include Sidebar And Navbar"
+          },
+          {
+            "id": "backend-php.laravel-routes-blade.q10",
+            "text": "How can links survive a route path rename while retaining the same route name?",
+            "options": [
+              "Generate them with route('catalog.index')",
+              "Generate links from the controller filename",
+              "Use the body section name as the URL",
+              "Repeat the literal path in every template"
+            ],
+            "videoRef": "kf7xdp0Hg6I",
+            "kind": "best-practice",
+            "videoTitle": "Mastering Laravel in Arabic #018 - Create The Named Routes"
+          }
+        ]
+      },
+      "project": {
+        "title": "Laravel routes and Blade layouts",
+        "description": "Build a multi-page catalog with in-memory example data and named detail routes."
+      }
+    }
+  ]
+}

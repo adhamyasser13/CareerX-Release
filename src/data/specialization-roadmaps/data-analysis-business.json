@@ -1,0 +1,750 @@
+{
+  "id": "data-analysis-business",
+  "title": "Business & Product Analytics",
+  "level": "beginner",
+  "description": "Business & Product Analytics",
+  "prerequisites": "Spreadsheet literacy; Excel with Power Query and Power Pivot for the applied case.",
+  "coverageNotes": "The export is newest first. Course order is reversed in the proposal. Business problem definition, KPIs vs metrics, data types, Power Query, star schema and Power Pivot are supported. Product funnels/cohorts, CAC/LTV/ARPU, experimentation and analytics SQL remain gaps.",
+  "stages": [
+    {
+      "id": "business-framing",
+      "order": 1,
+      "title": "Business questions, metrics and analytical thinking",
+      "goal": "Frame business problems, select metrics and reason through case studies.",
+      "prerequisiteStageIds": [],
+      "estimatedHours": 8.1,
+      "videos": [
+        {
+          "id": "lesson-ETYMDzYUv34",
+          "title": "1. Mindset |  المفاهيم الأساسية اللي لازم تفهمها قبل أي أداة في الـ Business Analytics",
+          "youtubeId": "ETYMDzYUv34",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ETYMDzYUv34",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1271,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 22
+        },
+        {
+          "id": "lesson-Bt7V0NVHtFo",
+          "title": "2. Mindset |خمس أسئلة تغيّر طريقة تحليلك بالكامل",
+          "youtubeId": "Bt7V0NVHtFo",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Bt7V0NVHtFo",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1925,
+          "durationMin": 32,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 21
+        },
+        {
+          "id": "lesson-eSxZZK-PQgY",
+          "title": "4. Mindset | خارطة طريق تحليل البيانات: كيف يعمل الـ Business Analyst من البيانات إلى القرار؟",
+          "youtubeId": "eSxZZK-PQgY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=eSxZZK-PQgY",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1416,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 19
+        },
+        {
+          "id": "lesson-Y7rvx8KJ710",
+          "title": "5. Mindset | كيف تقيس الأداء و النجاح؟ | KPIs vs Metrics Explained",
+          "youtubeId": "Y7rvx8KJ710",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Y7rvx8KJ710",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 932,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 18,
+          "sharedLessonId": "foundation-business-kpis-v1"
+        },
+        {
+          "id": "lesson-VE4MsuyHhwE",
+          "title": "6. Data Thinking | أنواع البيانات في التحليل | Data Types Every Analyst Must Know",
+          "youtubeId": "VE4MsuyHhwE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=VE4MsuyHhwE",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1311,
+          "durationMin": 22,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 17
+        },
+        {
+          "id": "lesson-uOtUU0qp7uE",
+          "title": "7. Data Thinking |   2 أنواع البيانات في التحليل | Data Types Every Analyst Must Know (Part 2)",
+          "youtubeId": "uOtUU0qp7uE",
+          "youtubeUrl": "https://www.youtube.com/watch?v=uOtUU0qp7uE",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1909,
+          "durationMin": 32,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 16
+        },
+        {
+          "id": "lesson-1fekWMiFHXI",
+          "title": "8. Data Thinking |   3 أنواع البيانات في التحليل | Data Types Every Analyst Must Know (Part 3)",
+          "youtubeId": "1fekWMiFHXI",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1fekWMiFHXI",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1652,
+          "durationMin": 28,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 15
+        },
+        {
+          "id": "lesson-quq9cztRvEk",
+          "title": "9. Business Analytics Case Study | الأرباح تنهار رغم ثبات المبيعات | Mindset",
+          "youtubeId": "quq9cztRvEk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=quq9cztRvEk",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1648,
+          "durationMin": 27,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 14
+        },
+        {
+          "id": "lesson-tdqK7wrmdvU",
+          "title": "10. Business Analytics Case Study | ازاي تفكر في البيانات كمحترف قبل ما تشتغل عليها | Data Thinking",
+          "youtubeId": "tdqK7wrmdvU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=tdqK7wrmdvU",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1272,
+          "durationMin": 21,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 13
+        },
+        {
+          "id": "lesson-jmmaTb9Gojw",
+          "title": "11. Data Thinking | أخطر سؤال قبل أي تحليل بيانات | فهم الـ Analytical Grain",
+          "youtubeId": "jmmaTb9Gojw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jmmaTb9Gojw",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1417,
+          "durationMin": 24,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 12
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-business.business-framing.q01",
+            "text": "What makes analysis actionable in a business setting?",
+            "options": [
+              "It is connected to a decision someone can make",
+              "It has the most complex formula",
+              "It uses the largest possible chart",
+              "It includes every available data field"
+            ],
+            "videoRef": "ETYMDzYUv34",
+            "kind": "conceptual",
+            "videoTitle": "1. Mindset |  المفاهيم الأساسية اللي لازم تفهمها قبل أي أداة في الـ Business Analytics"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q02",
+            "text": "Before investigating late orders, what should you clarify with the requester?",
+            "options": [
+              "Which plot color they prefer first",
+              "Which file has the longest name",
+              "Which promise date defines late and whose decision will use it",
+              "What the overall average was before defining late"
+            ],
+            "videoRef": "Bt7V0NVHtFo",
+            "kind": "practical",
+            "videoTitle": "2. Mindset |خمس أسئلة تغيّر طريقة تحليلك بالكامل"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q03",
+            "text": "Once data reveals the largest decline in one region, what makes the finding more useful?",
+            "options": [
+              "Assume every other region has the same problem",
+              "Tie it to a recommended action and a way to monitor the result",
+              "Repeat the same number under several headings",
+              "Choose a more colorful plot without explanation"
+            ],
+            "videoRef": "eSxZZK-PQgY",
+            "kind": "practical",
+            "videoTitle": "4. Mindset | خارطة طريق تحليل البيانات: كيف يعمل الـ Business Analyst من البيانات إلى القرار؟"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q04",
+            "text": "What makes a measure a KPI for a team?",
+            "options": [
+              "It is selected to track progress toward a specific objective",
+              "It appears in a spreadsheet cell",
+              "It always has the largest numerical value",
+              "It is a count rather than a percentage"
+            ],
+            "videoRef": "Y7rvx8KJ710",
+            "kind": "conceptual",
+            "videoTitle": "5. Mindset | كيف تقيس الأداء و النجاح؟ | KPIs vs Metrics Explained"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q05",
+            "text": "A team wants to fulfill shipments on time. Which KPI most directly tracks that objective?",
+            "options": [
+              "Orders shipped by promise date ÷ orders due",
+              "Number of report pages",
+              "Total shipment records loaded",
+              "Average number of items per order"
+            ],
+            "videoRef": "Y7rvx8KJ710",
+            "kind": "analytical-reasoning",
+            "videoTitle": "5. Mindset | كيف تقيس الأداء و النجاح؟ | KPIs vs Metrics Explained"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q06",
+            "text": "How should a postal code such as 01234 be modeled if its purpose is grouping addresses?",
+            "options": [
+              "As a continuous numeric measure",
+              "As a timestamp",
+              "As a categorical identifier, usually text",
+              "As a percentage"
+            ],
+            "videoRef": "VE4MsuyHhwE",
+            "kind": "conceptual",
+            "videoTitle": "6. Data Thinking | أنواع البيانات في التحليل | Data Types Every Analyst Must Know"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q07",
+            "text": "What type fits service ratings Low, Medium, and High?",
+            "options": [
+              "Continuous numeric",
+              "Nominal with no order",
+              "Date/time",
+              "Ordinal categorical"
+            ],
+            "videoRef": "uOtUU0qp7uE",
+            "kind": "code-interpretation",
+            "videoTitle": "7. Data Thinking |   2 أنواع البيانات في التحليل | Data Types Every Analyst Must Know (Part 2)"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q08",
+            "text": "What is a suitable summary for a continuous delivery-time variable affected by a few very long delays?",
+            "options": [
+              "Most common tracking identifier",
+              "Median duration",
+              "Alphabetically first duration",
+              "Count of columns"
+            ],
+            "videoRef": "1fekWMiFHXI",
+            "kind": "analytical-reasoning",
+            "videoTitle": "8. Data Thinking |   3 أنواع البيانات في التحليل | Data Types Every Analyst Must Know (Part 3)"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q09",
+            "text": "Sales revenue stayed at 100 but total costs rose from 60 to 80. What happened to profit?",
+            "options": [
+              "It fell from 100 to 80",
+              "It rose from 40 to 60",
+              "It stayed at 40",
+              "It fell from 40 to 20"
+            ],
+            "videoRef": "quq9cztRvEk",
+            "kind": "analytical-reasoning",
+            "videoTitle": "9. Business Analytics Case Study | الأرباح تنهار رغم ثبات المبيعات | Mindset"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q10",
+            "text": "Unit volume is stable but margin fell. Which breakdown is useful next?",
+            "options": [
+              "Replace unit volume with a date label",
+              "Count the report rows without categories",
+              "Compare only the number of distinct currencies",
+              "Compare price and cost by product and changes in the product mix"
+            ],
+            "videoRef": "quq9cztRvEk",
+            "kind": "analytical-reasoning",
+            "videoTitle": "9. Business Analytics Case Study | الأرباح تنهار رغم ثبات المبيعات | Mindset"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q11",
+            "text": "Before attributing a sales fall to a campaign, what should you check?",
+            "options": [
+              "Whether the chart has enough colors",
+              "Baseline trends and plausible concurrent changes",
+              "Whether the dashboard is displayed at full width",
+              "Whether the campaign name is the shortest"
+            ],
+            "videoRef": "tdqK7wrmdvU",
+            "kind": "best-practice",
+            "videoTitle": "10. Business Analytics Case Study | ازاي تفكر في البيانات كمحترف قبل ما تشتغل عليها | Data Thinking"
+          },
+          {
+            "id": "data-analysis-business.business-framing.q12",
+            "text": "An order table has one row per product line, but someone counts rows as orders. What corrects the mismatch?",
+            "options": [
+              "Sum product IDs",
+              "Count distinct customer names instead",
+              "Count distinct order IDs at the intended order grain",
+              "Count rows after changing the header"
+            ],
+            "videoRef": "jmmaTb9Gojw",
+            "kind": "debugging",
+            "videoTitle": "11. Data Thinking | أخطر سؤال قبل أي تحليل بيانات | فهم الـ Analytical Grain"
+          }
+        ]
+      },
+      "project": {
+        "title": "Business questions, metrics and analytical thinking",
+        "description": "Write an investigation brief for falling profit despite steady sales."
+      }
+    },
+    {
+      "id": "business-clean",
+      "order": 2,
+      "title": "Data sources and Power Query cleaning",
+      "goal": "Distinguish OLTP/OLAP and clean text, dates and missing values.",
+      "prerequisiteStageIds": [
+        "business-framing"
+      ],
+      "estimatedHours": 4.59,
+      "videos": [
+        {
+          "id": "lesson-dnauSd6hTv8",
+          "title": "12. الداتا اللي بنحللها بتيجي منين؟ | OLTP ببساطة",
+          "youtubeId": "dnauSd6hTv8",
+          "youtubeUrl": "https://www.youtube.com/watch?v=dnauSd6hTv8",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 939,
+          "durationMin": 16,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 11
+        },
+        {
+          "id": "lesson-UdmcX-PtAwk",
+          "title": "13. الداتا اللي بنحللها بتيجي منين؟ | OLAP ببساطة",
+          "youtubeId": "UdmcX-PtAwk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UdmcX-PtAwk",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 896,
+          "durationMin": 15,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 10
+        },
+        {
+          "id": "lesson-pNpsOs8e_Cs",
+          "title": "14. الشغل الحقيقي للـ Data Analyst يبدأ هنا | Power Query من الصفر",
+          "youtubeId": "pNpsOs8e_Cs",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pNpsOs8e_Cs",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 429,
+          "durationMin": 7,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 9
+        },
+        {
+          "id": "lesson-ryzii-edpf0",
+          "title": "15. بياناتك محتاجة تنظيف؟ | Data Cleaning with Power Query عمليًا | Text Functions",
+          "youtubeId": "ryzii-edpf0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ryzii-edpf0",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1011,
+          "durationMin": 17,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 8
+        },
+        {
+          "id": "lesson-BrRN-nzF3bk",
+          "title": "16. التواريخ عندك بتبوّظ الـ Analysis؟ | حل مشاكل Date/Time بـ Power Query",
+          "youtubeId": "BrRN-nzF3bk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=BrRN-nzF3bk",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1052,
+          "durationMin": 18,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 7
+        },
+        {
+          "id": "lesson-kQNQX9bBgSQ",
+          "title": "17. نتعامل إزاي مع Missing Values؟ | Data Cleaning with Power Query",
+          "youtubeId": "kQNQX9bBgSQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kQNQX9bBgSQ",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1403,
+          "durationMin": 23,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 6,
+          "sharedLessonId": "foundation-power-query-missing-values-v1"
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-business.business-clean.q01",
+            "text": "Which workload best fits an OLTP system?",
+            "options": [
+              "Recording a customer's newly completed purchase",
+              "Analyzing seasonality over a historical dataset",
+              "Summarizing several years of revenue across regions",
+              "Building a management scorecard from aggregates"
+            ],
+            "videoRef": "dnauSd6hTv8",
+            "kind": "conceptual",
+            "videoTitle": "12. الداتا اللي بنحللها بتيجي منين؟ | OLTP ببساطة"
+          },
+          {
+            "id": "data-analysis-business.business-clean.q02",
+            "text": "Which workload best fits OLAP?",
+            "options": [
+              "Updating one shopper's address",
+              "Writing a single order line to a register",
+              "Charging a credit card transaction",
+              "Comparing aggregated quarterly revenue by region and product"
+            ],
+            "videoRef": "UdmcX-PtAwk",
+            "kind": "practical",
+            "videoTitle": "13. الداتا اللي بنحللها بتيجي منين؟ | OLAP ببساطة"
+          },
+          {
+            "id": "data-analysis-business.business-clean.q03",
+            "text": "What is the benefit of saving Power Query cleaning steps rather than editing each refreshed export manually?",
+            "options": [
+              "The workbook no longer needs its source data",
+              "The transformations can be reapplied on refresh",
+              "The source database schema changes automatically",
+              "Every query stops needing validation"
+            ],
+            "videoRef": "pNpsOs8e_Cs",
+            "kind": "conceptual",
+            "videoTitle": "14. الشغل الحقيقي للـ Data Analyst يبدأ هنا | Power Query من الصفر"
+          },
+          {
+            "id": "data-analysis-business.business-clean.q04",
+            "text": "Two customer names differ only because one has extra boundary spaces. Which operation is the most targeted fix?",
+            "options": [
+              "Trim surrounding whitespace",
+              "Replace every value with its first letter",
+              "Remove every space including internal ones",
+              "Convert the names to numbers"
+            ],
+            "videoRef": "ryzii-edpf0",
+            "kind": "practical",
+            "videoTitle": "15. بياناتك محتاجة تنظيف؟ | Data Cleaning with Power Query عمليًا | Text Functions"
+          },
+          {
+            "id": "data-analysis-business.business-clean.q05",
+            "text": "Which transformation makes abc and ABC comparable as the same code when case has no business meaning?",
+            "options": [
+              "Round both to the nearest integer",
+              "Append different prefixes",
+              "Convert both to the same letter case",
+              "Change both to date values"
+            ],
+            "videoRef": "ryzii-edpf0",
+            "kind": "practical",
+            "videoTitle": "15. بياناتك محتاجة تنظيف؟ | Data Cleaning with Power Query عمليًا | Text Functions"
+          },
+          {
+            "id": "data-analysis-business.business-clean.q06",
+            "text": "A query interprets 04/05/2026 as April 5, but the export uses day/month/year. What setting addresses this?",
+            "options": [
+              "Convert the date type using the source locale",
+              "Replace every slash with a dash only",
+              "Sort the text before converting it",
+              "Change the destination cell color"
+            ],
+            "videoRef": "BrRN-nzF3bk",
+            "kind": "debugging",
+            "videoTitle": "16. التواريخ عندك بتبوّظ الـ Analysis؟ | حل مشاكل Date/Time بـ Power Query"
+          },
+          {
+            "id": "data-analysis-business.business-clean.q07",
+            "text": "A report must separate January 2025 from January 2026. Which grouping key preserves that distinction?",
+            "options": [
+              "Month name alone",
+              "Day of month alone",
+              "Quarter number alone",
+              "Year and month together"
+            ],
+            "videoRef": "BrRN-nzF3bk",
+            "kind": "analytical-reasoning",
+            "videoTitle": "16. التواريخ عندك بتبوّظ الـ Analysis؟ | حل مشاكل Date/Time بـ Power Query"
+          },
+          {
+            "id": "data-analysis-business.business-clean.q08",
+            "text": "A missing sale amount means unknown, while zero means a confirmed free order. How should missing values be handled initially?",
+            "options": [
+              "Treat both as sales with the same known value",
+              "Preserve null and investigate its meaning separately",
+              "Replace every null with zero immediately",
+              "Delete all confirmed zero amounts"
+            ],
+            "videoRef": "kQNQX9bBgSQ",
+            "kind": "analytical-reasoning",
+            "videoTitle": "17. نتعامل إزاي مع Missing Values؟ | Data Cleaning with Power Query"
+          },
+          {
+            "id": "data-analysis-business.business-clean.q09",
+            "text": "An average is based only on known sale amounts. What accompanying count exposes incomplete data?",
+            "options": [
+              "The number of distinct file names",
+              "The number of chart filters",
+              "The number of records with a missing amount",
+              "The number of fields in the export"
+            ],
+            "videoRef": "kQNQX9bBgSQ",
+            "kind": "practical",
+            "videoTitle": "17. نتعامل إزاي مع Missing Values؟ | Data Cleaning with Power Query"
+          }
+        ]
+      },
+      "project": {
+        "title": "Data sources and Power Query cleaning",
+        "description": "Prepare operational extracts for the investigation."
+      }
+    },
+    {
+      "id": "business-model",
+      "order": 3,
+      "title": "Dimensional modeling and Power Pivot",
+      "goal": "Build a model around grain, keys and fact/dimension relationships.",
+      "prerequisiteStageIds": [
+        "business-clean"
+      ],
+      "estimatedHours": 6.6,
+      "videos": [
+        {
+          "id": "lesson-8F-o2ZQtwl0",
+          "title": "18. Data Modeling | نظّفت الـ Data… ليه لسه مش قادر تعمل Analysis؟ | Why Data Modeling Matters",
+          "youtubeId": "8F-o2ZQtwl0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=8F-o2ZQtwl0",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1735,
+          "durationMin": 29,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 5
+        },
+        {
+          "id": "lesson-5BR-G1IsFuY",
+          "title": "19. FACT vs DIMENSION | Data Modeling | افهم الفرق بين Fact Tables و Dimension Tables",
+          "youtubeId": "5BR-G1IsFuY",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5BR-G1IsFuY",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1767,
+          "durationMin": 29,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 4
+        },
+        {
+          "id": "lesson-PX4GOyQ1mY4",
+          "title": "20. Primary Key vs Foreign Key | إزاي تربط الجداول صح؟ 🔑 | Data Modeling",
+          "youtubeId": "PX4GOyQ1mY4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=PX4GOyQ1mY4",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 2141,
+          "durationMin": 36,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 3
+        },
+        {
+          "id": "lesson-i7UAcGtuOlc",
+          "title": "21. Star Schema في Data Modeling | شرح عملي + Case Study",
+          "youtubeId": "i7UAcGtuOlc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=i7UAcGtuOlc",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 2422,
+          "durationMin": 40,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 2,
+          "sharedLessonId": "foundation-star-schema-v1"
+        },
+        {
+          "id": "lesson-9Pccy65qXLw",
+          "title": "22. Build a Data Model in Power Pivot | Library Borrowing System Case Study",
+          "youtubeId": "9Pccy65qXLw",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9Pccy65qXLw",
+          "channel": "Learn Smart Academy",
+          "channelId": "UC70hl3qIQKABhF0XmebTqSg",
+          "language": null,
+          "durationSeconds": 1295,
+          "durationMin": 22,
+          "sourcePlaylistId": "PLw2bA-kcqGk4qG_3v6ToJk0k1sZaoNrma",
+          "sourcePlaylistPosition": 1
+        }
+      ],
+      "quiz": {
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "data-analysis-business.business-model.q01",
+            "text": "Why create relationships in a data model?",
+            "options": [
+              "All source records must merge into one physical row",
+              "Numeric columns no longer need aggregation",
+              "Dimensions can consistently filter related facts",
+              "Every table must contain the same columns"
+            ],
+            "videoRef": "8F-o2ZQtwl0",
+            "kind": "conceptual",
+            "videoTitle": "18. Data Modeling | نظّفت الـ Data… ليه لسه مش قادر تعمل Analysis؟ | Why Data Modeling Matters"
+          },
+          {
+            "id": "data-analysis-business.business-model.q02",
+            "text": "In a library model, which table normally stores one row for each borrowing event?",
+            "options": [
+              "Member profile dimension",
+              "Date dimension",
+              "Book title dimension",
+              "Borrowing fact table"
+            ],
+            "videoRef": "5BR-G1IsFuY",
+            "kind": "practical",
+            "videoTitle": "19. FACT vs DIMENSION | Data Modeling | افهم الفرق بين Fact Tables و Dimension Tables"
+          },
+          {
+            "id": "data-analysis-business.business-model.q03",
+            "text": "Which attributes are natural in a Book dimension?",
+            "options": [
+              "The number of days late for each individual transaction",
+              "One borrowing row per checkout",
+              "Title and genre by book key",
+              "One row per checkout payment"
+            ],
+            "videoRef": "5BR-G1IsFuY",
+            "kind": "practical",
+            "videoTitle": "19. FACT vs DIMENSION | Data Modeling | افهم الفرق بين Fact Tables و Dimension Tables"
+          },
+          {
+            "id": "data-analysis-business.business-model.q04",
+            "text": "What should be true of a dimension table's primary key?",
+            "options": [
+              "It must equal the fact table's row count",
+              "It repeats once for every transaction",
+              "It uniquely identifies each row",
+              "It may identify two unrelated books at once"
+            ],
+            "videoRef": "PX4GOyQ1mY4",
+            "kind": "conceptual",
+            "videoTitle": "20. Primary Key vs Foreign Key | إزاي تربط الجداول صح؟ 🔑 | Data Modeling"
+          },
+          {
+            "id": "data-analysis-business.business-model.q05",
+            "text": "A fact row stores BookId 17 and the Book dimension has key 17. What is the fact's BookId used as?",
+            "options": [
+              "The count of books borrowed",
+              "A foreign key that references the Book dimension",
+              "The date dimension's primary key",
+              "A text format for book titles"
+            ],
+            "videoRef": "PX4GOyQ1mY4",
+            "kind": "code-interpretation",
+            "videoTitle": "20. Primary Key vs Foreign Key | إزاي تربط الجداول صح؟ 🔑 | Data Modeling"
+          },
+          {
+            "id": "data-analysis-business.business-model.q06",
+            "text": "Which layout describes a typical star schema?",
+            "options": [
+              "A central fact table linked directly to dimension tables",
+              "A chain of fact tables without dimensions",
+              "A complete set of links among every dimension",
+              "One table per numeric value"
+            ],
+            "videoRef": "i7UAcGtuOlc",
+            "kind": "conceptual",
+            "videoTitle": "21. Star Schema في Data Modeling | شرح عملي + Case Study"
+          },
+          {
+            "id": "data-analysis-business.business-model.q07",
+            "text": "Two transaction sources have different row grains. What should you clarify before combining their measures?",
+            "options": [
+              "Whether both tables use the same display font",
+              "What a row represents in each source and how the grains align",
+              "Which table has the longest name",
+              "Which source has more text columns"
+            ],
+            "videoRef": "i7UAcGtuOlc",
+            "kind": "analytical-reasoning",
+            "videoTitle": "21. Star Schema في Data Modeling | شرح عملي + Case Study"
+          },
+          {
+            "id": "data-analysis-business.business-model.q08",
+            "text": "A member dimension has one row per member, but a member can have many loans. What is the intended relationship?",
+            "options": [
+              "Many members to many loans without a link key",
+              "One loan to many unrelated member rows",
+              "One member to exactly one loan row",
+              "One member to many loan rows"
+            ],
+            "videoRef": "9Pccy65qXLw",
+            "kind": "practical",
+            "videoTitle": "22. Build a Data Model in Power Pivot | Library Borrowing System Case Study"
+          },
+          {
+            "id": "data-analysis-business.business-model.q09",
+            "text": "You try to use a dimension key for the one side in Power Pivot, but duplicate keys prevent the relationship. What needs correction?",
+            "options": [
+              "Delete the key from the fact table",
+              "Ensure the dimension has one row per key",
+              "Create a chart before building the relationship",
+              "Duplicate every fact row"
+            ],
+            "videoRef": "9Pccy65qXLw",
+            "kind": "debugging",
+            "videoTitle": "22. Build a Data Model in Power Pivot | Library Borrowing System Case Study"
+          },
+          {
+            "id": "data-analysis-business.business-model.q10",
+            "text": "A member slicer should affect loan totals. What is needed for the selection to reach the fact table?",
+            "options": [
+              "A valid model relationship using the member key",
+              "Identical display names alone",
+              "A calculated total stored as text",
+              "Matching colors on both tables"
+            ],
+            "videoRef": "9Pccy65qXLw",
+            "kind": "analytical-reasoning",
+            "videoTitle": "22. Build a Data Model in Power Pivot | Library Borrowing System Case Study"
+          }
+        ]
+      },
+      "project": {
+        "title": "Dimensional modeling and Power Pivot",
+        "description": "Build a library borrowing model and document the decisions it can support."
+      }
+    }
+  ]
+}
